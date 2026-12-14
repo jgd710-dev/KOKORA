@@ -1,0 +1,210 @@
+[
+  {
+    "schemaVersion": 1,
+    "profileId": "xianxia-starter-p7-1",
+    "kind": "closure",
+    "scene": "res://Stage6/demo_b.tscn",
+    "source": {
+      "packageId": "kokora.core.xianxia.p7",
+      "packageVersion": "1.0.0-candidate.2",
+      "zipSha256": "88910fa86eb120326407d6a74ca644839225a6fc7d842171f2eddd5b794a2b16",
+      "manifestSha256": "80086ed1db52d8e6b780276b4ea5203dfd8eb970ea1ef1131bb3b4bea8d52c5a"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/xianxia/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "xianxia-demo-p7-1",
+    "kind": "assembly",
+    "scene": "res://Stage6/demo_b.tscn",
+    "source": {
+      "packageId": "kokora.demo.xianxia.p7",
+      "packageVersion": "1.0.0-candidate.2",
+      "zipSha256": "e024ff336551c6b4e4df52ddf9228f339acd9277b42843394ddd4f45a1f2c7b9",
+      "manifestSha256": "7807e11415885c29e46f5fdd3ba44ad92a64b8d618bcf30f5974c20e669604f0"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/xianxia/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "zombie-starter-p7-1",
+    "kind": "closure",
+    "scene": "res://main.tscn",
+    "source": {
+      "packageId": "kokora.core.zombie.p7",
+      "packageVersion": "1.0.0-candidate.1",
+      "zipSha256": "ccf79c227a45d505f50576ef144b1b2dbad0a2f0947d53f08c400325e0bcc0a2",
+      "manifestSha256": "286d6e71e76e6d5a1c65d1007ab4ebb688c8e9edb2dbcac4d3d67136a0578f93"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/zombie/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "zombie-demo-p7-1",
+    "kind": "assembly",
+    "scene": "res://Stage6/demo_b.tscn",
+    "source": {
+      "packageId": "kokora.demo.zombie.p7",
+      "packageVersion": "1.0.0-candidate.1",
+      "zipSha256": "c8a8483134c8016fddab895563bde580e20639d7cf2ee623d950261ef9d15710",
+      "manifestSha256": "d616269871c72eeb308832fa0259f9f7efb0d9819b4280efe03b6928cac2ed32"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/zombie/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "moonmist-starter-p7-1",
+    "kind": "closure",
+    "scene": "res://Stage6/demo_b.tscn",
+    "source": {
+      "packageId": "kokora.core.moonmist.p7",
+      "packageVersion": "1.0.0-candidate.1",
+      "zipSha256": "c092250aa804143c16d89f1e5813f85c9804a03f0a03f43b4d46809559b6f025",
+      "manifestSha256": "07c9cf8317809306a88492c481611a4d88b82b74b5d832a4050ef57b699e36cf"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/moonmist/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "moonmist-demo-p7-1",
+    "kind": "assembly",
+    "scene": "res://Stage6/demo_b.tscn",
+    "source": {
+      "packageId": "kokora.demo.moonmist.p7",
+      "packageVersion": "1.0.0-candidate.1",
+      "zipSha256": "59a03685ee71a761e75f4231e57dc7547acf2d8bfa8f1f910d82ad8ef1de9761",
+      "manifestSha256": "0eb67ebc61e055b7d523aa97fc4a64e664c1ea6d04bfb33d07d1cbad6e94ab56"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/moonmist/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "brass-starter-p7-1",
+    "kind": "closure",
+    "scene": "res://scenes/main.tscn",
+    "source": {
+      "packageId": "kokora.core.brass.p7",
+      "packageVersion": "1.0.0-candidate.1",
+      "zipSha256": "3524a0588d0f68b32e865e4047a14d89d1fc67acda94ca65ac2695906b8a5ae3",
+      "manifestSha256": "dc473241695263215dc14e06ed8c23349444a699ed514097881ec121c211a378"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/brass/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "brass-demo-p7-1",
+    "kind": "assembly",
+    "scene": "res://Stage6/demo_b.tscn",
+    "source": {
+      "packageId": "kokora.demo.brass.p7",
+      "packageVersion": "1.0.0-candidate.1",
+      "zipSha256": "04c9d76cb2a0282cbc3e542a250ed9e83d09f0ad8d19296b9e0e405bf97a5db9",
+      "manifestSha256": "0820277c2eb65bb33a0735b055d6c0ed228de62b42721d08ef2aaf0e646c6e72"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/brass/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "moonmist-starter-p7-2",
+    "kind": "closure",
+    "scene": "res://Core/start.tscn",
+    "source": {
+      "packageId": "kokora.core.moonmist.p7",
+      "packageVersion": "1.0.0-candidate.2",
+      "zipSha256": "f7c4f4ae870aef7ebff14726097dd77ad104b8c21f4c0558f8af7e0546476b67",
+      "manifestSha256": "89e753b4a633ae1a95bcd02e4d5aa0187ba52f0fdec13060aa7e988c8d158345"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/moonmist-r2/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "moonmist-demo-p7-2",
+    "kind": "assembly",
+    "scene": "res://Stage6/demo_b.tscn",
+    "source": {
+      "packageId": "kokora.demo.moonmist.p7",
+      "packageVersion": "1.0.0-candidate.2",
+      "zipSha256": "2fbf7a430debf4eb332a4824dd33acab24cb046d204cc8d3d0eec2f01af5dab7",
+      "manifestSha256": "09c656699b6fc4460859a7ee4b25f3a83cca72b30ba4bf4e08a61c1dba274d2a"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/moonmist-r2/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "brass-starter-p7-2",
+    "kind": "closure",
+    "scene": "res://Core/start.tscn",
+    "source": {
+      "packageId": "kokora.core.brass.p7",
+      "packageVersion": "1.0.0-candidate.2",
+      "zipSha256": "e91df9e3a2ef26a80e8429bd1050b7a8bcedf3a2ed623d22cb556804cd4d57e2",
+      "manifestSha256": "1131fef3294fac07f8cb5d5b7aea305c1e24ce6c00637289b45023e7dfd1bdda"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/brass-r2/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "brass-demo-p7-2",
+    "kind": "assembly",
+    "scene": "res://Stage6/demo_b.tscn",
+    "source": {
+      "packageId": "kokora.demo.brass.p7",
+      "packageVersion": "1.0.0-candidate.2",
+      "zipSha256": "d917fdda02561569b1e28cdc1c148fac4d341acd2992b286d3af415aede24e99",
+      "manifestSha256": "014372cf137b3c909ac3771cc2c1e0cdb285f0d62d152fdadad3a4abbf4402f7"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/brass-r2/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "moonmist-starter-p7-3",
+    "kind": "closure",
+    "scene": "res://Core/start.tscn",
+    "source": {
+      "packageId": "kokora.core.moonmist.p7",
+      "packageVersion": "1.0.0-candidate.3",
+      "zipSha256": "512feb85120f67bc258f9eeca68af85f0b14cd669fe81b7c8ef32f9f8cfc7127",
+      "manifestSha256": "f4f19eeaf4f47462171e1a36cd8f8cc8841481b9e874e7ec0055f0e7f1b87268"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/moonmist-r3/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "moonmist-demo-p7-3",
+    "kind": "assembly",
+    "scene": "res://Stage6/demo_b.tscn",
+    "source": {
+      "packageId": "kokora.demo.moonmist.p7",
+      "packageVersion": "1.0.0-candidate.3",
+      "zipSha256": "641ee6f01b48bc086546bd4c5a38fc8e9282ecaa8cfe6de00c113f45f65a4fe4",
+      "manifestSha256": "6a019d7749fdd88e627dac5cf81ac2768e817ba291f39babcf76c8fa36c0cfb3"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/moonmist-r3/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "moonmist-demo-p7-4",
+    "kind": "assembly",
+    "scene": "res://FullDemo/start.tscn",
+    "source": {
+      "packageId": "kokora.demo.moonmist.p7",
+      "packageVersion": "1.0.0-candidate.4",
+      "zipSha256": "5afca0d8b1cd12c91095ee10863d3c4c11f32726ee1cfc3ef908599f9f8899e7",
+      "manifestSha256": "2b3d8f76e713e124324d1c247dfc9107177d29167568b20cf0972596b60ccfe6"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/moonmist-r3/Hub/result.json"
+  },
+  {
+    "schemaVersion": 1,
+    "profileId": "brass-demo-p7-3",
+    "kind": "assembly",
+    "scene": "res://scenes/main.tscn",
+    "source": {
+      "packageId": "kokora.demo.brass.p7",
+      "packageVersion": "1.0.0-candidate.3",
+      "zipSha256": "c520cfddddf5e74212d183c3fe0e4ae5c8468137e10839697b69734c16ec8cbf",
+      "manifestSha256": "d3a2e744e65bc73075c35fcf292bda6e9d9a516f7cc6aa26227e589f3e3864f1"
+    },
+    "evidence": "outputs_Test-Current/Evidence/p7-engineering/brass-r2/Hub/result.json"
+  }
+]

@@ -1,0 +1,109 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://Core/terrain.gd" id="1"]
+[ext_resource type="Texture2D" path="res://Environment/modules/grass_decor.png" id="2"]
+[node name="SungrassTrailLayout" type="Node2D"]
+[node name="Start" type="Marker2D" parent="."]
+position = Vector2(128,786)
+[node name="Finish" type="Marker2D" parent="."]
+position = Vector2(3400,786)
+[node name="Terrain" type="Node2D" parent="."]
+[node name="MeadowStart" type="StaticBody2D" parent="Terrain"]
+position = Vector2(0,786)
+script = ExtResource("1")
+width = 512
+one_way = false
+[node name="SpringHollow" type="StaticBody2D" parent="Terrain"]
+position = Vector2(640,850)
+script = ExtResource("1")
+width = 320
+one_way = false
+[node name="LanternLanding" type="StaticBody2D" parent="Terrain"]
+position = Vector2(1088,786)
+script = ExtResource("1")
+width = 320
+one_way = false
+[node name="Lookout" type="StaticBody2D" parent="Terrain"]
+position = Vector2(1536,786)
+script = ExtResource("1")
+width = 512
+one_way = false
+[node name="GuardianClearing" type="StaticBody2D" parent="Terrain"]
+position = Vector2(2048,786)
+script = ExtResource("1")
+width = 1536
+one_way = false
+[node name="FirstLedge" type="StaticBody2D" parent="Terrain"]
+position = Vector2(320,594)
+script = ExtResource("1")
+width = 192
+one_way = true
+[node name="HighSeeds" type="StaticBody2D" parent="Terrain"]
+position = Vector2(704,466)
+script = ExtResource("1")
+width = 192
+one_way = true
+[node name="ReturnLedge" type="StaticBody2D" parent="Terrain"]
+position = Vector2(1024,594)
+script = ExtResource("1")
+width = 192
+one_way = true
+[node name="LookoutLedge" type="StaticBody2D" parent="Terrain"]
+position = Vector2(1408,530)
+script = ExtResource("1")
+width = 192
+one_way = true
+[node name="Decorations" type="Node2D" parent="."]
+[node name="MeadowPlant1" type="Sprite2D" parent="Decorations"]
+position = Vector2(40,786)
+texture = ExtResource("2")
+offset = Vector2(0,-64)
+scale = Vector2(0.65,0.65)
+z_index = -1
+[node name="MeadowPlant2" type="Sprite2D" parent="Decorations"]
+position = Vector2(310,786)
+texture = ExtResource("2")
+offset = Vector2(0,-64)
+scale = Vector2(0.65,0.65)
+z_index = -1
+[node name="MeadowPlant3" type="Sprite2D" parent="Decorations"]
+position = Vector2(680,850)
+texture = ExtResource("2")
+offset = Vector2(0,-64)
+scale = Vector2(0.65,0.65)
+z_index = -1
+[node name="MeadowPlant4" type="Sprite2D" parent="Decorations"]
+position = Vector2(1130,786)
+texture = ExtResource("2")
+offset = Vector2(0,-64)
+scale = Vector2(0.65,0.65)
+z_index = -1
+[node name="MeadowPlant5" type="Sprite2D" parent="Decorations"]
+position = Vector2(1580,786)
+texture = ExtResource("2")
+offset = Vector2(0,-64)
+scale = Vector2(0.65,0.65)
+z_index = -1
+[node name="MeadowPlant6" type="Sprite2D" parent="Decorations"]
+position = Vector2(1910,786)
+texture = ExtResource("2")
+offset = Vector2(0,-64)
+scale = Vector2(0.65,0.65)
+z_index = -1
+[node name="MeadowPlant7" type="Sprite2D" parent="Decorations"]
+position = Vector2(2190,786)
+texture = ExtResource("2")
+offset = Vector2(0,-64)
+scale = Vector2(0.65,0.65)
+z_index = -1
+[node name="MeadowPlant8" type="Sprite2D" parent="Decorations"]
+position = Vector2(2500,786)
+texture = ExtResource("2")
+offset = Vector2(0,-64)
+scale = Vector2(0.65,0.65)
+z_index = -1
+[node name="MeadowPlant9" type="Sprite2D" parent="Decorations"]
+position = Vector2(3210,786)
+texture = ExtResource("2")
+offset = Vector2(0,-64)
+scale = Vector2(0.65,0.65)
+z_index = -1

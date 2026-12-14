@@ -1,0 +1,59 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "INV-001",
+  "moduleVersion": "0.2.0-stage4.2",
+  "displayName": "原生网格背包",
+  "category": "ui",
+  "subcategory": "inventory",
+  "description": "物品数据、拾取使用、数量、选中和原生拖拽，可独立替换 Theme。",
+  "godotVersion": "4.7.2",
+  "entry": "inventory_view.tscn",
+  "runtimeFiles": [
+    "icons/crystal.svg",
+    "icons/herb.svg",
+    "icons/key.svg",
+    "icons/potion.svg",
+    "inventory_model.gd",
+    "inventory_slot.gd",
+    "inventory_view.gd",
+    "inventory_view.tscn",
+    "items/crystal.tres",
+    "items/herb.tres",
+    "items/key.tres",
+    "items/potion.tres",
+    "item_definition.gd",
+    "styles/jade.tres",
+    "styles/neutral.tres",
+    "NOTICE.txt"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "methods": [
+      "bind",
+      "register_item",
+      "add_item",
+      "use_item",
+      "move_item",
+      "export_state",
+      "restore_state"
+    ]
+  },
+  "layouts": [],
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png",
+    "uiKind": "inventory",
+    "icons": [
+      "icons/potion.svg",
+      "icons/herb.svg",
+      "icons/crystal.svg",
+      "icons/key.svg"
+    ]
+  },
+  "validation": {
+    "technical": "STAGE4_RESOURCE_RUNTIME_TECHNICAL_PASS",
+    "userReview": "USER_ACCEPTED_V1_PROTOTYPE",
+    "realAI": "STAGE3C_USER_ACCEPTED"
+  }
+}

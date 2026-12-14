@@ -1,0 +1,19 @@
+'use strict';
+// Bounded numeric/identity-only observations. No payload, URL query or secret logging.
+const fs=require('node:fs/promises'),path=require('node:path'),crypto=require('node:crypto');
+const {AsyncLocalStorage}=require('node:async_hooks'),{performance,monitorEventLoopDelay}=require('node:perf_hooks');
+const store=new AsyncLocalStorage();let pending=[],timer,writing=false,dropped=0;
+const valid=v=>typeof v==='string'&&/^[a-f0-9-]{36}$/.test(v);
+const fields=new Set(['traceId','parentTraceId','spanId','operation','stage','route','method','projectId','phase','code','pid','childPid','threadId','queueMs','durationMs','files','bytes','status','active','queued','elapsedMs','cpuUserUs','cpuSystemUs','rssBytes','fsRead','fsWrite','p50Ms','p95Ms','p99Ms','maxMs','samples','visible','api','revision','ok']);
+function context(id,fn){return store.run({traceId:valid(id)?id:crypto.randomUUID()},fn)}
+function event(stage,values={}){if(process.env.KOKORA_DIAGNOSTICS==='0')return;const root=process.env.KOKORA_WORKSPACE_ROOT||process.env.KOKORA_PREVIEW_R3_WORKSPACE;if(!root)return;if(pending.length>=512){dropped++;return;}
+ const row={schema:1,pid:process.pid,traceId:store.getStore()?.traceId||null,stage,monoMs:performance.now(),wallAnchorMs:performance.timeOrigin};
+ for(const [k,v]of Object.entries(values))if(fields.has(k)&&(typeof v==='boolean'||Number.isFinite(v)||typeof v==='string'&&v.length<=180&&/^[\w./:@ -]+$/.test(v)))row[k]=v;
+ pending.push(JSON.stringify(row)+'\n');if(!timer){timer=setTimeout(()=>{timer=null;void flush()},200);timer.unref()}}
+async function flush(){if(writing||!pending.length)return;writing=true;const rows=pending.splice(0),root=process.env.KOKORA_WORKSPACE_ROOT||process.env.KOKORA_PREVIEW_R3_WORKSPACE,file=path.join(root,'work/architecture-traces',process.pid+'.jsonl');try{await fs.mkdir(path.dirname(file),{recursive:true});const s=await fs.stat(file).catch(()=>null);if(s?.size>8*1024*1024){await fs.rm(file+'.previous',{force:true});await fs.rename(file,file+'.previous')}await fs.appendFile(file,rows.join(''))}catch{}finally{writing=false;if(pending.length)void flush()}}
+async function span(operation,fn,values={}){const spanId=crypto.randomUUID(),at=performance.now(),cpu=process.cpuUsage(),io=process.resourceUsage();event('execute-start',{operation,spanId,...values});try{const value=await fn();event('execute-complete',{operation,spanId,...values,durationMs:performance.now()-at,...stats(cpu,io)});return value}catch(e){event('execute-failed',{operation,spanId,...values,durationMs:performance.now()-at,code:/^[A-Z0-9_]+$/.test(e.code||e.message)?e.code||e.message:e.name});throw e}}
+function stats(cpu,io){const c=process.cpuUsage(cpu),r=process.resourceUsage();return{cpuUserUs:c.user,cpuSystemUs:c.system,rssBytes:process.memoryUsage().rss,fsRead:r.fsRead-io.fsRead,fsWrite:r.fsWrite-io.fsWrite}}
+function monitor(operation){if(process.env.KOKORA_DIAGNOSTICS==='0')return()=>{};const h=monitorEventLoopDelay({resolution:10});h.enable();const t=setInterval(()=>{event('event-loop',{operation,p50Ms:h.percentile(50)/1e6,p95Ms:h.percentile(95)/1e6,p99Ms:h.percentile(99)/1e6,maxMs:h.max/1e6,samples:h.count,rssBytes:process.memoryUsage().rss});},2000);t.unref();return()=>{clearInterval(t);h.disable()}}
+// Preserve synchronous return values where the existing IPC adapter exposes them.
+function observe(operation,fn){const at=performance.now();event('call-received',{operation});const success=v=>{event('call-complete',{operation,durationMs:performance.now()-at});return v},failure=e=>{event('call-failed',{operation,durationMs:performance.now()-at,code:e.name});throw e};try{const v=fn();return v&&typeof v.then==='function'?v.then(success,failure):success(v)}catch(e){return failure(e)}}
+module.exports={event,span,observe,context,current:()=>store.getStore()?.traceId,valid,flush,monitor};

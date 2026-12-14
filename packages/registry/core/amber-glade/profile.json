@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "profileId": "amber-glade-starter-3",
+  "source": {
+    "packageId": "kokora.toolkit.amber-glade.stage6",
+    "packageVersion": "1.2.1-candidate.1",
+    "manifestSha256": "60e4996b5fabe8dd31be781a51da591d6203e0158a43d4824fe6e1415cb40d93",
+    "zipSha256": "b57610edee91007232182618cf8d44705d9e49102cd6918b838c31f950841991"
+  },
+  "candidate": {
+    "packageId": "kokora.toolkit.amber-glade.core",
+    "packageVersion": "1.3.0-starter.candidate.3",
+    "displayName": "Q版横版平台 · 晨光原野起始模板"
+  },
+  "starter": "starter",
+  "scene": "res://Core/main.tscn"
+}

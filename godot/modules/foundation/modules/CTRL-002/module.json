@@ -1,0 +1,36 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "CTRL-002",
+  "moduleVersion": "0.2.0-stage4.2",
+  "displayName": "俯视角角色控制器",
+  "category": "mechanic",
+  "subcategory": "character-control",
+  "description": "归一化八方向移动、原生碰撞和显式击退接口。",
+  "godotVersion": "4.7.2",
+  "entry": "controller.tscn",
+  "runtimeFiles": [
+    "controller.gd",
+    "controller.tscn",
+    "LICENSE-Godot.txt",
+    "NOTICE.txt"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "methods": [
+      "set_input_vector",
+      "apply_knockback"
+    ]
+  },
+  "layouts": [],
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png",
+    "video": "preview.mp4"
+  },
+  "validation": {
+    "technical": "STAGE4_RESOURCE_RUNTIME_TECHNICAL_PASS",
+    "userReview": "USER_REVIEW_PENDING",
+    "realAI": "NOT_TESTED"
+  }
+}

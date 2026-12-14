@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="hit_preset.gd" id="1"]
+[resource]
+script = ExtResource("1")
+label = "Heavy"
+pause_seconds = 0.085
+flash_seconds = 0.16
+shake_pixels = 7.0
+shake_seconds = 0.24
+impulse = 235.0
+damage = 18

@@ -1,0 +1,20 @@
+{
+  "repository": "CodingQuests/godot-save-system",
+  "commit": "bbc37a07e73291b715e004e5ff0946f08a5ea59d",
+  "license": "MIT",
+  "sources": [
+    {
+      "path": "save_system/SaveManager.gd",
+      "sha256": "a6827091a2530ea4e0b1b0cd84995c3c4debcfa1c8f024138b434514815c7d7d"
+    },
+    {
+      "path": "save_system/SaveUtils.gd",
+      "sha256": "78e594232364dcc6917e5dab43028997ce856f97905ebcd6450066a26bfa53eb"
+    }
+  ],
+  "changes": [
+    "Only runtime files; no editor plugin or art",
+    "Namespaced global script types to avoid collisions",
+    "Local thin view/host resources; no Autoload or InputMap changes"
+  ]
+}

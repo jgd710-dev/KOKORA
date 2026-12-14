@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "install": "首次启动自动初始化内置模块；只安装到工作区资源库，进入游戏仍按需导入。",
+  "packages": [
+    {
+      "file": "KOKORA-Modules-Foundation.zip",
+      "packageId": "kokora.modules.foundation",
+      "version": "0.2.0-stage4.2",
+      "modules": 7,
+      "sha256": "0dc7c4807b3b3d9fdf8dce860e3dbad9604d028006ad91ed6772bc242a78ba7b"
+    },
+    {
+      "file": "KOKORA-Modules-Expansion.zip",
+      "packageId": "kokora.modules.expansion",
+      "version": "0.1.0-stage5.2",
+      "modules": 6,
+      "sha256": "863af6c7606cfb34ae5b77138635afb2ec3a62d1a9992cfddf77c33630dcb9f1"
+    },
+    {
+      "file": "KOKORA-Modules-Mechanisms.zip",
+      "packageId": "kokora.modules.mechanisms",
+      "version": "0.1.0-stage6.2",
+      "modules": 6,
+      "sha256": "4ae0bcf1bfd377ed72b2a92097423c70ae8875575f38803b19f771f09acb52cc"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+[ext_resource type="Script" path="../item_definition.gd" id="1"]
+[ext_resource type="Texture2D" path="../icons/key.svg" id="2"]
+[resource]
+script = ExtResource("1")
+item_id = "key"
+display_name = "Old key"
+description = "A quest item. Cannot be consumed."
+icon = ExtResource("2")
+max_stack = 1
+consumable = false

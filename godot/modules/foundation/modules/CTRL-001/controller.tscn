@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="controller.gd" id="1"]
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(28, 44)
+[node name="PlatformController" type="CharacterBody2D"]
+script = ExtResource("1")
+max_jump_height = 110.0
+min_jump_height = 38.0
+jump_duration = 0.35
+max_acceleration = 6000
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("shape")
+[node name="Body" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-14, -22, 14, -22, 14, 22, -14, 22)
+color = Color(0.36, 0.83, 0.79, 1)

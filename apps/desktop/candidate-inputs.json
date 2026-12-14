@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "version": "1.2.2",
+  "buildId": "kokora-1.2.2-beta-20261110-5",
+  "appId": "com.kokora.aifirst.rcfix20261106",
+  "profileIdentity": "ai-first-rcfix-20261106",
+  "portOffset": 19800,
+  "productName": "KOKORA",
+  "area": "outputs_Test-Current/Build/KOKORA-1.2.2-Beta-RC5",
+  "evidence": "outputs_Test-Current/Evidence/kokora-1.2.2-beta-rc5",
+  "previousRuntimeResult": "outputs_Test-Current/Evidence/kokora-1.2.2-beta-rc2/prior-runtime-result.json",
+  "publicRelease": true,
+  "channel": "beta"
+}

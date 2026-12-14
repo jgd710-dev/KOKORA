@@ -1,0 +1,11 @@
+{
+  "name": "@kokora/registry",
+  "version": "1.2.2-beta",
+  "description": "Signed toolkit catalog verification, package manifest validation, and game-module lifecycle for KOKORA",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jgd710-dev/KOKORA.git"
+  }
+}

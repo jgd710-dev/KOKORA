@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="" load_steps=3 format=3]
+[ext_resource type="Script" path="../equipment_item.gd" id="item"]
+[ext_resource type="Texture2D" path="../icons/sword.svg" id="icon"]
+[resource]
+script = ExtResource("item")
+item_id = "sword"
+display_name = "Sword"
+description = "Drag to the matching equipment slot."
+icon = ExtResource("icon")
+max_stack = 1
+equipment_slot = "weapon"
+attack_bonus = 5
+defense_bonus = 0

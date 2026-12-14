@@ -1,0 +1,20 @@
+{
+  "repository": "rubonnek/quest-manager",
+  "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d",
+  "license": "MIT",
+  "sources": [
+    {
+      "path": "addons/rubonnek.quest_manager/runtime/quest_manager.gd",
+      "sha256": "efc535d04d61489ff8638c2bdb4dfae43efde2e4108ad300662bbe4705273d16"
+    },
+    {
+      "path": "addons/rubonnek.quest_manager/runtime/quest_entry.gd",
+      "sha256": "323e720d25a1337e4e4ef3b8c4c37551dcdb9e894b109159466142fbfdfd4605"
+    }
+  ],
+  "changes": [
+    "Only runtime files; no editor plugin or art",
+    "Namespaced global script types to avoid collisions",
+    "Local thin view/host resources; no Autoload or InputMap changes"
+  ]
+}

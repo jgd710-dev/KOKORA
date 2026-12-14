@@ -1,0 +1,3239 @@
+{
+  "date": "2026-11-08",
+  "upstreams": [
+    {
+      "url": "https://github.com/nathanhoad/godot_dialogue_manager",
+      "tag": "v4.2.0",
+      "commit": "bbf9d2a5f6a9eaa276310eea8b1379a936239d2e"
+    },
+    {
+      "url": "https://github.com/derkork/godot-statecharts",
+      "tag": "v0.22.5",
+      "commit": "76d226a3efac66a72aea825382b320c94808f409"
+    },
+    {
+      "url": "https://fadinglantern.com/docs/lit (archive lit-1.1.7.zip from the owner library)",
+      "tag": "1.1.7",
+      "commit": "archive sha256 b087d4cc8d54bdff9f9d6e36d5976589372d4bf9261fde932d148496cfcf3401"
+    },
+    {
+      "url": "https://github.com/ramokz/phantom-camera (archive phantom-camera-0.11.0.4.zip from the owner library)",
+      "tag": "0.11.0.4",
+      "commit": "archive sha256 5c95b858a9e96fcc475986f8e5ba0b865d296e4e7efe5dc915293d33854ccfea"
+    }
+  ],
+  "files": [
+    {
+      "path": "cover.png",
+      "sha256": "d140112d9f70cc2a3003ae69acfb3290cd742fbb6b211a706d8723990bc85471"
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "8d17914e42e754eb3ec3fd6a10c3b403bfb2594296d3b476a2d6e0da8f3dad98"
+    },
+    {
+      "path": "modules/ART-001/module.json",
+      "sha256": "b26e7c30c25f5d1df54e1fd96a323753df2315d5f4a3df6c32c897c89f4f1e72"
+    },
+    {
+      "path": "modules/ART-001/preview.png",
+      "sha256": "2660474c4244130887df728368d797b77376abad393f600d8c53b4b36c72ab62"
+    },
+    {
+      "path": "modules/ART-001/README-AI.md",
+      "sha256": "563275500a5db69ae7c68b10d96b5447df72a43ef654417b8720990c9aa447bd"
+    },
+    {
+      "path": "modules/ART-001/runtime/art_tools.gd",
+      "sha256": "d63a2fed9d61f74f5a834678d54fcdb51877f5e6bfd2fcae596194c37a65b126"
+    },
+    {
+      "path": "modules/ART-001/runtime/svg/crate.svg",
+      "sha256": "4d54e3b030c18db0faf853abf64269ba83b61fad3443e00534f9f9fc342a1eb8"
+    },
+    {
+      "path": "modules/ART-001/runtime/svg/pond.svg",
+      "sha256": "4086bd259165fb328cacc506eea344ab6a558417162d901946fff08de32d92fc"
+    },
+    {
+      "path": "modules/ART-001/runtime/svg/potion.svg",
+      "sha256": "0bc3d98b2b036dd0c91a1ab5e3e53f71d29f2e8cec1ebc58c0d330699a4df759"
+    },
+    {
+      "path": "modules/ART-001/runtime/svg/sign.svg",
+      "sha256": "c5b65dcfb37a584e57016bdef776cf4645245a4e4b82ee64999d14fcb9ec6e04"
+    },
+    {
+      "path": "modules/ART-001/runtime/svg/sword.svg",
+      "sha256": "52e03c14cdf2dc8873e6bcd4e125abb8744fca950a4dbe41cc4f9ba688e9be61"
+    },
+    {
+      "path": "modules/ART-001/runtime/svg/tree.svg",
+      "sha256": "b229a059caec2a28b73115d2702ea6e1cf57c713a026c90cc67c53453b25ca6c"
+    },
+    {
+      "path": "modules/ART-001/runtime/svg/well.svg",
+      "sha256": "2d38a6c867d1af25ce8d426991bcd5706ae4cce1ee85ca41150ab0d0abb60fff"
+    },
+    {
+      "path": "modules/DLG-001/LICENSE-DialogueManager.txt",
+      "sha256": "21c98fa971b5dd23754a5974901df83c83aaebc351c4f4db60e5615f0571ed8b"
+    },
+    {
+      "path": "modules/DLG-001/module.json",
+      "sha256": "727b2eb03f0c456b72e55cbd3c9a9a6741e50fab92d0ae2e008d8c909cef536d"
+    },
+    {
+      "path": "modules/DLG-001/NOTICE.txt",
+      "sha256": "c42525f8922b8e9c858b00040934b583ac64e836a7701aed6da2808fec1c2a17"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/cue.svg",
+      "sha256": "4a28ce898daa7fdf41f2d80ff02f74b1b28161f25f151a5c01cb61d50163ab3f"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/cue.svg.import",
+      "sha256": "5ff3c90c5a5c0ced34b70d2cf26fc76855f75a11a4267e615a905e6b1c359be2"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/icon.svg",
+      "sha256": "ec2483b06d7031872ccdbed719c7e00f3425f2f1356727d1617bb7ed870ecefa"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/icon.svg.import",
+      "sha256": "7f23a5f2c63386538a3f01adf4907af5f5addaff3b9d1421b2ce71e2a646cbef"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/logo.svg",
+      "sha256": "7173842be3210679d1356f113f31dc7f6b57f8ccf929b21632bee8f6c1d1f787"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/logo.svg.import",
+      "sha256": "53f2c34a7daebe2d88249a2c132f7e10b775aaf0507f187b94f377dc151dae5f"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/region.svg",
+      "sha256": "7c6a936323008db3005669928167125b2412591b10e0a05e48d5d1041d34f1f4"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/region.svg.import",
+      "sha256": "649af6528a19e434b8a4e019f8823d2280586af6f64b96991f3b0a3ade0c1fcb"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/resource.svg",
+      "sha256": "d796f040c57c538f27aa45c43a63e9e7eaaf0a88d60da3b05fa0f02b02fd683b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/resource.svg.import",
+      "sha256": "014211cccfdafa12fdf8521683b174dc073acccbb093828fc6b45c79350b60e3"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/update.svg",
+      "sha256": "ca44f2575155367d33d6e12335246e26bf46ee3ae8c8288e894b921d2c3e9f8c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/assets/update.svg.import",
+      "sha256": "d7f4b66380ec0ad105eeb8225168790b3061091daa09893316e2c1a79ae186ad"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compilation.gd",
+      "sha256": "a173ca926e7bbaf68c94e98d67ce82cd31b4458cb09670528a8798f342e7a6ec"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compilation.gd.uid",
+      "sha256": "b8401f406caccbf16731a09c06fd38394fb18d6f56a2d396c18815fc391584fc"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compiled_line.gd",
+      "sha256": "5057f516ecbc3abccdd68e9a8efa4a925d31a375737b7cdd74a94f9f2d0e7c5f"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compiled_line.gd.uid",
+      "sha256": "35a121d5ed1e97c5c9736384c22e0d1852d0d6364c91ec6af5e75bd5c295b5aa"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compiler.gd",
+      "sha256": "fefa68ba41053aa9b73b8fde20146756daa48a09235011550a7e9909426523b2"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compiler.gd.uid",
+      "sha256": "6830e7bfbc12702fb6b00124c49d0f2fd9f89ffd873412e7ea1963f257a10e91"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compiler_regex.gd",
+      "sha256": "d8e9f8a97cae68211010613f02e79e5996a6623fb3b3cf0cbb4e55a0fbe6aba7"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compiler_regex.gd.uid",
+      "sha256": "5f8f8564453ddcf45eafcfb8026ed8d4325c69727a2e9cbf4a0fdaff2b39dd38"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compiler_result.gd",
+      "sha256": "81108a26012d64fe79272f93b9d2d1f81b0b802525a82d2e6b7491bd1acb204e"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/compiler_result.gd.uid",
+      "sha256": "e36cd85462ea4bee8dd164207be18a30c63bb0e1a2da0f781dc7a3d471a0b0e8"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/expression_parser.gd",
+      "sha256": "d9b1e888c2e9139a58b155b84f192e483f2999ab29db97c9f849022f198293bf"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/expression_parser.gd.uid",
+      "sha256": "ddf1ba8c4a059c5d2082450928437b29376c9b0e84785ee33d50952939b3a038"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/resolved_goto_data.gd",
+      "sha256": "97ab542ef2356ffb4e2514cb12fee6296ade5986d628d76846569221b064a6de"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/resolved_goto_data.gd.uid",
+      "sha256": "832e915957a077c8ad301d9401ef6a0e523b1878abdbd4f5fb48ff996b3d470b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/resolved_line_data.gd",
+      "sha256": "d63cb2ab721c555c874f7a0c796b38cf4db72c493680a4fe694fefddddcae01c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/resolved_line_data.gd.uid",
+      "sha256": "d154ef43550ed6a86554236cb0c3cba30ca82e906d7f11f3146b02864ed2934a"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/resolved_tag_data.gd",
+      "sha256": "5953fc885ebc93e56ca6e5105403966479b5d905cdd5a25285df0866111b9df9"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/resolved_tag_data.gd.uid",
+      "sha256": "52f430f30d46d8144dbcf2d207f5037447a082fe32eca54e9c0b44322eebf569"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/tree_line.gd",
+      "sha256": "3ebc16b66ed5815b5bc2af4fa1828ab4fa286b3b49ac250491811b0d53420e44"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/compiler/tree_line.gd.uid",
+      "sha256": "055afe36661a3aad9e57d64a43dd5a342c7dce81f3dd914bcf38b5573cd43c5c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/blank_slate.gd",
+      "sha256": "2cf599fa2d8ce3278c7eb6c3fb7dfd215fb0ec49286704b3c4afb5b3dc630b61"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/blank_slate.gd.uid",
+      "sha256": "2e8ce619064bbb0f7f04e3598d5c69fa8e98f3420d2e7e4a3ab735a166cecb79"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/blank_slate.tscn",
+      "sha256": "e6b88d8ce9475699eadcddb82863ae0bb5fefa15bf27195c6cbfaea57fb7f331"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/code_edit.gd",
+      "sha256": "a0646e1a2105d788d98d865c4f244c40d1f5542c533395047794c9ff6c7683f1"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/code_edit.gd.uid",
+      "sha256": "f6b61e023e9370b3dffe990090c9525a5028be021546db7213b0f6b7eb822da8"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/code_edit.tscn",
+      "sha256": "5cc9211cdb06d76c1b4f801e8878c4ab724f968a8a0dfafc1c874975d035d7a9"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/code_edit_syntax_highlighter.gd",
+      "sha256": "aa31430ea2bdd9dba589eba8d5ead286a514d7eb8ad3fc58a960343f346a2b30"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/code_edit_syntax_highlighter.gd.uid",
+      "sha256": "f075f082cee08856aeab1f798c3931e2171750a8f9d8077eb7b1de61f61abf9b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/cue_editor_property/editor_property.gd",
+      "sha256": "b277e79590f2d069e8abaf4aaf7b3b905f8f60ac0d0f87599bbf63d3eea39b61"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/cue_editor_property/editor_property.gd.uid",
+      "sha256": "c580522aca66ea46e5fa852b6a6bb7af4cdc70919b80a73d7eeb0d380c151cf5"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/cue_editor_property/editor_property_control.gd",
+      "sha256": "30fc0fb689fed9aceff8ec5d01f3a3528b24a66fa2e7c89dad5b2988d11bc87a"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/cue_editor_property/editor_property_control.gd.uid",
+      "sha256": "5ae99d6cdbd6c41293c7ca18997a19eb1570ffa578fd775dc717e6c0996768da"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/cue_editor_property/editor_property_control.tscn",
+      "sha256": "bb5e7b11935804d8654c987bd807b32a2dfb2d509c28a9f683c882dcdfc82fed"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/cue_list.gd",
+      "sha256": "8c126bdfb08b8946558faaf06e8fcd2fe5b76f3a477cc22341be5497a15ed002"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/cue_list.gd.uid",
+      "sha256": "300a3edfd0fdca6caf8e29b3a3d257a9a6c61a22b9f991d642d7652767a3795b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/cue_list.tscn",
+      "sha256": "7fd9f4a7963990548f32977e9351aeabbe2b1b8a9040a506d1b8584958cb60c7"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/dialogue_editor_property/editor_property.gd",
+      "sha256": "b1b1e763fa986bc9b11af08abac361c454f7c85e35ce3224b2726bb445265ffb"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/dialogue_editor_property/editor_property.gd.uid",
+      "sha256": "44e44c49b268d4f89c8b00caa88573c77920e2d4ad88a8c66d5ff7b4b74a21ac"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/dialogue_editor_property/editor_property_control.gd",
+      "sha256": "63ca6cf22557588406bdf76d0585503d2ceacac839c6210bec0c76e288579a8b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/dialogue_editor_property/editor_property_control.gd.uid",
+      "sha256": "0c05cd5635602fa5109fe4592c51e33acb221757be87646ad40c56a1690e3b9c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/dialogue_editor_property/editor_property_control.tscn",
+      "sha256": "e57614b9979147f2258dbd10485ac0a44a4b8d03ba8c5985c69d282a7af76b63"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/dialogue_editor_property/resource_button.gd",
+      "sha256": "b1b29512f80931a071a51396209b37cd8d9f2d67e356b9029991b7fb802348e0"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/dialogue_editor_property/resource_button.gd.uid",
+      "sha256": "048c5bf1e93235d69dd18ce5e1c5951b8af0c91cabb7e6981a9f2a640cfe6f04"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/dialogue_editor_property/resource_button.tscn",
+      "sha256": "03c409b74e656cbe95ffc683b92cadd8de8ea1e8658418cc87d96856a439f167"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/download_update_panel.gd",
+      "sha256": "d90db8e1947186afeb684b56dfaf42c6b9f3277de9bdb67e10bb485b537404de"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/download_update_panel.gd.uid",
+      "sha256": "2e5a59a241b05fcb47e2bd2077595e2427b70e4b19a599e9963f25b8e97abaea"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/download_update_panel.tscn",
+      "sha256": "b90cd6b29b97a79c068d5d22997a17b620e45ea9c992425a1c6744c6b00f220e"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/errors_panel.gd",
+      "sha256": "80716a5d18c6aa203b2ad67ec284387023cf2e3b3eff70c3f1ea2ea33d70fc12"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/errors_panel.gd.uid",
+      "sha256": "07cb98e9c29b43c12cece9fa1aab99346b4728acafda144eada8b4c9db3b4917"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/errors_panel.tscn",
+      "sha256": "5d90b936325cc51fd1856b21929832f45eb0392cca7867705bebc8f4e2110328"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/export_to_csv_dialog.gd",
+      "sha256": "08c4caa2d1082cea6ef17117533a3690bb249c88ed79c55eeff014c19d8bd89b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/export_to_csv_dialog.gd.uid",
+      "sha256": "01707474807418898fa92f35a8fe31e717a0e2e191aa38f32b558b34b63c5130"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/export_to_csv_dialog.tscn",
+      "sha256": "d76fc97478ee549bebcf545feb2c367d2c135f585254bfc7e1ed9a646679497b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/files_list.gd",
+      "sha256": "3daa7193d0d5acf4ab95c701cf94b4dd81cebd43f6199046281fdee68c5672c1"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/files_list.gd.uid",
+      "sha256": "c9505c7f4fec4d0e8dfa4c84d9e9a037a68b6942e274fc5ecb1af7bdcea646ab"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/files_list.tscn",
+      "sha256": "e1ca39e6370c13703f5b56202f991492aece09b2c6dfc50b0099134521f0424c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/preview_generator.gd",
+      "sha256": "21c76397dbc284e8623de616730ad61d005a964f3f201aecd4821a27b32cf7ec"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/preview_generator.gd.uid",
+      "sha256": "5d2f49bfc02702c80795ba92f8dc80afca8997db9a060252712d80c3ec7f4fb7"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/search_and_replace.gd",
+      "sha256": "d217d3781061929d8a0289310f00ea2e3d3fb57ff9185e839562a54f23ce25ca"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/search_and_replace.gd.uid",
+      "sha256": "f47f0bf70af07fa33e918ac468b41d6f3f73b9a7372df44e18f6962ed261a84d"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/search_and_replace.tscn",
+      "sha256": "0a5baff3f196ecf945dad79635baa24338b6d4367b0cd5cb6c243862d982f24c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/update_button.gd",
+      "sha256": "16b414b448880553e6d435e2d7d0db6db0c0f80c39795bee34bbbab5ef5ead15"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/update_button.gd.uid",
+      "sha256": "b1770abce7181c27a7ba68a038d3e312b160d75fb1304b6584b6f5027ee3c406"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/components/update_button.tscn",
+      "sha256": "798286f40c535cc877cd4491e3d5fe0b4814d8a5d3688f53c1493d8f8eeb9182"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/constants.gd",
+      "sha256": "311f1fe5111dff4b8a6c34653fbb48e2fb16c62e81c714f4eeace90d5813cbdc"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/constants.gd.uid",
+      "sha256": "1fe86d4b9ee62de4a5b16a4aad5f7010478aa62e1716f129a3290ca88339059c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/debugger_plugin.gd",
+      "sha256": "525a626cfe66f433af3abff7d7889e6f06ef0468b47a423ff3a610ff57a8fde6"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/debugger_plugin.gd.uid",
+      "sha256": "bea104a0903ac8c6bc18965b2fddf65ecabb13f77a5d68ff9a5e06bcbb9d8811"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/DialogueManager.cs",
+      "sha256": "57c2021af0619efd053189ecb296808eed37f572b22a21261b2488ab86fe3775"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/DialogueManager.cs.uid",
+      "sha256": "7ab9a28c42b620934f1cfd3c7f4ca3d20fe2f3d5dd60d7dc1cafc6f3cbb99c74"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_line.gd",
+      "sha256": "7d6f67e152334bf9b0a119f4a03043fa2e188683a76a3bc11ca01455f7288937"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_line.gd.uid",
+      "sha256": "84a62ce5e3eeb83f8a3dd840a6014e9142ea7a4a7c352c7b376ace6cbebcddf9"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_manager.gd",
+      "sha256": "43aa046e26921c40704e8bd58f6ee2e057264a2521b8b218842e132250c820d4"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_manager.gd.uid",
+      "sha256": "079d4b3de2c0226905bcc8b068a0bc2664c2285edc198fbb7ff616f78f4cff7b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_processor.gd",
+      "sha256": "b6d4a0c6a5f5998175882ad28c7a05aba147cedca0a5d0329f2bd29795fb8d5d"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_processor.gd.uid",
+      "sha256": "da7f416cfad75d8403389d5e16a6e339ec7a4337443390ab9d163098e6f5c0d7"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_resource.gd",
+      "sha256": "45f82c106b0278ae5f7e348d365f3e30d60b037d455088d8f9ba9901aa172b88"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_resource.gd.uid",
+      "sha256": "1cb23bf8b5b94c7b057431c4ff4fb44da91e1e3f855041343c28b231f0915ee1"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_response.gd",
+      "sha256": "2c1731d257e59a8475dfb369ac0afa7859bb35612d7445c30d231d0a2a2b9124"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/dialogue_response.gd.uid",
+      "sha256": "a2cd3385b6c1227449542fbe9bb3b11a87dc6025e4193e0c1aa3b1af6e223be8"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/editor_translation_parser_plugin.gd",
+      "sha256": "e3d212ba287a5f1b34bf70553095dd8704d3fb686f461edb4998b0243c70ab86"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/editor_translation_parser_plugin.gd.uid",
+      "sha256": "bd01d68bba4b467e48943fa4e4201029ab166781f1b59f55d4cad29aeda91b9a"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/example_balloon/ExampleBalloon.cs",
+      "sha256": "8945e0dfea48deb2ee5273f25b64b85489e62375466024636c632557761caf19"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/example_balloon/ExampleBalloon.cs.uid",
+      "sha256": "0699aceb82d451f73eaf8f4abb5cfb40cfc454bc63deb6c2568cc1a5734a0a29"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/example_balloon/ExampleBalloon.tscn",
+      "sha256": "d060b9de012d701fc12860a5dfe76dc7be6c73cd1b3121ab0160f59d69c72895"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/example_balloon/example_balloon.gd",
+      "sha256": "a9537502daf93069246839fa0c0014074f45d0a198c6dffab8c7d33a37638c3a"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/example_balloon/example_balloon.gd.uid",
+      "sha256": "2a23415966d45320ec8c7b45a11c244b9870b5ebb2f4d55d1b6c4bf84be3bf7f"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/example_balloon/example_balloon.tscn",
+      "sha256": "d1ff4d78aacf3da2c305c863b1dbb62307a20b9eb3de96c7319a9cfb5156c78c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/example_balloon/SmallExampleBalloon.tscn",
+      "sha256": "2692de1e0b9b26714fd8220b56c55dbfdc72712df2f3df15ad7b595fd47a718c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/example_balloon/small_example_balloon.tscn",
+      "sha256": "3bd12ef417b247147a27f79aec67d35e971838985b0c422fa13b19fe71b6ac2c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/export_plugin.gd",
+      "sha256": "8f184401c50ade4316f34241d0ac0154b574e85e35e1638f7add57fbfddc2ea5"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/export_plugin.gd.uid",
+      "sha256": "1d10726c6d947f08ad6fd1e3e81169b4cbf5fdd9547250e16e1c53c9b1dc3d5c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/import_plugin.gd",
+      "sha256": "b2836c64f5caa99e8615632070a88eb9c711f0d7a5b9a29026bb57f0249b80bd"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/import_plugin.gd.uid",
+      "sha256": "adde7ffc6ae7ed58ef1734c8a083bfab4b27686f9553a5f42e8be9ccc13d2ada"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/inspector_plugin.gd",
+      "sha256": "385dfb904a2121bc01161bfa36684ef29d1405e44480bed255c540266bb63900"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/inspector_plugin.gd.uid",
+      "sha256": "05e9a5072366cb0dda04b4da69b078bbad814d22f26fbfe9bc00e60f1483f5b2"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/l10n/en.po",
+      "sha256": "b25422b36d118a8a06b6c220f38fab1f9d0e0dc73456ea0612ff995b0589d6e8"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/l10n/es.po",
+      "sha256": "cdc1c204464328deb454504f69445861670b70964d922a7630fdadab7077f336"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/l10n/translations.pot",
+      "sha256": "27eed4e4bf4efbd59e77327d2040e4085c84cf2559fa511df16017f97984be82"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/l10n/uk.po",
+      "sha256": "58a1b5d10b2cd063e1477c0b5c88c95a30903099bcf2b53e964acb1cc7aa6a34"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/l10n/zh.po",
+      "sha256": "d859c1ad1b87ae4c1ee966a2b39053cf6151b6b637d752969d04602d334ca306"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/l10n/zh_TW.po",
+      "sha256": "712be3b94f444d879e5689b1adc2f6f3cb387834401190e165e24840c0e5e76e"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/LICENSE",
+      "sha256": "21c98fa971b5dd23754a5974901df83c83aaebc351c4f4db60e5615f0571ed8b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/DialogueActionable2D.cs",
+      "sha256": "ef25b55ae890807a59cfae82a32f17afbfa30f12bba0771b2ecff2626e165dbe"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/DialogueActionable2D.cs.uid",
+      "sha256": "606161df9b058c3a8e9e3035a54b3b3718ac2aabce8c6025fa909d0036970079"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/DialogueActionable3D.cs",
+      "sha256": "357edd8d04e984c9cc27332b3a531f46d9a0e2a3d565884666a4a23c5749ed14"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/DialogueActionable3D.cs.uid",
+      "sha256": "3bb315050988eacb648b8c61c89a0e641426ea9bb5dd524262cf21b97e05a7b0"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd",
+      "sha256": "966b000bbdb2594a6313d28850e47d2e6aca8c85188567791555a4718a1c5c12"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd.uid",
+      "sha256": "33b8fd69d323f69ddca97b9bb2768b24b68669edf7bd988afc3252a8a2761bfc"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/dialogue_actionable_2d.svg",
+      "sha256": "3db802a2eb10630897cce954d6e4957099e0110932b79dd2d30db23f7e054d8a"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/dialogue_actionable_2d.svg.import",
+      "sha256": "e0ae833354ec483f532dcfd82f2fffd26ed9321900e94dd795f5a50c6726271c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/dialogue_actionable_3d.gd",
+      "sha256": "af078e613d0f4276f01a3541cf590297b368feed7e83ff13212653df2cd432ff"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/dialogue_actionable_3d.gd.uid",
+      "sha256": "c818e796177a1a2db3be1ea5fa8518a5c98d83a33c16accbca43ee1727b2f6bf"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/dialogue_actionable_3d.svg",
+      "sha256": "e795309007560f7c78c775f1389d34897f1736bc04a4537bf6a7d22f3a98989c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/actionable/dialogue_actionable_3d.svg.import",
+      "sha256": "033072755272d8ba6525d10ee958cab499fd92e4cb149485eb7c833de8d8d85c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/context/DialogueStateContext.cs",
+      "sha256": "78869308ea1273a4a6922ed87449c83dcefbfaf63572af16478aea1c1b57dc68"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/context/DialogueStateContext.cs.uid",
+      "sha256": "06f099f5421157289c0e7b9071219fb385ec725e32e1a86d8f6416c7aacb5e21"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/context/dialogue_state_context.gd",
+      "sha256": "4974c4bc71e0102734612c06530817aa5ca9a2a2a0fbea48d6c366465798e4fa"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/context/dialogue_state_context.gd.uid",
+      "sha256": "bae91a93bff64b515a70d19132f811e952e4347c608720c698cd78ebddfd7f90"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/context/dialogue_state_context.svg",
+      "sha256": "c654b8a7e7b643e9705a882a750abd9ec1434d3d35c1a113b58dd7818340d4ef"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/context/dialogue_state_context.svg.import",
+      "sha256": "5d6b313e93bddea3195429e4da2e01333f26c87158d6aa9ea8792188eadd1fe8"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/dialogue_label/DialogueLabel.cs",
+      "sha256": "e93e498a64c1205558bc4bca517b2ed32730a9d7ae06774c71ae65e28478970f"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/dialogue_label/DialogueLabel.cs.uid",
+      "sha256": "c972d4dfb47c7e524e89d4a5d17198eef1a98455ceaf1becdc4aa93bc4020df0"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/dialogue_label/DialogueLabel.tscn",
+      "sha256": "7bf58c6cf7bcc841bd36ac771b34bed4c3b51e5a14d439a5013525ea8479de37"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/dialogue_label/dialogue_label.gd",
+      "sha256": "1a31a692f25e56e199204ec9aae40de8fd50a59a293807eed20ef63ffb8b234d"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/dialogue_label/dialogue_label.gd.uid",
+      "sha256": "0b76251d186c91666abdc1dade25305cee27cf61f28c047472cc845feaf8add9"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/dialogue_label/dialogue_label.svg",
+      "sha256": "f83d89f928194677bad7822eed96a6f43d6869b63801fb756328b5bb3c98c30e"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/dialogue_label/dialogue_label.svg.import",
+      "sha256": "f38898e46b826d2f4a40adef976d78ba097958478ff63ddbcf3aac68ba1226d9"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/dialogue_label/dialogue_label.tscn",
+      "sha256": "23e79e6d267ca6dfbd231757316d4052a9dd617540d79c360dc63fae763f79bc"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/DialogueMarker2D.cs",
+      "sha256": "a2babed0d4c44bddb6e2850168b960d9a965800cc7721142acbcb7ae9e63ca76"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/DialogueMarker2D.cs.uid",
+      "sha256": "88b039182343431153d9c1de82073736bc9ee5d701afda6f96fec99816b75cb8"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/DialogueMarker3D.cs",
+      "sha256": "062d5d8784d21a91bcbcd7dd07ca7c398c8b3da5fe660e72f7e5637fec144432"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/DialogueMarker3D.cs.uid",
+      "sha256": "0e171728110b1f1fb8e5024138727fbbcf5b9f7a4e86e6a33418a1e9180c5f8c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/dialogue_marker_2d.gd",
+      "sha256": "d261f3e1cc142290603ac8a77e6b5d3576aec02f4e7678218f2b87c774433f69"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/dialogue_marker_2d.gd.uid",
+      "sha256": "e4d2b2eb7bb3ba56f98d71633fb883e19d3f6f6fd6571c05ff2146eab676492b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/dialogue_marker_2d.svg",
+      "sha256": "5448dcf2d9c3732df0830c3f12f57b75a0201a2e9033c849d6282c638230d2bc"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/dialogue_marker_2d.svg.import",
+      "sha256": "5e62dbd7df76dfa18b8286231f4ba0d92cc4698a119083daae215bd8cb569104"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/dialogue_marker_3d.gd",
+      "sha256": "2fc46f2ee3b54cd02dd0e05327e3f9d8bc8740d18f086321fe915ecd901d7f96"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/dialogue_marker_3d.gd.uid",
+      "sha256": "f706a5173ccc1cf232eac03d365082bb41ad21d4b959a0fa7f72cf43e1161f9b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/dialogue_marker_3d.svg",
+      "sha256": "eab22636c7f6c4c721d4c8d063b80e3b78cef6d50658b6188ba1f16ecf81812b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/marker/dialogue_marker_3d.svg.import",
+      "sha256": "fc50e4e3eaf97de7cf4e8d7b16ecd0b7c2ea4ad67ab64dff1abbeae2ea5e4377"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/responses_menu/DialogueResponsesMenu.cs",
+      "sha256": "63c056c6e8501c79b18d2e5d55c48ff897b0378f9246c9140243acf738b68a8a"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/responses_menu/DialogueResponsesMenu.cs.uid",
+      "sha256": "7e03fcbef8cee55336df0f2e3055b871f68083ef3b8b2eb036ff8207101e9585"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd",
+      "sha256": "2c39c712f1755ddbabdff4b542a0dec42675a14283c1b71043109dfe1be181f5"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd.uid",
+      "sha256": "c82dc6b07454e00ef71fc887d03ba47b2d2739471d14333b3d681c24c2bbd30b"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.svg",
+      "sha256": "cd748f34361dfdede421a4d058fd916fd6541f860181b1740adade0bad57ef16"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.svg.import",
+      "sha256": "9213957de5bbae53280cdae02f5a40823296599bbbad6344269a32836583e0d8"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/plugin.cfg",
+      "sha256": "413fee5e077c4e542d0b23ef519057c83c4e28e08d73e6273f22f7c5ce2e5cbc"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/plugin.cfg.uid",
+      "sha256": "7567096804dd0e94fce0337d6aa3aaf465f719dfd650b2b3e9fce8f679a38be4"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/plugin.gd",
+      "sha256": "d316bb2c972179b8bac085f3ee74723b7a51879bd610f87f3688167557e86a06"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/plugin.gd.uid",
+      "sha256": "41dd74f6c7ec1f4d1494f1ba40a52ca9919c9ab5e3c519d75854a2aa9e815d53"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/settings.gd",
+      "sha256": "549a472e373f6fbe949040d98e03ffcd1f8fca04ce25dbd01a59e1773dd0995f"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/settings.gd.uid",
+      "sha256": "67994fa3b7b1507746d3851a908cc3f893e4cfa2ff852d0eb6099f73b6aaaebc"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/test_scene.gd",
+      "sha256": "90af546838b5f1a8b5db51d838c4e89cd8428b5b4e95a8a797611c953b14ef89"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/test_scene.gd.uid",
+      "sha256": "fb46fc1cea2ffab56e51749f72d5ba3f6c9ebe1f689cb47b0ac4bd957351ca90"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/test_scene.tscn",
+      "sha256": "b31acd01b3cf2ba69100dad709d070932a45f801895a6b69b0e57356e9033921"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/builtins.gd",
+      "sha256": "febf2a0f7319abe949dd4d99b7d82b9e6b9ca2e5a0bdb31714b48e7078110822"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/builtins.gd.uid",
+      "sha256": "c952760164336675d85a55cea5c8a5f8289214d921f5680b46715ae2b41127fd"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/dialogue_cache.gd",
+      "sha256": "834ddaa8b0f8d6a50ccc0fe7a4a94e8610cb7d5774f7542aac0d11aedc90e8f2"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/dialogue_cache.gd.uid",
+      "sha256": "5b6d476d38e84eea5103783e9848a757e916484089a02fbd1966a2b88703da64"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/error.gd",
+      "sha256": "bac365de24504db432498da33173606f24e429e99e670d11de6b6bf6ad349c98"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/error.gd.uid",
+      "sha256": "1fa4e9c67f622eb32f1848e0cf53955a67e6c3d8ce0fdacdf6a22d45f7b3ea96"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/theme_values.gd",
+      "sha256": "8f6ea9a61130377ecd27ded48dd6c9cf9d384a50eb78c3cc6e49470378686b2e"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/theme_values.gd.uid",
+      "sha256": "300476b36b51f5e9e20350d8124d0c1aa97d75f93811888e5a62665e64e21ea0"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/translations.gd",
+      "sha256": "f573c1df143e24c9832e6ba09d758f61fb4d655d08022d51ca604c9fdd05f976"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/translations.gd.uid",
+      "sha256": "2abe02bc51f48cf5e1473c65b4c84d946946086ff2753eabd0d08cd66c241e8f"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/waiter.gd",
+      "sha256": "81fba20af61afcb6fa73ddd423025ead4480862aea6a3e6be51767b07de45a3d"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/utilities/waiter.gd.uid",
+      "sha256": "c1beb0b7b8b73d1228ded81be4f759ea82efaf4f1d30ae720a273fbc1799a98d"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/debugger_view.gd",
+      "sha256": "2565e458ac6fb2b6e924a2461730533625df1c464472a9bb34dcd258c15c8528"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/debugger_view.gd.uid",
+      "sha256": "478575d0c2b0aff458ab3cab00fefa55f989ccead12e418709d2853f1240e3dc"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/debugger_view.tscn",
+      "sha256": "a76ba9037176870eb46fe1562d8d88d0cf44877018540c7d1ab9f494401ae851"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/find_in_dialogue_view.gd",
+      "sha256": "3398c7600e261f57ea4c0f34a1945946dd3a2fd69e07ac35029ca82c9fc2e30d"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/find_in_dialogue_view.gd.uid",
+      "sha256": "d497bbcd985d1d6b5da1542ad733cd3a0ba0c17a94fc3e740d66213c25614760"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/find_in_dialogue_view.tscn",
+      "sha256": "f0603b4a049ef28c33cd833187301b20e183368871fdb21e45c9c40e0622da29"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/find_in_dialogue_view_result_template.tscn",
+      "sha256": "8268d5039683e442ec36224fa790b4ff5ae45aea15c9f24c64f79539cd26b8e5"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/main_view.gd",
+      "sha256": "d2e6d7032bcec33446cb6bd96bc11b2936aeb63f357e7fcd0c8872168cb77d8c"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/main_view.gd.uid",
+      "sha256": "158077448303695d0e236e31014e6f8fcf996fff85ce04580813ed132f760731"
+    },
+    {
+      "path": "modules/DLG-001/plugin/dialogue_manager/views/main_view.tscn",
+      "sha256": "fa3b6b54f350492e1a27532ddee799d69c07980597d218fbd892f1c08a16578b"
+    },
+    {
+      "path": "modules/DLG-001/preview.png",
+      "sha256": "e4fc57b237b669edf0219b5f917305522eccce0c2d68df7eb12508c82aeed77b"
+    },
+    {
+      "path": "modules/DLG-001/README-AI.md",
+      "sha256": "0ae9f6f52e9a23af890c75aff706f6b333a8b936014f229c411d9962cf4a7e2a"
+    },
+    {
+      "path": "modules/DLG-001/runtime/dialogue_helper.gd",
+      "sha256": "ccc516f57c8575ac49ee0a76050319f5c8ec613d661570cd97110d409e98c235"
+    },
+    {
+      "path": "modules/LIT-001/LICENSE-Lit.txt",
+      "sha256": "677281229a16439b6f05d650601fe7031961f18eb9835258d127e34cb23a366b"
+    },
+    {
+      "path": "modules/LIT-001/module.json",
+      "sha256": "897a8da1a3cf55c8d24732ba1c73486bc3a31cec194db04fb31a598ebc8cd33b"
+    },
+    {
+      "path": "modules/LIT-001/NOTICE.txt",
+      "sha256": "09c7cabe1639cf2b4554f3d79d82de649c80ceedc5e6bbe5b69a4b7327f29fd3"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/branding/glitch.mp3",
+      "sha256": "977519df00a8d42267e124f85ba8c85d1a15a4f33f3d5b1296520f0a912a441f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/branding/Lit-Logo-Text.png",
+      "sha256": "0b0fc7a2c6d8bf924e52d7534c9fecbee26bfa2fe9d546f1d6a4fb278c4f3a17"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_export_plugin.gd",
+      "sha256": "8dcda2e1856810ab18e6744a63d882694c1ab85947753a9da31f03703e7d12fd"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_export_plugin.gd.uid",
+      "sha256": "76fb0ba539452f9adf9c025d317ec8c6652c94a61efcaa719e4d4b857454c25b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/conversion_maps.gd",
+      "sha256": "d323a7205a99e0ffd63ae014451b585f25ce75910637b5bf601b0c06e49c569c"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/conversion_maps.gd.uid",
+      "sha256": "89ecbb5e2288391f0524aa6c0b53e12be6672e1e64d74257a202e531230e5e75"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/receiver_materials.gd",
+      "sha256": "a2f54b9462a5f8873ff64c0b4415d7b4d6480903e370b8cc4f458514a006b8e2"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/receiver_materials.gd.uid",
+      "sha256": "f084feacfce101bd5f79c02134376e28c727de1d8bc02480f27b11538ef2365a"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/report_writer.gd",
+      "sha256": "bfe8fe59adcd08c768ab48ec39e666073413119eef9f462bc3cc28bfef65f2e6"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/report_writer.gd.uid",
+      "sha256": "df9423e458cc1f3af0b1080875cb240b3b523e71a219397240a8f7e428fa7bfd"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/scan_classifier.gd",
+      "sha256": "23d96cb294ac89801d5f70963670ee3f118eee60972594c4aeb467fa8a114169"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/scan_classifier.gd.uid",
+      "sha256": "60421a064f8c6e594647cef27f6f4c575a499e87382671de52c563fb4b030c2a"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/scene_converter.gd",
+      "sha256": "1c68fbbfeb502ee84ab07bf7f7f8266afc17f5671486239a337bd559a589203f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/scene_converter.gd.uid",
+      "sha256": "540752d1570066d850e7227a6c4f68a74405d6f78f42afe1fa3de75fc147e3b5"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/scene_scan.gd",
+      "sha256": "51140020a529c294baf497a21d87495102b1df764c396088ccdd15b55a2b8662"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/scene_scan.gd.uid",
+      "sha256": "d9c4d9cbde5eb3b121d51a36c00a98cbac96135156f1c33d9ba8a4ae5e17e24e"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/script_rewriter.gd",
+      "sha256": "915e80e8c6b79f28d65dc38666c4ea1dc2e3a3086f862944b831929d710017cd"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/script_rewriter.gd.uid",
+      "sha256": "a442fb637642224ca150d3a63c5f93dabeee229a3b04c4c427b1ef180af30878"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/script_scan.gd",
+      "sha256": "6c6c92460188d51dce1716ce030f8f00311761fe7793276c85bdb2671dd87aaa"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool/script_scan.gd.uid",
+      "sha256": "388be74a6f5a872a66b91212ca57036cc9f06f2f7ba07924aba0dd1c5ad7c0ff"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool.gd",
+      "sha256": "0ceb7fa8da990bfb6809d58611e1159e19be8f4f256dd8023ddc514bba39cccf"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_port_tool.gd.uid",
+      "sha256": "a9becba9c625f54ef76030b66e2ab29fe8a0270791e16e239f39011cf4099023"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_post_inspector.gd",
+      "sha256": "c864d54191a8b22cfe617d144b3c997aa664b1e017f6da7210807e74deba0c95"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_post_inspector.gd.uid",
+      "sha256": "c2e83f978880bda757a40604706443ff46fa54effe4968dffd101cbb6db09b9e"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_precompile_config.gd",
+      "sha256": "2dfe3a5030c373740e698b696371c5e22e570345953f7b86af99ec1b3af5921a"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_precompile_config.gd.uid",
+      "sha256": "e95e0ab80866655cf658cc16017ac7453bf947d0e4d1be10f5585c8cc3ea3592"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_receiver_inspector.gd",
+      "sha256": "5d73eb72191b780b937c6aa31a96318069208995b95ffb94225dde647c459a67"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_receiver_inspector.gd.uid",
+      "sha256": "25e2c280872e499c027360fd82b8d326494d08206c841d29aaa9338ffa80116b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_update_tool/migrations/baseline_schema.gd",
+      "sha256": "a4935e36561179d7cac00c1644d982dee80e8cb21aa885fd070d952f1aab2cd4"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_update_tool/migrations/baseline_schema.gd.uid",
+      "sha256": "f96a4c8e00da5f0cafc0cc5f49ad428d810d84103477cba266a551aed1980b32"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_update_tool/migrations/migration.gd",
+      "sha256": "25cbe73f6010a3422d255da01df8af003b435c37858267a6527c8fe6326bcd5f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_update_tool/migrations/migration.gd.uid",
+      "sha256": "d9c7c73fe5490165c37719e8e8ffbd86bfb13a753afcf5ae3320e45266511a2e"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_update_tool/migrations/migration_registry.gd",
+      "sha256": "cc2d2737c08cea5ba8ab545fb23ab9e910c7374e42017486c8e98fb7a32999d3"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_update_tool/migrations/migration_registry.gd.uid",
+      "sha256": "c60ce19d06e6f0c254eb11233bd668b838458d13e8f1637e1a9c1e733a44af66"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_update_tool.gd",
+      "sha256": "b0ad31aebacae3dd3b01314e37a3e90cde9226ffa49aab123e665373915be1cc"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/editor/lit_update_tool.gd.uid",
+      "sha256": "9a26f2a9bbe77cb9f5083e9572a2d4b314b88aaa2fc44b38a96f399e7a3a3867"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/icons/lit_animated_sprite_2d.svg",
+      "sha256": "d037de261ee9d760ea0d3afb6fc57e712e2bb75a4562d069f021efdbe8a10ea7"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/icons/lit_canvas_modulate.svg",
+      "sha256": "224503f673b8177122ab3f273735c7f30a3029ca0b07394b6392536a71b7f1d4"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/icons/lit_directional_light_2d.svg",
+      "sha256": "7e5633c8020f4625464534d23b33fddf9df0b9732d67a35cb08ddccbc76e4ca2"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/icons/lit_point_light_2d.svg",
+      "sha256": "1597912f4a1a1334439c2073d0fcef712fab49602eea74b09613b9e93af2b244"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/icons/lit_post_effect.svg",
+      "sha256": "39fdb3ab835aba9e97dee8483182692ba17e6c9d47648181468f06e90ea6acb0"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/icons/lit_post_process.svg",
+      "sha256": "d4a784416e7a81fbb9e66512db2e68dd8f6c8c60c18af7bb30a704f247829399"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/icons/lit_spot_light_2d.svg",
+      "sha256": "9d360d2447cace591d0437e425975033c10bff1ae16460f6878ba24725fccf6f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/icons/lit_sprite_2d.svg",
+      "sha256": "e4d0996a86ad78b2ee782b4d39c8abcb8fd4d0c0901ea7c53dd833b31985a038"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/icons/lit_tile_map_layer.svg",
+      "sha256": "9e6c5be1c3e2fd44e32fdc71198a96890253acce49a47c142cb88e3f7f7d6db3"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/LICENSE",
+      "sha256": "677281229a16439b6f05d650601fe7031961f18eb9835258d127e34cb23a366b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/lit_plugin.gd",
+      "sha256": "c0e5f249fe9d1d6a839374d157c4ef2c12a3c2eb1f67f1372beb6647ddf12c53"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/lit_plugin.gd.uid",
+      "sha256": "78e8af484c6d119c01148198c0fb1da622b52fe714286915334482b2bb0ac316"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/luts/lit_lut_cool.png",
+      "sha256": "9ff5bc29997736d29f563ce4c3321134e5eee24a5e1d1aadec9935dc6c5a9bcc"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/luts/lit_lut_neutral.png",
+      "sha256": "13c8965525a994327026c18bfde3e3cf7b5e830d2fc8c531dc8c618ac8a5bc2f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/luts/lit_lut_noir.png",
+      "sha256": "a9ef22f6a8a3b20081a403337bd9059731e20ba078993239509a8de4b7f90016"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/luts/lit_lut_sepia.png",
+      "sha256": "88f3b45e961b4cded910326633035648f07cfcd867111c53082e6d7c31b8bd14"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/luts/lit_lut_teal_orange.png",
+      "sha256": "e62ca3fa971db82ab0afc8136d6c5dcc2d4a48e5c124850e257cb233a567f99b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/luts/lit_lut_vibrant.png",
+      "sha256": "0a250325b281a2b56bcd8dc6025f29ece30c4dfc62544632a072daed0e1816d5"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/luts/lit_lut_vintage.png",
+      "sha256": "9d8ef7e4858873728e6740c788763dbb218a1d60a5bcb74727e4d93887cef22e"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/luts/lit_lut_warm.png",
+      "sha256": "b6af788e513c7a64002fcf7122460d96e7e68e0ae837d25b7ac54c055a27526b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_animated_sprite_2d.gd",
+      "sha256": "4ca7232050c5e8ce91cd87188ec4fff083c9abe06a1c59cd47bbd3da23e5bebe"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_animated_sprite_2d.gd.uid",
+      "sha256": "b0a8275103b05560f7550174a6094460643ec2114973fcd0dc1f991375b08af3"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_canvas_modulate.gd",
+      "sha256": "e2823468f6a731cbb9798ea004c3faee596db56aa0a9c9d464dc07174d9894de"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_canvas_modulate.gd.uid",
+      "sha256": "7a967bd17376c2edad058b0199bfe85f2748b2af89e7ea307411ba042db1aad2"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_directional_light_2d.gd",
+      "sha256": "a98402eb0ba4255aebb04e9b0ee3ba53bbdd6a3e9152d3c9a56f9381f40d12fa"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_directional_light_2d.gd.uid",
+      "sha256": "983a37d9527c32fd3406d484878e8afcd7aa540323eb23a9eb831025c2175704"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_point_light_2d.gd",
+      "sha256": "53d0cf3c0c72eada961463d739b9e9c3b8c21f669f8968ebbd3906c7b8beac89"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_point_light_2d.gd.uid",
+      "sha256": "20ebe56afc9610b70a8a4361e3cb6ba20974a30b4c39701017bde89fff31a275"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_post_process.gd",
+      "sha256": "5fe93e8030348d0fc8fcf152f1dbc8e653793e8421515004751c3854f1730bbc"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_post_process.gd.uid",
+      "sha256": "f009b69c1cb235b4b34dd6d684a5b2d974841f86a5fc551aac0f193390944bbb"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_precompile_overlay.gd",
+      "sha256": "e0ab88825088aff5792afef5b279b378a9d453bf829ee5e3fc62c337933cd298"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_precompile_overlay.gd.uid",
+      "sha256": "274b6250828d9294d725b3d0503095fc20feccb58b8c4e185a747c758bf1d820"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_splash_screen.gd",
+      "sha256": "56765ef322aa3f006721e89b6f0b427aab8f528842c8830121a4c80dd4a244ea"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_splash_screen.gd.uid",
+      "sha256": "8cbb1b5b9061e84d9ee08a5bae231d694a24da35164e648657442c995ad1fdb8"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_spot_light_2d.gd",
+      "sha256": "cb0b23979307c89edf05807c955e23a3dc67fea06eb22fbb6853fb221e534b3f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_spot_light_2d.gd.uid",
+      "sha256": "d927b710584c75f19f445be8753da9e911d16353787886acaa6dfd48c55de67d"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_sprite_2d.gd",
+      "sha256": "7eefd5911f473748fc37e918baf8dedfd255d14caed2d430cf745766760cf76e"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_sprite_2d.gd.uid",
+      "sha256": "2f3f827ce620461496839a189f7b958ac0fe3f33bdae7109c76e6ce61b7cc109"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_tile_map_layer.gd",
+      "sha256": "9afba0dec068e71a2bb5c037694c5b4708a3b83a241ffd59829293f31109a93f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/lit_tile_map_layer.gd.uid",
+      "sha256": "f0f4abd838b032085a5072681fdab521e4bfba66cd25b74fd06f61b08dfd6fae"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_aberration.gd",
+      "sha256": "f983ac39f8a9d3de034798c4ba2c41448237750934792689e1647ff8594755b2"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_aberration.gd.uid",
+      "sha256": "9169049d7cc24e6b76622d8cebeba03533702237d2d53cd86a77bb78617dfd30"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_auto_exposure.gd",
+      "sha256": "94cd4f8c69181885875c3c2ceafab42d6c1f33a4c84bab99d55a72b58768e577"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_auto_exposure.gd.uid",
+      "sha256": "be7d1e5312841631428f0148600eab39442abb150bc2b1ffbdf31d8087f30e06"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_bloom.gd",
+      "sha256": "1c89362ca7ca81cf4124e7d714f7726c0e178ef34cc50d6b78c668b86d7042be"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_bloom.gd.uid",
+      "sha256": "ebcc2cc1c1b9a9e6b18174fe403c6a2292460b86d442d70fa3c8586a3be76901"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_color_grade.gd",
+      "sha256": "c31edfb815993c275fe385b29d05c36e6e6322024116591633be25d69c599e23"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_color_grade.gd.uid",
+      "sha256": "aadc2a7f94f82ba14d806fd293d914551120aea42d5cadcdd2f0798e2091d5a8"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_crt.gd",
+      "sha256": "c70a495221d07ce8487711fbe1aa3fe7ad082203f9c608af89a1a15c2886b162"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_crt.gd.uid",
+      "sha256": "bbc014e44d4f1d1fcc05f0745eacef767d067eb9624df5768d9c896fa05b260c"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_dither.gd",
+      "sha256": "f05b02d626e4f77f723ba47e7ca71368ce16bf10ed4c67138cc0a07d3ceb9351"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_dither.gd.uid",
+      "sha256": "a230ee1c14a92fe96b51d510252232085b909d5e9c5842a79010a1b3f97091e8"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_effect.gd",
+      "sha256": "54ddf18d9bdc4023131628b91ffdbf12f171c069cf9c5ee5cfc122923f69e6bd"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_effect.gd.uid",
+      "sha256": "c3ff50b249997693abf6369c40cdd65a244c04806554df34386a2dedeaa84ebe"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_film_grain.gd",
+      "sha256": "3f0152d4931cde9c6452b94968e35cacc60db01cd2b46c91bf3191890e9c57ad"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_film_grain.gd.uid",
+      "sha256": "9f9ec9a89f4e2beb3d75a65f4ced4c10e3eeb076b1815e224b7840a1c0d5fd21"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_focus.gd",
+      "sha256": "543d203970b71c16ffe563fd82c581a790baba6cce68fcbb092bca4e95b4d516"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_focus.gd.uid",
+      "sha256": "a9dd24bfb7582ac69e7a232fbe92f4d6a8e07837e749f2eeb730ce020746789f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_glitch.gd",
+      "sha256": "33b7a1c196b5518fd0c0f1d08f28cd0ac10b9ebb71fb630c92608a2ca0060c44"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_glitch.gd.uid",
+      "sha256": "47ace382901969127dc8c6ddecae726c25d5024022edea05c4c987e7e3122bcd"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_halation.gd",
+      "sha256": "f2e77a19ff26560abe5e56c0e6e8b9f0ca4990e62e10791cb64fc6f39fb62bcd"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_halation.gd.uid",
+      "sha256": "869c54fece6527b4d0708101e89a3d9f1777585644e2ec8b5c51947fc1c60e0f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_halftone.gd",
+      "sha256": "ddff93ca50af6c1ba21a7f1598f313394e88dadb28c70e3266127a4c99c4b58a"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_halftone.gd.uid",
+      "sha256": "3dcce1c7acca542460db6459bb3820849301b9872e7a64ec62e2b4761b86bbab"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_lens_distortion.gd",
+      "sha256": "b8daf58fd875eae3a3325911458f18176ee7ccfa5fb06c87d44f57cc2c4815b7"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_lens_distortion.gd.uid",
+      "sha256": "2ad29e25cabe2600dbf14d1edb9259e0f2c3dfb92bfa3148bd50198d828e48dd"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_letterbox.gd",
+      "sha256": "282378930715ad9ea7cb2a3911d3f845b1c943deaf2c4206fafcdc5354d3d5a1"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_letterbox.gd.uid",
+      "sha256": "18adca6848fc1ba792d08baa22fd92c8dbe92ee31135c74c56bf409e515a6c4c"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_light_leaks.gd",
+      "sha256": "7174659a6a73aad20ac442321b66ffd1a085123d3b990f54fe5fe2fd0fb52e32"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_light_leaks.gd.uid",
+      "sha256": "fcea09ad4ee31bfd4b45cefeabc798f2560a95b0c3c3a1240ba44eebfc4a1976"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_lut.gd",
+      "sha256": "2109f048120b3cc2a6d3698e2baf41e787864e02b87c189337d2dd20ba665908"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_lut.gd.uid",
+      "sha256": "f811c53c07f6c6fb08ec97f762b035bb6786e5501583b5e227ceff8bde385819"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_outline.gd",
+      "sha256": "23b8dd384e11c455783ff8964a67a49a894466c70b1b2fd236487147dc1a3f87"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_outline.gd.uid",
+      "sha256": "b3f1d1fdb3c59f4284e3895dfd1a2f85a39075c38dd8aa0e4ca86c83c3ebfcb7"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_pixelate.gd",
+      "sha256": "97ea24fe7acf815bac43a638e047657c3225307b155a97ce7116631114e9a906"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_pixelate.gd.uid",
+      "sha256": "11d90eee53b009ab7c9c03a8ca5408a7574c27a6a6f96492b611ff39770334cc"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_posterize.gd",
+      "sha256": "64ff810e8a34b7d3f57eed9a5233d98e4c668f59b3a99eff40e9e1ff2eca2f31"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_posterize.gd.uid",
+      "sha256": "1594822d387a6560c0f711131adb8dfed8ee028cf3763c2e7b382a8c1b5b4283"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_threshold.gd",
+      "sha256": "2c783cb3aa9d251a6f68e784952f50b8426ef0307e2f19aab4f0216aa799d58b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_threshold.gd.uid",
+      "sha256": "6631d9d157b77cb0bc3180ef25c311b056a54facec43b4f6c62fb27e1b8774a0"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_vhs.gd",
+      "sha256": "2cb9c8fcedfbca7434c5764da7f6aa10d3ec0a5b0b984f8adb96761fdb5afcb4"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_vhs.gd.uid",
+      "sha256": "f1fbbc15de0d41714ea1843195c57be848dada8508218ab155264306dc34330c"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_vignette.gd",
+      "sha256": "9cc9eb112152d28bff91f4e41fd35976250b3375fd4fe95068733857ac47ea90"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/nodes/post/lit_post_vignette.gd.uid",
+      "sha256": "725ed13a4125ccd839d2383dd5ed494265c4585e35f394dee6ad7ea03da56007"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/plugin.cfg",
+      "sha256": "bc6df42aa941741c9c9f2d9123dece321abc128a45b3c8719b39e74d7c0fe4dc"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/README.md",
+      "sha256": "d6199cfd525c8161a9aad14af917dfabdaef3b534c6af22455c8a28ad4db5136"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_cookie_atlas.gd",
+      "sha256": "5cfb510e85a29960244753f6a5ff828bdda628763e9b808903ba314270f7e163"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_cookie_atlas.gd.uid",
+      "sha256": "9d443b28a04edf3ff653f1762e72433c76fec610791859f91da0db631069d7f5"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_light_registry.gd",
+      "sha256": "49ff96ff61b969f63402eae6242bc5d1352de287bfdd14a6c3f86c1ab9db28d4"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_light_registry.gd.uid",
+      "sha256": "2499b07d51956b17bc4d6714b55e375054e31a9f5d3d80b763f3f531effc81b7"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_manager.gd",
+      "sha256": "c3e7bcd5969324b5e8934825c310913faca0bc592b36560965e88fac1da95eb8"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_manager.gd.uid",
+      "sha256": "447bfd5d415d563fa57b64a44959741014d6b9a441cc024bd8ff7363878a7088"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_receiver_helper.gd",
+      "sha256": "49e6abc9f75fd31cbbc15e9598f316fdf65b545791c399fa14ae349b904f6a68"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_receiver_helper.gd.uid",
+      "sha256": "396cd2feb53d2395f1d5a43470a93d7a709280e594a3c7bcc9a33b5c74c86c91"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_shader_library.gd",
+      "sha256": "2d6f5a6c4f825afcedc87b8f52d34661fa55df01582bccfd1bde720b95c39212"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_shader_library.gd.uid",
+      "sha256": "4e1f93fc0cd0c9a5a9ed7bec99585ac7be9e6695f8d50f9567bbb12cc8b559c1"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_shader_precompiler.gd",
+      "sha256": "058c12c2c3509478d6dde8d700b26958d048c350817c881756e5e16f38b40ce9"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_shader_precompiler.gd.uid",
+      "sha256": "88acadcd399238243976826474da940e76e2b77992f90a0ddc4afd29fc02f991"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_version_stamp.gd",
+      "sha256": "8cf6073428f4d8e9cf8dce012e1b7d79f7105901c4741f98b21fc6f05d32219f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_version_stamp.gd.uid",
+      "sha256": "2999944606c1be67abd45a2d6972ae0e3a1c0ef7d54f77b971973c6fd4fdb9fb"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_worker_loop.gd",
+      "sha256": "f25ce4583d11b6199b82cd8478bb0bc5b616101382546c565c89d3463f7e87c7"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/lit_worker_loop.gd.uid",
+      "sha256": "a8337059b198dcf1b66ef3b296288a9c9a7508170c602318ad4cc0761402f0ec"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/editor_live.gd",
+      "sha256": "0103bf68bac931ea6ba9c6f4dacd3aa7c4a705cee84cffbcef69a828647d7af1"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/editor_live.gd.uid",
+      "sha256": "f00ecccc133cb42669388d003415e551eaa006801967ff23ea4f0f55dac077dd"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/exclusions.gd",
+      "sha256": "cf7c420a04ff7de0f9e05365eedf073283eaa296a7680af5beca927153c49240"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/exclusions.gd.uid",
+      "sha256": "abc3bb72e57816cf5a3c01303adb0df3024c6fa0903c2ad1983fcc8262871dc7"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/frame_context.gd",
+      "sha256": "52c35abe9110ea14b29844e7ba710aa9bdc61a006f0cb29383eb44a3de46c159"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/frame_context.gd.uid",
+      "sha256": "5614527b018cc3ba74a88e7a8712a2430f1a19cbd2cebb902ac96afc387bd574"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/light_cache.gd",
+      "sha256": "b83f016efff45092214b3f0f36ca5deb71d5363d00805ccc0aa7fc9281aa00d4"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/light_cache.gd.uid",
+      "sha256": "2b3ee3247632a2d7f30bb5f2d28cd19c84633e988b1b6c140fecd42956ab4fe0"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/light_packer.gd",
+      "sha256": "e3eb2e87f38fe7d494bfbf487264603422ceb9c8b91c28eeecbdb18c38ac579f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/light_packer.gd.uid",
+      "sha256": "6663eb660189e809c0b853a7f6f1a81cc6b3312507246b07ccf439e6699f8f46"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/luminance.gd",
+      "sha256": "31d22beb797187e1ab401ce4ed84a3f42bf9c73ccc7b7e68bdeeb6b0c7d9c7da"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/luminance.gd.uid",
+      "sha256": "8c59c511e1a2a539e2733d5920d3114851223b1f36269c62c7ce9e4a30fac9d1"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/material_pool.gd",
+      "sha256": "024dbe99d10219aca8f7e9d8cbd8c2f2ed12168feb32f3792f9a72ecac5c5bba"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/material_pool.gd.uid",
+      "sha256": "d73c9970a4f74fa56b1bcad887de50a60872b6812edf91f8c026a6b6f43668f2"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/occluder_tiles.gd",
+      "sha256": "8c072d19266cf0e660293f8c00c443297d81552056e302083b9480060f38c6cf"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/occluder_tiles.gd.uid",
+      "sha256": "06568536353a748be429bc4c38a40ed2902340b0046647dbf3fd7e914e813c2d"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/receiver_driver.gd",
+      "sha256": "9ca80de3ffcfcb87e2a308af3376ac3d0d26e2e58337507cf47ac4cb877ee0b4"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/receiver_driver.gd.uid",
+      "sha256": "5fd39c5722eb980c23790fccdc2fd3207bf69e40d6987a34765314053f802949"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/rx_registry.gd",
+      "sha256": "3469655a84a2857174628bb02ea6a1033a7340467ddf6880a3539afef7f95504"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/rx_registry.gd.uid",
+      "sha256": "bdb73e321f5ca03fde894151c65f064d33f2ea459247cb284b2042aa78a06511"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/screen_tiles.gd",
+      "sha256": "06fae1131bc3a391333a8596e5c6e86d2db3ab72ea796a43654b6742794499e8"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/screen_tiles.gd.uid",
+      "sha256": "8eb24711164157cd8779718813b239e01bba13f841c8bbbdd15f92f1d1e38d1e"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/world_sdf.gd",
+      "sha256": "a0173632e1815fdf9f15534d152de67e61e0cdd3ed5a5861b6ef4a338ea28d91"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/runtime/registry/world_sdf.gd.uid",
+      "sha256": "3270f29e9751913e7a2595532de1498fe61e1d3fb55a7f03b7f918fe8b99519c"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_aberration.gdshader",
+      "sha256": "0cc9758a033d1360e66af85414e5eef6272f6ebcc481ba4260007b3bd5331c4f"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_aberration.gdshader.uid",
+      "sha256": "905175070bd4a39272a7851acc70daf3ce4c687417b761a201268793d0ea59dd"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_auto_exposure.gdshader",
+      "sha256": "b81d113d75f7a611eafe6bb904f44db7a35f9e29c28e33569636afa1db1d4bbf"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_auto_exposure.gdshader.uid",
+      "sha256": "a5210dcdafe4e3fa5744bc55f15cd04bc6f622169af6450a31505754f0fd1ecf"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_auto_exposure_adapt.gdshader",
+      "sha256": "7d4caa08f6889f13685e833479a33ff19de214ff6d9f6294203da2ff53247418"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_auto_exposure_adapt.gdshader.uid",
+      "sha256": "a7865abfcd3ac968e5a80c1e88f9efda169aa0de3f165c14fcc6ed70b94e28c3"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_auto_exposure_hist.gdshader",
+      "sha256": "7de0acbabfd7b86ec378a6807e7af209fc0923f3f7fcd3daf4d9298daad93a84"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_auto_exposure_hist.gdshader.uid",
+      "sha256": "7059bb06eb9d6b74774aeaab12c2a38730765825e3f177c8a876047871df27f1"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_auto_exposure_reduce.gdshader",
+      "sha256": "5ee2d1c1ff16b4a9e136b1a58c806d0903818e24706498b9b7cb899785104034"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_auto_exposure_reduce.gdshader.uid",
+      "sha256": "53c4be230f86ea07f0cc60c3e39e638a3b8d16bac54747df6e095e6117a1159b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_bloom.gdshader",
+      "sha256": "ac8f531642b661c362b59fa21019792031419993959381129c9707a49e4ba9eb"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_bloom.gdshader.uid",
+      "sha256": "73cc01c3b43428daba9a6870223b1bd750ae02edf6686ef3075d5a2f2cec2dcf"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_crt.gdshader",
+      "sha256": "72d8106e508ed5bb4d9ce17926412f5da83cf18e0f05c36575afd729a72f4123"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_crt.gdshader.uid",
+      "sha256": "d1996dbbc420f90c4c876a94352187c7969e6415086c6c8d44a7a3d3793e016b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_dither.gdshader",
+      "sha256": "6b2fbdc7125903e2d305679f76863a356695c1e5002c0964e17d0b3c613e514b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_dither.gdshader.uid",
+      "sha256": "0b8d028f6c2c8e1d4dcdebddf31e64a62f43ac86c5bce2fefe222b86d174fe06"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_focus.gdshader",
+      "sha256": "529024ba35ff61df571fcaddd895ebe7def74e0e7a3a6640ce59f3b85b3892e8"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_focus.gdshader.uid",
+      "sha256": "01948dac9a8bfbf5e541074188543af6d9abd3eb62a51f17f1ad2d2dc9f6fb33"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_glitch.gdshader",
+      "sha256": "6680ef1f1e34e97d4308bc94b5b703e00c3d8b033f0dc7d70936646db585e07e"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_glitch.gdshader.uid",
+      "sha256": "48f1fbead2169bf4a7bdb61aebead98d0bab3c4ee8a2818b68f998d07862566a"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_grade.gdshader",
+      "sha256": "d6d183b9b067a74d828ba1544abb4b4a6e9b25d39d74ab3723411c886effc88d"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_grade.gdshader.uid",
+      "sha256": "7696f6ab8ba6faa1321225425fb4daa9416637cd68e9aab10d825afc30d015f4"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_grain.gdshader",
+      "sha256": "592731101e61d28cfb594d7ec99adb59fb6f327984d97a0af1ae17743ee7a50b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_grain.gdshader.uid",
+      "sha256": "6589defed9d786bc1d25e50d9a8100e710a4bd74d5c30e4929b09b3a85c8ef54"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_halation.gdshader",
+      "sha256": "a3f3f1eeac0ab76a2ee1a83a7d005150f5a324e969ce2c52d597428bcc14f209"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_halation.gdshader.uid",
+      "sha256": "dc787d90627d302ed5441baf459170184adb3aaf49b3221ff035fdd205e03b74"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_halftone.gdshader",
+      "sha256": "538487f2ab96acc31b739ea68a6443043315b3501ddb11e70108546548379d9c"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_halftone.gdshader.uid",
+      "sha256": "52963c8877b00736f949251404837154e088ff4cd07e22e46d241374573a1554"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_lens_distortion.gdshader",
+      "sha256": "38f4490543f95f1d11f6fd59c5007809bfb37f93f67202d9e87da6f7eb8526df"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_lens_distortion.gdshader.uid",
+      "sha256": "c8887b40239174c7d8302d3b36bcb1d6ac62dc137248e3dbf5f453c37a401edf"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_letterbox.gdshader",
+      "sha256": "65299fd11a08206d1af60b18ac33f7a9cd0d43976581c7b866c96683eb18ce48"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_letterbox.gdshader.uid",
+      "sha256": "1187a57560d7ddb1329d279a8ec79a6f6a9fed3413c305558a1f80f41ad580d0"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_light_leaks.gdshader",
+      "sha256": "f73f53b228c70f3f7a0e870af43c983707a26eb901eefbbf08b5fcc282f71859"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_light_leaks.gdshader.uid",
+      "sha256": "1cfab4c2b3a1d75984068860212ad20d30aaa8cdbad43755dc7cbdb6447a0f4e"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_lut.gdshader",
+      "sha256": "2d291cdcd8fce7a1a87f06cd3b5c0cefab29884710c0f01da45285ae5663ebe5"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_lut.gdshader.uid",
+      "sha256": "16c2860a31bd5616d33414cd335ce45a2c8218146822119c17da5a125232874a"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_outline.gdshader",
+      "sha256": "78fcb15516e4d0cbb6e4734ef239f82e4e84b7fd7d0f57768aba65518484be31"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_outline.gdshader.uid",
+      "sha256": "db67cf3a2a1504fe2d8d18c2d75d7c28193c5e9cbf96e1df78220bb6d8991cd5"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_pixelate.gdshader",
+      "sha256": "d0ee5474ba2207640cee5ce6b2cc06a5dff66ee0960e81287970cd090e85d6ac"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_pixelate.gdshader.uid",
+      "sha256": "9d5018bc2b4c6b60a72a8c8bcf3267475a74b9f50034181cd750598c59db377a"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_posterize.gdshader",
+      "sha256": "1cbc7e0a681f7ca73f27bf6581cf59e06a022d87c7d6348ddc0e365bd6b0487a"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_posterize.gdshader.uid",
+      "sha256": "3dd1960e70ffeff7e6d8b7e91f61084d4fa02edd1edb5ef3e1c5da077f08a8e1"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_threshold.gdshader",
+      "sha256": "191d3a26376c36eb91e2ab8c8c066bb9c80082e49d8c0fc98ae06bce41c2f4ad"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_threshold.gdshader.uid",
+      "sha256": "7890269dfa37617d326bb4855a361d7ed3d9a1103739cb2f130b9e67899d7c0d"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_vhs.gdshader",
+      "sha256": "68d8d767926a2467f02c4d292fc8b31dde8d1a6810e2ed3775ef61559e612570"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_vhs.gdshader.uid",
+      "sha256": "a7c94d2639d7aeb1beb685bb09e84ae8b43fd9c4fa60bd087b0f35d4534ec970"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_vignette.gdshader",
+      "sha256": "9147a866fb4755f5213847755bcb735a892af759845458ee8639a554e6b086e7"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/post/lit_post_vignette.gdshader.uid",
+      "sha256": "f3e88a7b35867588f5ef584601e131da0b86257119a95ff79087922baab7b77c"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_brdf.gdshaderinc",
+      "sha256": "d1b89c63331d9cdc3a6588c8af2d250a61551fe904e43b00e45e48633119acfc"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_brdf.gdshaderinc.uid",
+      "sha256": "a06b1c4be90f498aea4fc5bcd2b48fb9fc029de304f2edc3b41e13a39fc15641"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_exclusion.gdshaderinc",
+      "sha256": "523f0e623a00d528a7affef0a5e37fb276ca63a23b4b85f147890798db85d9d4"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_exclusion.gdshaderinc.uid",
+      "sha256": "aeeff3a283435282119873c3f95e2fad9ff0f2c358fc774873869c0d77c2463d"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_fragment.gdshaderinc",
+      "sha256": "301bef8eac626e9ae3358348ed011d4571fb1d2c3805f97ed0c538630d37f87b"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_fragment.gdshaderinc.uid",
+      "sha256": "536fbd9ccd43b48f3e2eeab1c8e9dbed9dd390b2ace12ab94e7b9b21ff1039b6"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_header.gdshaderinc",
+      "sha256": "702111013e04ff77526e8f522f1a082c39345cf71754f86638a8a80654aa1e28"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_header.gdshaderinc.uid",
+      "sha256": "402b469b113fe5f4e8a161843ec80a9331d658898ece05d38e5ecca29d9b42e7"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_shade.gdshaderinc",
+      "sha256": "0a923cac0043c236f2cf157867db0d8de53d78f9ddb4b7e5f8c830694989c913"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_shade.gdshaderinc.uid",
+      "sha256": "a1bc0e677ce6b0b1c2e2b6b6accc4ad2b1910a3fe45d5b218b00fffd5447dbe9"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_shadow_cone.gdshaderinc",
+      "sha256": "a9a576029c6199106f63e8cc9155626b2dbc1a53a162e873656422c770422f31"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_shadow_cone.gdshaderinc.uid",
+      "sha256": "7662a595a647baf7217a6e8e950dd479946176324188c0eb5b6717be5b5726fa"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_shadow_march.gdshaderinc",
+      "sha256": "8ca532b47d0947e378a291337a76e082966b355d324d6f0c79e3c0fd7dad3949"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_shadow_march.gdshaderinc.uid",
+      "sha256": "c43e9c58b8bb5d30f83675ae8c85b38ad1bec6780f35fde09131e8d0e0626f6a"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_shadow_stoch.gdshaderinc",
+      "sha256": "474dd1bf683e0ce14a25ecbd5bfed9dcdd65e2a275882548f87065afe5cb71e3"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_shadow_stoch.gdshaderinc.uid",
+      "sha256": "6281e9560407b4a19ebbf9efddf44b3c7e50f9bd57960bbd3fe0a9d8cd74d74c"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_wsdf.gdshaderinc",
+      "sha256": "8a7600f48e5e1093dd388814f6b2e283cbf64edd2280ba0181f63902503e20d0"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_wsdf.gdshaderinc.uid",
+      "sha256": "a42d2749485c0a5de3547ba53c3ce3e3b1f9ee45f351d1dd21f5b2d70006ba7e"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_ysort.gdshaderinc",
+      "sha256": "7602fd8eb9b7c3cf464859ff63852c5217a6d98e5c7ef4a3217e6f15254c0751"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/include/lit_ysort.gdshaderinc.uid",
+      "sha256": "b48be24cc53a5857b664b1c357e28ebd3ed7a7622ba55fa69fc778bde1290cf2"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/lit_receiver.gdshader",
+      "sha256": "1a6d7298b667e8530ab2694a52d0680f96131f361ed5177a4dacf50c4a8a5a0c"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/lit_receiver.gdshader.uid",
+      "sha256": "1a0d39833c8692c7b509494d6826317a89f7527a003f0b95114e4177000504d6"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/lit_receiver_common.gdshaderinc",
+      "sha256": "739cfa79e0dcef7ae6298650b39ad177a7c0219430b9e4f90759dbb8b453ca32"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/lit_receiver_common.gdshaderinc.uid",
+      "sha256": "fa007e82af00ea6f66a4e86c0c304ea8bcb468eecbc14c5a694d19c64c62a9b9"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/lit_receiver_fast.gdshader",
+      "sha256": "83f0572529c3bca053f33567ae61e5dc08b6a0593c324bdd67fc50d030497007"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/lit_receiver_fast.gdshader.uid",
+      "sha256": "fb34256da23a742f18f3007fbdedbf7e60dfa948417cc86a2ce7fd871c1b6c45"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/lit_receiver_ysort.gdshader",
+      "sha256": "ed3cdf4a85b64ea872c659dec40f3b0d99c1350d29bb757dbef3d4c6b4fafd01"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/receiver/lit_receiver_ysort.gdshader.uid",
+      "sha256": "e23481c32390b92bdb1fc31265242652a016e55c07b9d182026ff7ede050aba7"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/sdf/lit_world_sdf_encode.gdshader",
+      "sha256": "6ac897a505444afc95dadabfcddac47d54a803b55eb0f901dbed7c31c6e531c0"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/sdf/lit_world_sdf_encode.gdshader.uid",
+      "sha256": "ea5d1da9e4ec4d72885a0593f363fb941635b2f714411eff89018144f0eb2756"
+    },
+    {
+      "path": "modules/LIT-001/plugin/lit/shaders/sdf/lit_world_sdf_pack.glsl",
+      "sha256": "0eab9657b63b9690a82049dfbc95e5d01eb12adb2d31fddcb27ef2f8551a496b"
+    },
+    {
+      "path": "modules/LIT-001/preview.png",
+      "sha256": "cfc4b43681e3392b01540c433eb0e3e77fadd9928a99edac45f8de5051fe30ab"
+    },
+    {
+      "path": "modules/LIT-001/README-AI.md",
+      "sha256": "edf4d5c9eba443ee1b2819d0539a4409749f1836569ff553ebcb272e6a2cad09"
+    },
+    {
+      "path": "modules/LIT-001/runtime/lit_recipes.gd",
+      "sha256": "e9ccfe62ca9811d6f3431fc755442eeb9a0891564597cf460f89132522b45f90"
+    },
+    {
+      "path": "modules/PCAM-001/LICENSE-PhantomCamera.txt",
+      "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+    },
+    {
+      "path": "modules/PCAM-001/module.json",
+      "sha256": "d89fdedbb8c2cd34f1168aa2826436c6318b6fef0b7e0966af74b161c589b286"
+    },
+    {
+      "path": "modules/PCAM-001/NOTICE.txt",
+      "sha256": "8fa1ff551afc8d5b98b2757858f3a6dee8d9a0705198a6f3985bb02aec1968dc"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/assets/PhantomCameraBtnPrimaryDefault.png",
+      "sha256": "0ea8a0d7a1d820b1d69746665c425cc155f351aedd00441e9adc9e8d20977a1a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/assets/PhantomCameraBtnPrimaryDefault.png.import",
+      "sha256": "f571ca2b6a2d46905b95cc8817ca184ab5d0b09c753b585f420cbc65c975d055"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/assets/PhantomCameraBtnPrimaryHover.png",
+      "sha256": "3d84d9f2a9c2c11b0bb79e9ebb455d217853f75cf653fc5cc21c80a02a28ed2c"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/assets/PhantomCameraBtnPrimaryHover.png.import",
+      "sha256": "38442f4acd0f8aafe804e9e65438d9f063e63c57f87c42aa44c7d34376b37c2c"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/credits.txt",
+      "sha256": "f85a4aab7734d6b0c7cd7130836dbae8c7b4c6e7cee5044fc256f24117bab316"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/2D/2d_example_scene.tscn",
+      "sha256": "88d3987d897a794a43bddebed9b6bab72b331d6eadd2714392460bed222fae74"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/2D/2d_follow_framed_example_scene.tscn",
+      "sha256": "b2823c3ae5d977a0e7b1fe742ea1ac84a8cecb990228590dcb9df7cf40b77811"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/2D/2d_follow_group_example_scene.tscn",
+      "sha256": "fe309ec817bde777c2622700b7159bb6f005fbc8ea1c48250fd945624c598202"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/2D/2d_follow_path_example_scene.tscn",
+      "sha256": "5f74082b06712da7666d886a4a10ab9497963a4f5090379ad95cdc1494528631"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/2D/2d_limit_example_scene.tscn",
+      "sha256": "60b9d90826ef202e5a71c3927d910cfbf1709bea39a2cb01e3ce2e330a8b1c67"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/2D/2d_noise_example_scene.tscn",
+      "sha256": "6e659fcf44187aa0d197c99690ed59f52fcb0ac0edf2402f83156605bf1cd2ad"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/2D/2d_tweening_example_scene.tscn",
+      "sha256": "94ab1b29df2bdc303cdb1d2c62d90610efc7433837ae94facfdebc37c6527971"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/2D/sub_scenes/playable_character_2d.tscn",
+      "sha256": "2a57052401760f44b0a972026b41daff11bac05391ab0540e91e646bec56d0bd"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_example_scene.tscn",
+      "sha256": "735254d287ae901190c31d37cd1c5e10e61953e12d93c646e0e159f333b38154"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_follow_framed_example_scene.tscn",
+      "sha256": "62bc138fd152edc4f590fbdd977740853f8b80c39fd08abe6433dcbebab66a71"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_follow_glued_example_scene.tscn",
+      "sha256": "e6dbf38941c0a2b327bfd25378baacb898bd6a7b7990cb74054b70c85c921af2"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_follow_group_example_scene.tscn",
+      "sha256": "d683d4157d5750c2ed948a34d8a803bb842537560434b6b236c86caca3932309"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_follow_path_example_scene.tscn",
+      "sha256": "26503f70532433840e2115e12107ee5fce4274a86c25bb642f489f7fead2c5a8"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_follow_simple_example_scene.tscn",
+      "sha256": "1b3af4440782fe293776dc44c04d99e99894a75bd0ddd2af7e4d1481bb62af1c"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_follow_third_person_attribtues_example_scene.tscn",
+      "sha256": "eba108a5a5ac6d7e3a6110c70204bd7340db15027a0b6b5ba288c95d0da74fa7"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_follow_third_person_example_scene.tscn",
+      "sha256": "6e6eccbd0ea0c58bec476f56f21c73365c5f165fb2dfc1f41c5e21dc8154647a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_look_at_example_scene.tscn",
+      "sha256": "8e73ba6bb4441c09f46d29477308e7f0de2539c395c932203169c74710d8622a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_noise_example_scene.tscn",
+      "sha256": "df8b5c9b8409a5347466b88b5b17e97f96ef09dd70363f48eb9c4d04d6503111"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/3d_tweening_example_scene.tscn",
+      "sha256": "77c0249be1c3f6bd1c774e8f9b1c53810a9cb672eedb9d461184eba517e5d86f"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/sub_scenes/playable_character_3d.tscn",
+      "sha256": "02b4463165708533fcf33814addae32798c6b55bf0904c49efade67956e93fab"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/example_scenes/3D/sub_scenes/playable_character_third_person_3d.tscn",
+      "sha256": "d79902a2555cade5fc5294f4cfbb4175dbdf26ef828f88434702bb6299c578bc"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/models/3d_cube_dark.tscn",
+      "sha256": "b5a30008bece32cb4658eb87c3efaa3acce5e2bf76bed9aa40c53af11476588d"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/resources/tween/fixed_camera_tween.tres",
+      "sha256": "f2c25736c7bc7c259d93c501169aa46fba4073eef67a9f838591c9bff03213c6"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/resources/tween/inventory_phantom_camera_2d_tween.tres",
+      "sha256": "fc7e319032f89f2f450a78c0fbc1cb8a6d1b8a65cf2c3a3aab41293805b77323"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/resources/tween/item_focus_phantom_camera_2d_tween.tres",
+      "sha256": "db49ab07079fe525d7e253cd6db4d40f92e4bde9946b072e77941a4388e09cd3"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/resources/tween/player_phantom_camera_2d_tween.tres",
+      "sha256": "9a48a9415d8f36b5b9ee0e07203314502a31be0543833c69b21df81c2f4c47a3"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/resources/tween/player_phantom_camera_3d_tween.tres",
+      "sha256": "718c7f601743d1a385a6cf544d60d56dfae0dec542485b0efb10d97b857078b0"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/2D/2d_room_limit_tween.gd",
+      "sha256": "0d03739c469083bc9c556a8791faa97701c745f008effc74aeab32471b236e7f"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/2D/2d_room_limit_tween.gd.uid",
+      "sha256": "6f2f3d7d1c28efc093f774de9c49ecc6c93781e371e5289bff4caba8bb1f804b"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/2D/2d_trigger_area.gd",
+      "sha256": "158e0baabc750c50da7027c05fdc504a2de5a24e605c99cf80b5951bbd895ba9"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/2D/2d_trigger_area.gd.uid",
+      "sha256": "cb4ebd7bde5bf4e349b2ec29e205cfefec97765002a86cda8f812bdcbc068727"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/2D/player_character_body_2d.gd",
+      "sha256": "b5e12e19330b21d6dcf420479fb667b38ba4efc57a7f00ae56f08610a357e5d9"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/2D/player_character_body_2d.gd.uid",
+      "sha256": "a7f30b3322725fee38cf7dc2762f4b359c3aafdc3010337f497e265fbcebeeb3"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/3d_trigger_area.gd",
+      "sha256": "3b8a4332a3057c42b2bf8547e4105998454c27bc1196f2cc8b5aebfe0b4d3dd6"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/3d_trigger_area.gd.uid",
+      "sha256": "5b9dbf36d8880eb83e72e36635a4e1dd89a5474092977d42c91ef8a402953e14"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/npc.gd",
+      "sha256": "01f48db41637164456e968095c8bf6c4ee9ab99bde096d60b468ec0f0a6e884d"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/npc.gd.uid",
+      "sha256": "779471bd31f78235de5155e494d8503abddf09e5045cbbcb7e3811347e32d08e"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/path_follow.gd",
+      "sha256": "24c914af60ee62cdc3c744d4a42c9dbc4bc7191c0a7984838efe698cea15e31a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/path_follow.gd.uid",
+      "sha256": "bcd099a3faeb6af50a6dd2a155dd9546ca910e50b6d1828794cf07b4f952da96"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/player_controller.gd",
+      "sha256": "0c7c255f22cbb5ce1275a564696ed77cf78935893328b82247ab84c10df9dc82"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/player_controller.gd.uid",
+      "sha256": "37d83c7993621df0398e3d5010e2bfd22df6710c5764b87a27bb723145985909"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/player_controller_first_person.gd",
+      "sha256": "5648261b8c53f5b1ee691f5d90cf0879f32f670096d24ce76f3fbbfbcc29503c"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/player_controller_first_person.gd.uid",
+      "sha256": "7901f24ff7622d05803278b2ff307acdecc75db12afcb676070b330a9fd3423e"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/player_controller_third_person.gd",
+      "sha256": "a783a2c8667adf02f9de2c122be13e98cc556caadde30742a5a67f5bca9bde4e"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/scripts/3D/player_controller_third_person.gd.uid",
+      "sha256": "9454babf9ded8518a6ed4c90ea947a75b52db9f2195365524d6145df77965f62"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/inventory_container.png",
+      "sha256": "f0a01505ca189ac1f32db349d51de523c839d37128396cf6a80f1af47c9d62e5"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/inventory_container.png.import",
+      "sha256": "8d6a59193d3a94f76a75de6cd5d2352bd34abc88b789fabfdbebe2b4817b42e1"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/level_spritesheet.png",
+      "sha256": "48c44e51fad0ff1787d4d30448176633c84adcff42b06100e87e0d9541a624eb"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/level_spritesheet.png.import",
+      "sha256": "6f582c81848aabbd54f0ae1092fbce1232aef77f4e81e254c8c3a84b3499f300"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/phantom_camera_2d_sprite.png",
+      "sha256": "17a9285995e615ed9967b4c2b02893382a2c78bd8712448d3b04b5fe9b8ca1cc"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/phantom_camera_2d_sprite.png.import",
+      "sha256": "c12b8cc6c38d2c869902fb3b197ffad229d3ca300f1f29061c5c3c2dbbd33194"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/player_sprite.svg",
+      "sha256": "cfc4cb1f590faeddef55725e8f158f5b81eb7df8bc5ffc30e8d835ada6181dc2"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/player_sprite.svg.import",
+      "sha256": "72f3166e0e3775461c49c238e52d2d79d38f2c559743141bd54bcf233b630950"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/sign_prompt.png",
+      "sha256": "86fa25adfa32c71c01bcda5c6f1f154dd45a36f383567fb24b051aae19a50222"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/2D/sign_prompt.png.import",
+      "sha256": "5231af731bba773035adf914efa1196aacd2ec35dbda7f5c2731f91b630a47c4"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/3D/checker_pattern_dark.png",
+      "sha256": "bdadfe8c3fc0170bacbb218bb888974da3426cec65788fb0993814ae3a352daf"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/3D/checker_pattern_dark.png.import",
+      "sha256": "4e98bb58a634ca3ef97625de1e2db87951b2462af36b2d62f7cc33bc8be64584"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/3D/target.png",
+      "sha256": "41ab5a0f1175b95c39b6a07964731573ceb1ac04477b1bbc6041b5a50ee19919"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/textures/3D/target.png.import",
+      "sha256": "061db3f697683d5f440a444776e509d3c2b8d40c8d01ad54fc45c665aaa19caa"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/ui/ui_inventory.tscn",
+      "sha256": "7d01c2565e376692d8f69cee5d43fa011c3c4497c5bfa511ecc5c6348d124632"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/examples/ui/ui_sign.tscn",
+      "sha256": "945c4fe9db9ceae3c77e94f99be03284abdf86f4c070f3a1d37a9d61e9a55036"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/fonts/Nunito-Black.ttf",
+      "sha256": "d4c55f2287cc5647f26ccb237fad67d3ec15c71d8609a4c7889de294b7ea37cb"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/fonts/Nunito-Black.ttf.import",
+      "sha256": "9f1f0bcab2359a58d509c07940886601dcdf8399687337bba25bcdbeb860a323"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/fonts/Nunito-Regular.ttf",
+      "sha256": "a278cc1894c591fb524cf90abb380deb8baba3ca584cad6939bf47cafe4a6329"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/fonts/Nunito-Regular.ttf.import",
+      "sha256": "b59bd6090a8a538665477004b0cce103d5cebe6af79aaba8a6eb24ff7357ace6"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/misc/PriorityOverride.svg",
+      "sha256": "8573cfbd9173019b0f55912f687508f95aa7b6cdbba8ecd1b5f8b77eef1530b6"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/misc/PriorityOverride.svg.import",
+      "sha256": "78dd6113e241336c9a7b334c0168c61719e734ea7c18f9132041a967396969d1"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_2d.svg",
+      "sha256": "b102678393872faf668ac83b9bd66d0b3e07373ae319deb2331c7e999d77a7df"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_2d.svg.import",
+      "sha256": "9a2aa73577dc9ad86084cb47794d4fcb8e74ee00363f9826ae28cd72f3062bea"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_3d.svg",
+      "sha256": "7dfdfee0464f5417de1bc3f7e48daa9f4b4907789fc47c0e02474b7a88d93e35"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_3d.svg.import",
+      "sha256": "61cee820d83f30d8b0a18b027b3fc505d145e0f812fd42ab496ceed32c12c220"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_camera_3d_resource.svg",
+      "sha256": "2f09be586bb6c3065d22d782e9741c3bcedb754499913692eee468b32772b1ca"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_camera_3d_resource.svg.import",
+      "sha256": "cfa1adcae390ec2db46b97e4f1b1a7abeed553a535dd687afb5756a029dab60c"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_gizmo.svg",
+      "sha256": "77170750906a09b5544cacf85d23d763df38a6f45d4aabce77e3ad744b87ca90"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_gizmo.svg.import",
+      "sha256": "b83ad00f0a982ec21ea4c9a6b9be6ad4e6595276b62e34d7af41d72a45a40a3a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_glow_logo.png",
+      "sha256": "ec9e08eff52b5aae81c303b5c1ff64cd2bb34aa312824e007da2ede51bab0b37"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_glow_logo.png.import",
+      "sha256": "8f97a466a23f08c9c6baf31541c26e45862d6130b587268efede27f57ee9225a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_host.svg",
+      "sha256": "06226797a38b503367f65de1d7b16ec9946e57f25a69fdd41428c15a5a4b0ce4"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_host.svg.import",
+      "sha256": "accd0d581c3cd68c0fc296ed005ca1d2ed4cc20e7d18520ddc26ae04a5dc0ad1"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_logo.png",
+      "sha256": "eb20d01e23b464efb54856c3d91e9787960a7cec488f236ffc2744b589ad31fd"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_logo.png.import",
+      "sha256": "0b8d620584eebbff338c5f54c68229d6cc0b49652f6cfed609b65f5060e2771d"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_noise_emitter_2d.svg",
+      "sha256": "64532102798caca4b33c956183c44f29293e77271aa49458167214894974729a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_noise_emitter_2d.svg.import",
+      "sha256": "24fe1e70fe3843c63f2c535d2708f92933593f00bc7a9ebc60459ba02cb4b3e0"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_noise_emitter_3d.svg",
+      "sha256": "2e53743d2670f7c80f8028fdb3d8d1f991fc1b3db2296ac7b1a25050c0f81094"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_noise_emitter_3d.svg.import",
+      "sha256": "06bbf768968f8edc181f84c5c1eeb25b3fe8b9f283680615cb31255ed30a2606"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_noise_emitter_gizmo.svg",
+      "sha256": "3cb881d696f9c3bcd261edae330a601fa11a6caf55cb16a127af8d428b2fd870"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_noise_emitter_gizmo.svg.import",
+      "sha256": "368fc618fc1c05055ef83f80ab606da598f2129781458d16a9925d3e0eef6181"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_noise_resource.svg",
+      "sha256": "e74524ffd5939ae9352410dee68ef3fa35670d44d1539845a575a06ff9402c7a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_noise_resource.svg.import",
+      "sha256": "458713bd924536caf8484436726a1c0c18d336bc66c59e9b9d504349976a24de"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_tween.svg",
+      "sha256": "47b08fd4e45919f3927308fe19c8854ffcc392e19f5b64e90bfb4b87d3ca9f72"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_tween.svg.import",
+      "sha256": "249f572d77974f3a0a23e57bc699512212d84a67a52f2a87e069db2376df7549"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_tween_director.svg",
+      "sha256": "530587532f76a11d6e270a011f52fc30e23f976f20fc2acd729aea715ac50a47"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_tween_director.svg.import",
+      "sha256": "58b7682337370951a299dc93f7e5dee06f53e5b75be159b321ac5733dca3f627"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_tween_director_resource.svg",
+      "sha256": "ea7619905c3f0d42f32a75c7800782ffeac97110cb1a748c092fb5494d6e240b"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_tween_director_resource.svg.import",
+      "sha256": "1e8474c3426bf95c1c0bb55c80bbb2f5badca6d0433409ad1a75d7d415fe4e47"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_updater_panel_icon.svg",
+      "sha256": "692963561a4d7f8eb617ca227ee20c36b53ede287294ff9ee23fca684dda8cf3"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/phantom_camera_updater_panel_icon.svg.import",
+      "sha256": "c70efef503797b053283e1fe51a87a13e10b05b8164f47a8fa42c53b98319ffd"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/viewfinder/Camera2DIcon.svg",
+      "sha256": "fb5589767f6d3037a43a7ec09c37a94b120896a31c7d9b42878fc908ec9d8c69"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/viewfinder/Camera2DIcon.svg.import",
+      "sha256": "9b9bbf942eac1a08a9986b6de618ffb13fd7d4cb8aa88ab6ac832bad9a7d4626"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/viewfinder/Camera3DIcon.svg",
+      "sha256": "0d23217cb7eed77e8c671ab3473e5ac9861d9dd01a7839fb637a9cdb136419c7"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/viewfinder/Camera3DIcon.svg.import",
+      "sha256": "2674103d05c96c4c28456cf2c460226272f4322b9f836596d085a5459c306476"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/viewfinder/SceneTypesIcon.svg",
+      "sha256": "13d99e3cddf8a7ac182232c559f69224eefe433b16d8a525148fa61e0bb09ce4"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/viewfinder/SceneTypesIcon.svg.import",
+      "sha256": "33989c76b3aa2650070af823a3ed81cf8d3560628e27b449bdf6f48d9c7df983"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/viewfinder/Select.svg",
+      "sha256": "0b07e65b7bfcc0b1e0da74219ab8113a56bc05ac3e19cc8945afc8724f1266df"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/viewfinder/Select.svg.import",
+      "sha256": "c871b7d6ea1f3e95f9a158414f61212a8d4f97c69c71231253a530c6c4bea53b"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/warning.svg",
+      "sha256": "705784d6a5b117ac68801e193cead82eead05c98b52526d082dd291d9d12e56a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/icons/warning.svg.import",
+      "sha256": "d347193c269cbc9ff62fc516789a0f720cf384d07d753553358eac7f55efb1ad"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/inspector/phantom_camera_inspector_plugin.gd",
+      "sha256": "edc83ab91599051bc369dc26327fbd4dc5713a72ca02861ff0f6dd261562517e"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/inspector/phantom_camera_inspector_plugin.gd.uid",
+      "sha256": "9e829d87e99f017c7e2c97255621dc7db21ab48552655ad3fccc8136b0b0c1fe"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/LICENSE",
+      "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/panel/editor.gd.uid",
+      "sha256": "c72ff4140a897f3c3627c0c6d4c6b73fffa26b5f5a374689b768697182ab5a0e"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/panel/editor.tscn",
+      "sha256": "5a0d903e4f1c104629808a26d04ddee764cce220c6fe34805027623789b90d5c"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/panel/updater/download_update_panel.tscn",
+      "sha256": "f3e7acd427ff8997b59bdc9b3a6f507365aed1dd92fb6cf29a56532c19d8138e"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/panel/updater/update_button.tscn",
+      "sha256": "df3bc9143f8d6ba2acb11044870497ce6ec869aa0dc27990aae2bccec7f70b10"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/panel/viewfinder/deadzone_style_box.tres",
+      "sha256": "1affdbc4f4189b467607cd4d4d39f78213c61a3110d579620b5de08ef29d7e06"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/panel/viewfinder/host_list/host_list.tscn",
+      "sha256": "dee77c895ab55aba177d30bd3db068f8d2a3fa6b909df20316d4cf307d91ccfe"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/panel/viewfinder/host_list/host_list_item.tscn",
+      "sha256": "61fc77ba831397ff8fb3ccab28c81bf1f670fb48e8b9900d0931287ef28583ea"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/panel/viewfinder/host_list/host_list_item_group.tres",
+      "sha256": "f074ba327eecb85f565f3823d74ee276fa7bb2ff38bc8c92b7c9e4de17034db5"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/panel/viewfinder/viewfinder_panel.tscn",
+      "sha256": "ebcea4a5ce10870178fa40f5f607ea624b668ecf06b4bd0468cb360813dcf606"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/plugin.cfg",
+      "sha256": "fbdb9088a8146c63c1a04c72794155f94c6c9b5158a3250ef8aa7b8b469ac7c4"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/plugin.gd",
+      "sha256": "ed4559e5e3342d1926000364ff0253d566066b5408632c209119d2accefb5ba3"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/plugin.gd.uid",
+      "sha256": "fd7a4b2d37025f0a2074948f85df9f24251ed10d2ac2a17d726f88ec3b3fede3"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/gizmos/phantom_camera_3d_gizmo.gd",
+      "sha256": "75c2c8329e418e2b78d3b48c90bd0c6f99b80dfb56e110132a58250568dc44d6"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/gizmos/phantom_camera_3d_gizmo.gd.uid",
+      "sha256": "ca9f665cd33ec13653bd1d6fae0552b325edda346aa435ac79aa1ce1ff4012b2"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/gizmos/phantom_camera_3d_gizmo_plugin.gd",
+      "sha256": "6c45ebd3de2c0b1721819e0ebc644b2b9ecd9caacd43e64b66bc20bb8abd27dd"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/gizmos/phantom_camera_3d_gizmo_plugin.gd.uid",
+      "sha256": "a29daafbe313344c5ffae3c245ec6e7754fe56a1449c950b72951d30c05c863f"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/gizmos/phantom_camera_noise_emitter_gizmo_plugin_3d.gd",
+      "sha256": "1d56e70daae046a98363f7e7640fd9393dd057b0b204363002901cbb2f2bd9ba"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/gizmos/phantom_camera_noise_emitter_gizmo_plugin_3d.gd.uid",
+      "sha256": "75cae3a98ae0afa5259cfe3ad087261a3d1528ff0a77fa1f54690b01868c5841"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/managers/PhantomCameraManager.cs",
+      "sha256": "fdae07a105086ef11901c073e1e94a702f994155dcd83e0ce185019c1c177cff"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/managers/PhantomCameraManager.cs.uid",
+      "sha256": "d39490f357e58af8556480b9af2ed04f59054e4dd363d96a93c50a4307e63b12"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/managers/phantom_camera_manager.gd",
+      "sha256": "e2a7598dbf77d6d1cdc09658522e631bb6a7c65990943030de1408594eabe33b"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/managers/phantom_camera_manager.gd.uid",
+      "sha256": "b02dab605bb252cd73c474e9930d10e3b4bb9884feaeb48da7187b91edd46e50"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/editor.gd",
+      "sha256": "100d3fa1b052c0bebac5c69a2a401862c23f1b02e000cc688c3766df8aaf59f9"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/editor.gd.uid",
+      "sha256": "46f5c04181f62209c2f28f47f432dd18a42beac91053198e38a9178bfcd9f90c"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/updater/download_update_panel.gd",
+      "sha256": "38417db3ad554202d1c1558e5ec658cf9f1594ab04686c75a7cd59271eb4de11"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/updater/download_update_panel.gd.uid",
+      "sha256": "1c6c43433f13a9db12ea510b751b7783c4c75b50484368e2e90e81968cd7b253"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/updater/updater_constants.gd",
+      "sha256": "ca7687f87288cef2c7f481e991914b53afbf5db04af42fa998c54bfb726cb6c8"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/updater/updater_constants.gd.uid",
+      "sha256": "e2a36a0f4abed52f3954e845a96ad3d1efbec87c77f909c021fe55a263658e37"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/updater/update_button.gd",
+      "sha256": "8ca238b165b9de91182ddf4006c7a3b47ec1b086979dcea604b9fb12d592a68f"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/updater/update_button.gd.uid",
+      "sha256": "9cab940a6363cb9a86b09f107284ae31eb813276bca184fa1c9e7eb3abef5f33"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/viewfinder/host_list.gd",
+      "sha256": "702e7f0cd58232ef856481b1218d26a595ad0a03c4944f1106ec2ce60d9c9015"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/viewfinder/host_list.gd.uid",
+      "sha256": "81c2863094e4c574da4b4bcac5645715684d20bbb45c2a477561dd303b5d1b6d"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/viewfinder/host_list_item.gd",
+      "sha256": "73d991f5faac7fd5adbe0c30095c9c9ec48b1e7d766eb8f1b07f003980699f8e"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/viewfinder/host_list_item.gd.uid",
+      "sha256": "35e8b1fb609d50ca6e90db41b95553b69c033e6843e8841f19ab8b92b5eaa40a"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/viewfinder/viewfinder.gd",
+      "sha256": "8c6aa36f01901d2f43e3076892205ad41a9d48b067fe15c67f1359f35c6be9ff"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/panel/viewfinder/viewfinder.gd.uid",
+      "sha256": "d771188c3ed7ba5a901a975e1662d2e78a0a664b4e4ae6328298e65d64853bad"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCamera.cs",
+      "sha256": "187f2bde0b283ee8508a93645e03b4f65b2f4240e894f90caa5d4756825426cb"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCamera.cs.uid",
+      "sha256": "c4cfc1b102abda0608f7635cd8cd853b8c35ad0f816c50b50d30b080495dfa74"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCamera2D.cs",
+      "sha256": "cfefa4930d739fa0904580236e9d3380c8d8052892c0e2a6f09dc6c21dfc1b6b"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCamera2D.cs.uid",
+      "sha256": "3e10552dc13f699f7a67bb392ebc92cbad313e5b831c0ee361f89d0462e77d62"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCamera3D.cs",
+      "sha256": "124583024c1c5e035b849c67e542e811a1908a862aff5b4f4ab51d9cea8a9bf9"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCamera3D.cs.uid",
+      "sha256": "5f557a437e21735f1068e65adffd372ab40b320ddc200127956172ed36d098ea"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCameraNoiseEmitter2D.cs",
+      "sha256": "c5b9c3420cd1ba5fe4c55b8f4e96d0bda6fd620acef70da761d7a6a4f4143560"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCameraNoiseEmitter2D.cs.uid",
+      "sha256": "6d20e07dd74e96b8dad8c2916b93358b135e9a512d6acb79b00fd41f8bd41761"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCameraNoiseEmitter3D.cs",
+      "sha256": "82fb87451a2bef040016223a4030287fd5d4126983fe30ff38b612740fd09963"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCameraNoiseEmitter3D.cs.uid",
+      "sha256": "a49f5d75b0520ab903b986a5c228d31fe3c89d51a545bcb68d670d1f93a783ba"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/PhantomCameraTweenDirector.cs",
+      "sha256": "348d6d537b0df529e5f10ef2b8d978acf675db0ef775f6fb71523c0498441e22"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd",
+      "sha256": "774eec74934434616e1873120e7fac010f74463b4dd3a45b80e413b1705caa8c"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd.uid",
+      "sha256": "fcdad6f6c0ebe9bf9780d45eba83234935b578197e43c8d9e1706a0247e4bf61"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd",
+      "sha256": "79c90c67cc602b5aa21a8c2892183ab99be4b54e92a080b67c617c730fb06fab"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd.uid",
+      "sha256": "653139d891ca640c82b955ab165ccd57a6a163498b21bd0fbfd37c20475b00ce"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_constants.gd",
+      "sha256": "a00cf0c1df493acd5d3340a51ea4ce3a578c3008297dfa8ccf8a4f480bf82e45"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_constants.gd.uid",
+      "sha256": "2eb705c6d0638e60d1320ef74c6cc03a594b1c18f2cee5534e5f8519a786b603"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_noise_emitter_2d.gd",
+      "sha256": "6252ea6fdbd549ef6b7f5bc89eb40b1ae6461776af6da63295896a46751a736d"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_noise_emitter_2d.gd.uid",
+      "sha256": "5db10721ae5149e779407a63f7ee5f245d32a76a0432f87d8dc138acc78c21e4"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_noise_emitter_3d.gd",
+      "sha256": "bce8635889585354184503236378caf9b3d072baac903052ba0d910942af7eab"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_noise_emitter_3d.gd.uid",
+      "sha256": "6bf955d67b223aec2a6ba65ed93ce6eb85c50093d4ad4f00f4b925ea1e9b5490"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_tween_director.gd",
+      "sha256": "7762a335e5a520036414903e119ed8ed6b6a8e3e1e5bb31f3f05f0f6c18e1633"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera/phantom_camera_tween_director.gd.uid",
+      "sha256": "e68ae24cd5e2785ed750c65ff002b2ec88500e3e0f5916a82047b08aa1d09117"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera_host/PhantomCameraHost.cs",
+      "sha256": "75e66a2850486947373b2a7ac38f7607746d9c56f044cfbce4461cf5bac6159f"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera_host/PhantomCameraHost.cs.uid",
+      "sha256": "0bc182a2ef010986bc9d012f9763842b1e73bb175249ce57860718e6b0459e02"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd",
+      "sha256": "3a28a9f3f556000c24539563c0342c0200ca8f3b38248bf19f5ec550ab5c5157"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd.uid",
+      "sha256": "fca2e288542b97e4528e818fd330a40a2f636ac0b7827251566fbfee31a7dfbc"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/Camera3DResource.cs",
+      "sha256": "aa25e45460c476115e53f222ed42e8f40154bf05bc882f694c5669232e0c6ac7"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/Camera3DResource.cs.uid",
+      "sha256": "68a59cb85babbe067d73e1b3c3bc25d67f8520d227a45e9b7e7566794036b342"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/camera_3d_resource.gd",
+      "sha256": "961c5c78eb10128180f5ec715b0895e7b15aa30377808f8bf431247c61c4c7aa"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/camera_3d_resource.gd.uid",
+      "sha256": "717adcd7c70800076465d400728ca6588479f2833432cc1318508919ff3e6ef7"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/PhantomCameraNoise2D.cs",
+      "sha256": "64df81b9a69b23c93c30bca269b4eb6f6b0bbe08c6cca981475b66ddd18c1654"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/PhantomCameraNoise2D.cs.uid",
+      "sha256": "62b45b82db30092447a3fcbd415be7a5e729a9e3cfd18bd9b76d8fac0eafdded"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/PhantomCameraNoise3D.cs",
+      "sha256": "f7d6fda031d8d1972bce2663d60dea4ccf862fd439d41e1f99d5065d1c60700d"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/PhantomCameraNoise3D.cs.uid",
+      "sha256": "bb12177159a3508caf3fe73217a140031b40ed107d3465d991d36e3006c07f00"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/PhantomCameraTween.cs",
+      "sha256": "9be8f8c4d50ff8b59ea994b1bec7ac94eebc3c5750605d3b4a9ed6a2038f8c58"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/PhantomCameraTween.cs.uid",
+      "sha256": "a829baf9ddbc40b26c905a9d87217460d9fe774c6ae874682c087e00ef430b86"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/phantom_camera_noise_2d.gd",
+      "sha256": "1a7710fef7952f9c15ae96b737149483b71b5567d3a3cf47545998ca1fc3f1d3"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/phantom_camera_noise_2d.gd.uid",
+      "sha256": "71bdf48572da81a44ab7c3d3b6f6941f16019b12f8f95d94bfadf43d9f304c8f"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/phantom_camera_noise_3d.gd",
+      "sha256": "4dcfcb0223503c36c67a410cec9e66dfb280f4f4f28eadb2370ec574da755fdc"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/phantom_camera_noise_3d.gd.uid",
+      "sha256": "2a0773de5012f0448f93d81a8dba1e76a849c65adde0f73912d058f0a090e2a2"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/TweenDirectorResource.cs",
+      "sha256": "76ff6f0a4b0a370a49deee5e71025750287a6fa05677375df8619be2dcbd1572"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/tween_director_resource.gd",
+      "sha256": "387d9fe273707e497c756b8b5900d5722da9dc6ffb9aaecfc517c4280efe21ec"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/tween_director_resource.gd.uid",
+      "sha256": "ab61775f1e3813f5c54043197d5e7652ed8d0af01d6e59fe84e4b682333deb04"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/tween_resource.gd",
+      "sha256": "79690d35585e656a8777977c80e0667f67fa9e58d3dec6dba3d47570b78852f0"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/scripts/resources/tween_resource.gd.uid",
+      "sha256": "f0af9728a7274bffa3fc811c4797ce41d429e7806262929cc78b24d38c616d64"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/themes/button_focus.tres",
+      "sha256": "a1f14c27081a0fd5b5c538450e8818f25f86111cb8fb4fb2c1072dac2e79d568"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/themes/button_hover.tres",
+      "sha256": "ffe38dc283f25524a7f59bf575e8acd7336f6edb7c7062b32bfb65d67b3119ed"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/themes/button_normal.tres",
+      "sha256": "af7e3b566870929bced85d1bd4c02d1fa6da46003bbb7b7a9c713b7157851491"
+    },
+    {
+      "path": "modules/PCAM-001/plugin/phantom_camera/themes/theme.tres",
+      "sha256": "248863dd2efafb53d24d8b2e69640deea8bdc4ba0c4f0488ab8dd08540ae2aa2"
+    },
+    {
+      "path": "modules/PCAM-001/preview.png",
+      "sha256": "3c354aa06d248e158096782724da08bf002549b40a60abd3fb92cada6a0a23d9"
+    },
+    {
+      "path": "modules/PCAM-001/README-AI.md",
+      "sha256": "d3730a7be5da221bc09457e4f832d735063f2e1dc35f45be4d034476bf5849fa"
+    },
+    {
+      "path": "modules/PCAM-001/runtime/pcam_recipes.gd",
+      "sha256": "c5af65348e30e86ff75f11fdd35ba746ba7d155eece322ae1b91cb5a45c0ffd3"
+    },
+    {
+      "path": "modules/STATE-001/LICENSE-GodotStateCharts.txt",
+      "sha256": "ff750b7a35accad94d9548e5d040da6df9b328a6eaec2918d217022bcd8276d1"
+    },
+    {
+      "path": "modules/STATE-001/module.json",
+      "sha256": "ea0ece02de47dc7e922c682eb2840a63aef52d9ced2c623b623618309a2d4b7a"
+    },
+    {
+      "path": "modules/STATE-001/NOTICE.txt",
+      "sha256": "471a3d8814b6c66de1c43ebf00be8c538028579070f83ce510b704ea3fd56669"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/all_of_guard.gd",
+      "sha256": "56aa2e228df9c4231af5dc36076c8a1ceab5ee9e7e66574439f479156489ab9c"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/all_of_guard.gd.uid",
+      "sha256": "12abcc48d4b1f2c1599f02afa859d95f54a3d3b709f2d16da2165a8ab37e9c19"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/all_of_guard.svg",
+      "sha256": "33f1b088aa2aed794e627d6094df2ed1d88552aa5605ab4c17104806fd9e4d2b"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/all_of_guard.svg.import",
+      "sha256": "c89873e22a080d9b58cafe5fab70d1050eb291190cd10991ed83a325b5c5b407"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/animation_player_state.gd",
+      "sha256": "0dad168250b270b4b05334da3138bafcbe4f5f7582d57d4d7ffba550b1363a37"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/animation_player_state.gd.uid",
+      "sha256": "185ea5d3dff5241e032f087714644b4750292997d2ddf89b53d54bd0efce81de"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/animation_player_state.svg",
+      "sha256": "d6e7b04bda3d022c1568ff4ea4d427c76bef0e96782ff00aa99c0a8e9b1806c1"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/animation_player_state.svg.import",
+      "sha256": "c39d1ba8795395f67174d3844fb1f389b932ccdaa5fb32c3e3aa6b5657e7117e"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/animation_tree_state.gd",
+      "sha256": "4cc0d9a64c00a7848379836bfafc04b5aea07730c598259fb1282a19fe37acc4"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/animation_tree_state.gd.uid",
+      "sha256": "027d904fb335dcd24e08beb09f23d3a9a4d03102ac2be1089af6ca3b50b6dfb6"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/animation_tree_state.svg",
+      "sha256": "5f9342f2df79f1a213821991ebdfda2cfde54b5a2be95d8004070b747381e08a"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/animation_tree_state.svg.import",
+      "sha256": "6408f609b37a829339d682d6a14782032879413e47d0f3cc41edb91901d36b9c"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/any_of_guard.gd",
+      "sha256": "ec577bf96952adcdbb0b95e1c2140a9bb4c08ed7376f3bcca15dc36a6015771e"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/any_of_guard.gd.uid",
+      "sha256": "8a578ef1654c6b732c6955b65ab8c456a41fd4f988ff4406d579dfd834db7c2c"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/any_of_guard.svg",
+      "sha256": "ee8c529e2bf874adeb3524eabbe2e71d1207667179631d282344b659aaf93efb"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/any_of_guard.svg.import",
+      "sha256": "7fda080195c921308fe5a6c01da43342dc3ce712cacac13ddddd3a067f84838d"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/atomic_state.gd",
+      "sha256": "6593095bb092fe2d5722777f86dfdc36e2b1798d2fd1b14bf9d8d499d5438cf7"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/atomic_state.gd.uid",
+      "sha256": "a96d84fadfb83241d03b987c31c48322d9f0dac9c9aae3e6f58758052b9aa3e0"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/atomic_state.svg",
+      "sha256": "ef4e39a812489e6bcc3c271375aab93883096fb22e0f8bbd1685f4b5416b19e1"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/atomic_state.svg.import",
+      "sha256": "ba16aca2dbe64ae2ed2256ce3257961f9621adc3570de1d32faae9f389bb8cfe"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/compound_state.gd",
+      "sha256": "fd90df70a3c5237805bd206e7a1056ee14327e0ab51bb1bc64d4de977a694b1f"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/compound_state.gd.uid",
+      "sha256": "bcf7b5c0e429dd907c817b092620e09f33f52bfbbfa12dd549d0e6777a235183"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/compound_state.svg",
+      "sha256": "94369b93e952ee21de1255a356b2cc99dce88a8ccd757f017b54038c200c3583"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/compound_state.svg.import",
+      "sha256": "01b82732802f67e4510545bb7b4f91cb071f57867bec10855b525c76ff72afde"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/CompoundState.cs",
+      "sha256": "17883a96f62b12ef05243729a0c2263f46f6bff7b84353050e64989d7796abda"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/CompoundState.cs.uid",
+      "sha256": "bec0df593915a139fb27f45b4043f69c75bbac5874b2a1bcca9c64e2e8fa485e"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/NodeWrapper.cs",
+      "sha256": "8bea90096713887e20b7206f5a1d5205605d3ad737215f8dbe25ae09a286c3d6"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/NodeWrapper.cs.uid",
+      "sha256": "3e95d8a49625d8a5ef159c496b34c49f39bd0f30b6b403674794574e0b934701"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/ResourceWrapper.cs",
+      "sha256": "7cc799c015e297282100e20cd5e7bba43dabcf7f397b7eb390a9bdfdc1a2c6d6"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/ResourceWrapper.cs.uid",
+      "sha256": "df7f6b8622494862b33a25de829677dcc8095fc0fcbfa5fea40b638398521b55"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/SerializedStateChart.cs",
+      "sha256": "5474fb4732e99b9c7e3a8dba331dfc05ea92d3954e6ba4a3a48a80c2cc966ccb"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/SerializedStateChart.cs.uid",
+      "sha256": "991eb7ac3df9dc79c4d3e5452a0af8eb512bc96104d53cff6723b5e566ad483f"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/SerializedStateChartState.cs",
+      "sha256": "568113d7d42dba844df0da93541f94f243c72398adc9d82045b41c0bfc20fafc"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/SerializedStateChartState.cs.uid",
+      "sha256": "d79edb005c90cd8381f619e428b8d9c6fbacbc552ec1fd45825ca8fec6506f4a"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/StateChart.cs",
+      "sha256": "ab8d58d543a3738171a10b6a089b40088ca5a9a8931506c0cb92f6997e7c2f6b"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/StateChart.cs.uid",
+      "sha256": "29e59844e06ed669235d86471de42810d206255f7a62e905501423105a0720ae"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/StateChartDebugger.cs",
+      "sha256": "9679533b1c8333cfce68fc49c05a4dda9ad5180134d30e303a05b737feed0fe0"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/StateChartDebugger.cs.uid",
+      "sha256": "dcccd49698d733db1d277eb48e5edcec771151b988e930dce0f0cd598cba7468"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/StateChartSerializer.cs",
+      "sha256": "d6c461bf476023912cee2cacbb94c34a67286c4ba6ee28bbd1cd9bece326bc80"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/StateChartSerializer.cs.uid",
+      "sha256": "5f4bb6b22efb5222b0ab84c3e0da6b0addb840948a1859408af6011e7856e546"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/StateChartState.cs",
+      "sha256": "124326a3e801516f22041141a8475dd6ed64daca0795762837ad252e2c4c18d4"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/StateChartState.cs.uid",
+      "sha256": "52b8d9a8310ae1003fb587aad03b792e1eeaab85ad6cc458ddc14b73fc164538"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/Transition.cs",
+      "sha256": "5956f2920524b6a167bae0113c5401cc94c16941024cd6b07f309c02bc911c36"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/csharp/Transition.cs.uid",
+      "sha256": "f6ae077f512936d1ba37c63ce310f02de7fb16abbef1ac32f644f1e828750e3c"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/debug_util.gd",
+      "sha256": "58156b5309a4f369d4430b9a9a7112614b071f4ab6dcddb0745cb544ac492d46"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/debug_util.gd.uid",
+      "sha256": "37ef1839199e016cc3b806f0edd2a3d58579075a6e4fae4fc6692157ea1c5206"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/expression_guard.gd",
+      "sha256": "7f8d3a42d542c6decf14e0b7c63e9f7eea63fd7bdf7c4bdb89933746f4250647"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/expression_guard.gd.uid",
+      "sha256": "210a7234ef7d48065fd04df4ed64fec2e7dd764c198e1840a63be10a1ddf7f14"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/expression_guard.svg",
+      "sha256": "fb285879316ba733826aaa583560041484f2ef6e7b3bd19998a67c6d58a6fab3"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/expression_guard.svg.import",
+      "sha256": "6809a66b94d103acc6ddfcfb9050c742162533081f1b37b54b45876aa2a94628"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/expression_util.gd",
+      "sha256": "8e2e785fb5708ae52eebf0e356f762fd9a46502aff5e9d37245f8772b9e96098"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/expression_util.gd.uid",
+      "sha256": "a96ac0cd62be3df760952d39623ed682f8e483937a3423a87e3f3859c3c3e648"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/godot_state_charts.gd",
+      "sha256": "c8318f994e337b17d0bf1880a7def20ae1bdec9a389464d26c5ec3ddba2d02b0"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/godot_state_charts.gd.uid",
+      "sha256": "bac1571b78fc6d71d3f2c3929ea57f1ffabf4eb446588c60f802e37b18920dc1"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/guard.gd",
+      "sha256": "c20fc007c7f60ec27825d548cc37f89ba44cfbf8592aa59c73522397a7bb077d"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/guard.gd.uid",
+      "sha256": "c98ab6c2ef8765400d42f3c43455a071c28462896acbaa7de9aef0cf019d31c4"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/guard.svg",
+      "sha256": "f32529c83a7c67f74f011f42fafe4927f7048f64725232f67f1fc035969715c3"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/guard.svg.import",
+      "sha256": "e92cab1ab0ab2b409796e1bf9e37dc049054c7f53602d81912eb4d8124dc99f8"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/history_state.gd",
+      "sha256": "da4d77cf5d96493ebbcd48ff0b031cc67a7bd2cd48f58e81e7d391b90f7e4a56"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/history_state.gd.uid",
+      "sha256": "1f1221bc38928867e52e5b2234d362e1c3acb78c8185aa5525f9f6a215e6fb33"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/history_state.svg",
+      "sha256": "49e585a5b46b0d185330c6b853f1c0b392a05e2b89707641de564908506b0297"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/history_state.svg.import",
+      "sha256": "0539fb80c64520ea97c8170d537e3c95e1c8681753222ea90890b364513291dd"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/LICENSE",
+      "sha256": "ff750b7a35accad94d9548e5d040da6df9b328a6eaec2918d217022bcd8276d1"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/not_guard.gd",
+      "sha256": "7751cd6bab0f246b5bace32faefe826e859b32c97e9794e563f17fe0f6298b8a"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/not_guard.gd.uid",
+      "sha256": "1fdc95deee21e07e914e5220d14f92d76e87ce01427d9e296a7b405814c41752"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/not_guard.svg",
+      "sha256": "60a3f0e3172ade3b544611ef3ebed237b0aab6f1e5bddd95c8bda474bb9fc41d"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/not_guard.svg.import",
+      "sha256": "f526cefccdd95053a845c6eb4b253ae35c02804f3595a68adf08efa3f7a2db8c"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/parallel_state.gd",
+      "sha256": "511e74419613205a55442fdf12a87b7a372b4229a396db0d3a773ee863255352"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/parallel_state.gd.uid",
+      "sha256": "e6dee866585a73b4e8bb47eba3663d385b1de4af12980122c23b80cf022aeb62"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/parallel_state.svg",
+      "sha256": "0347d4370abdbe70c20fa7bcb9d70661b82397293879a49f93ecf583d8b6c637"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/parallel_state.svg.import",
+      "sha256": "4e61d7b03fa2f35b550f38c1c75b8bb1fe482d5879600246d120f8312489bc53"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/plugin.cfg",
+      "sha256": "9c0f473854dc0bce53d5563a73ef530949da919995451a208c827e20c5b078dd"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/saved_state.gd",
+      "sha256": "ae56555bfb47f0f3262457f804685933f07878fa72d084904c14dc908f89b8ba"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/saved_state.gd.uid",
+      "sha256": "eaabe89e831508703abb12fa4bac1bdc92e1ea8b27c48b2075327542867a4d4f"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/serialized_state_chart.gd",
+      "sha256": "f219e38f83ec9d78b7ec0d7d29d41df4036404227f86e073ea5f86c7f4f4912f"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/serialized_state_chart.gd.uid",
+      "sha256": "a9f285c5c2c3bb67f8f4b68a38c2a037c379c392b6e9d1dfbb009d67c9569284"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/serialized_state_chart_state.gd",
+      "sha256": "8a016099ea2a00c1dd827f599068665a52c9bc134b11867c48a7fffb3095b09f"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/serialized_state_chart_state.gd.uid",
+      "sha256": "5f5042e2b3b2a0c3e779a2ce036c0262c67221c432ae2ecbc06dac66929f126b"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_chart.gd",
+      "sha256": "68fe24135ab890e1988fd0341995e773d711745e487d6cdefaa388aeb200bc9f"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_chart.gd.uid",
+      "sha256": "ca8d783f5483d79e9e5d386536e6f9099078a7ed989596d4acb50f9b896fcae6"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_chart.svg",
+      "sha256": "5ba066a84ebe06e3e5a89fdcc2ccb847317944cd0826b4b1bf0dc4e48f238485"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_chart.svg.import",
+      "sha256": "a9761096160b3d4003b1913981d4cc6dcee5fee9563f140e4617cad7b9b2be73"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_chart_serializer.gd",
+      "sha256": "ecacca97a5642570b7105fd0830017e634e1324b530bef9408879cf605ff44f7"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_chart_serializer.gd.uid",
+      "sha256": "9a1433e9ccb5960e95389d0fc58ff10128e7b923ee01cb9a5742346464bcd6f6"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_chart_state.gd",
+      "sha256": "de4df0b29e50e939069c3d46a9f94df5913db4e6e26d936c6594dbd360a86265"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_chart_state.gd.uid",
+      "sha256": "c9bfcdb9b00f4d6af498efdd928bcf2f55997b31696c35c04a803f4bf3e56043"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_is_active_guard.gd",
+      "sha256": "ba5d97609434ae0b25b25c81a9dea81a03656959bd2b88429224b34247a8a56c"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_is_active_guard.gd.uid",
+      "sha256": "b7e1c038ae2d9b03998ea1db3e026cab6d22d2e7d76811d063268c5e30f9f900"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_is_active_guard.svg",
+      "sha256": "b39cca1c5c482371e02753126f861a4bd6bc94e1d6fd9e36a121aac8fa96bc28"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/state_is_active_guard.svg.import",
+      "sha256": "1e880aa96d3a79746666c4d839e8a94ce1f05f81c35c387089de448584fe0080"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/toggle_sidebar.svg",
+      "sha256": "4531be7bbbfdcef1028f44e805e2c2e673fccb2e25fea16f097c687f41c21978"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/toggle_sidebar.svg.import",
+      "sha256": "59c81a179192bf0572902cd857244d26a5f98781d1fd03707d731e2298bb5bae"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/transition.gd",
+      "sha256": "0628773979f2a8c5fddca7277e916fcfc254b18b7cf2ab24dfae25d37aa0f89f"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/transition.gd.uid",
+      "sha256": "3239500eee6b1751880cc748dafa7a4e3c57ac6294fd2b4e02797c1d4f242712"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/transition.svg",
+      "sha256": "9b110fb69ee8f74e03677af1eb68cbe13e04aed2d8497029e7333e7708bbef06"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/transition.svg.import",
+      "sha256": "7c2422d5a375667ee4960ac3f637e11cb6fd8ec589d5084848009fc50bed56ea"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/debugger_history.gd",
+      "sha256": "e9db96a8e2f612ebff12adc89d2a031a83c9f427f97dd0ceeb1b0bfc5e76b397"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/debugger_history.gd.uid",
+      "sha256": "4bd829cdb6e05c292d4c413d21eb9a825697ddf597288a5b8198a6dac4cc58c6"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger.gd",
+      "sha256": "ee740f3c46b6df9be9e48613573cc47fa7e8dbfb720735c158ac74dd1c0663aa"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger.gd.uid",
+      "sha256": "b37d22dcaf717ece7b87bf0c3882106b3fb43bcb62d32e7327490860cf3f24cc"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger.tscn",
+      "sha256": "e1e9da4a2d7578dc6c29414d2941f9df47b866cdd62546d8cf1d3db68a55bc42"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_message.gd",
+      "sha256": "130c62d58fe9f9adfb5ffc720776b3bc119f5cc67d01f087a1cd673a88d70f0f"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_message.gd.uid",
+      "sha256": "d18af0217f62f1101c206fb5bdb9260b19d2c6984fa06aca2c4c4925d281e193"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_plugin.gd",
+      "sha256": "043804c83319c5faea43a7d82854fd5cd19ebbbaa1a6a045850e7f200bc13caf"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_plugin.gd.uid",
+      "sha256": "b007ef71bfee64e18daad8d68c15f999c31bead629dcba0bafe0d8b7526cbd16"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_remote.gd",
+      "sha256": "1859c5fb1caebb585ba5f1bdb24d6b73d5e06bd30b5c76567e223fd453e78c9f"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_remote.gd.uid",
+      "sha256": "609565ff33dbfc70496ffee9f3092f83fbbd8b1d642fc84cfdff4a226c7c985e"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_settings_propagator.gd",
+      "sha256": "133b5d1bb5b8e4113fe8c82c27efba76be9b14e9c66cb736dd6e838d6cfcc371"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_settings_propagator.gd.uid",
+      "sha256": "79bd6250b3cd2a9210cdc4edc1253eb11b61a403a4163c4e1591903fd55ce31a"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_state_info.gd",
+      "sha256": "6f5037f1b51e3ebe813a1b53b225e99483158b4a6c5b72577874a38dd4eb96b5"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_debugger/editor_debugger_state_info.gd.uid",
+      "sha256": "02a3c8764d244498e275999e6f8967f8d36fe1bbdd8136fed4dd2128ab8dcb85"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_sidebar.gd",
+      "sha256": "07944825a55ded21793fa4d6901692195f95f4bb8beb132609606ccb84b920cd"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_sidebar.gd.uid",
+      "sha256": "55edb2e0998fa4c862b607bd6d83b52f219605e47b8c5bf2c9a9e1a677c82631"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/editor_sidebar.tscn",
+      "sha256": "98f2c9715d68e880f964826d9a09865f85cca76385c71657a8d2793b82010c26"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/event_editor/event_editor.gd",
+      "sha256": "86fade8cc02b75216dce8d45d28b6e2c10ddc9b45d863fa5a39ac1a773709a6b"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/event_editor/event_editor.gd.uid",
+      "sha256": "2c4be4b38f53b2aa1254ac60e9b8c29e21d801bd688536a695ebd7fe326f00c0"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/event_editor/event_inspector_plugin.gd",
+      "sha256": "69f8348e3ff3ba7ccea7e4239b9a4cf29b6b549c0544585b1fae38a82d723761"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/event_editor/event_inspector_plugin.gd.uid",
+      "sha256": "4fd45e9083a3ec1ee4bbb2f9d97f7a44e408da18f142119b2c2ed9a7763d27e8"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/event_refactor/event_refactor.gd",
+      "sha256": "7fc19414fbfbaab0180056b85bc799e45d408c263b575e435b5c04cc15443d8c"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/event_refactor/event_refactor.gd.uid",
+      "sha256": "1a42b79e4066d94f680fb4f53c3d5c9efdd2650a00f68b33e50310b45259d8fe"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/event_refactor/event_refactor.tscn",
+      "sha256": "c5481bd10175fd7cb74cd1b055c78eab620c57abd1c5af7f1d25bec8bd2de6a7"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/ring_buffer.gd",
+      "sha256": "bac56ccaf353b17677a7dc70ed8aae840cdcd65223892ac077b45fc969989b29"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/ring_buffer.gd.uid",
+      "sha256": "8d075fa68a8d8b62a7f7aee794b033a85d71e5eda9cad165dc46a2639ca84c71"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/state_chart_debugger.gd",
+      "sha256": "eec99a1e67fadaada0ae11341e531d0cc9a1aed1035b96a94eace88f08498075"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/state_chart_debugger.gd.uid",
+      "sha256": "7696232fba3a4d842801042f119c902838ed9460168cf5e94277e358f302f575"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/state_chart_debugger.svg",
+      "sha256": "8058ee031acaca50f0642031b53c522e7d48ae6b7f65ed5096d552db77a551da"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/state_chart_debugger.svg.import",
+      "sha256": "8aa56932ece9d5ef1b04d18c700e62196169f66a0ff2dd21764c22b553ee8ff5"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/state_chart_debugger.tscn",
+      "sha256": "60341919a1aa7ad8eac4db3473063ed4d0e6c47165dd93782e2fcf9daa11c145"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/state_chart_util.gd",
+      "sha256": "af91f299549992549441217dbc93a87c8eefac150d5cf19a27bafd36c316ea56"
+    },
+    {
+      "path": "modules/STATE-001/plugin/godot_state_charts/utilities/state_chart_util.gd.uid",
+      "sha256": "173f23d119eda0bd6a4cc2b2b13fa078a1156350ac73fc9f942abe115335a89c"
+    },
+    {
+      "path": "modules/STATE-001/preview.png",
+      "sha256": "79385662938ecd42e88a5a8e7663bfe79cf100e630933c875845a0a0d12c9d16"
+    },
+    {
+      "path": "modules/STATE-001/README-AI.md",
+      "sha256": "560d88bfb29ad758ef3f29c3514f1c98d65321d906d810d88441a515754ab388"
+    },
+    {
+      "path": "modules/STATE-001/runtime/example_patrol_enemy.gd",
+      "sha256": "4b79dd1644851135739a5bbc59353f052d0520286829776a5d3131dc69bd8d1e"
+    },
+    {
+      "path": "modules/TERRAIN-001/module.json",
+      "sha256": "1c1abefd2dfc016f2b8663adfaa10b91706cb799a5e176243585319c12d554f7"
+    },
+    {
+      "path": "modules/TERRAIN-001/preview.png",
+      "sha256": "d5759cda9177d6948605edd1e633793df5d7a8128138f4e98387f3aec7d82859"
+    },
+    {
+      "path": "modules/TERRAIN-001/README-AI.md",
+      "sha256": "f4693b89a852160517b67372a47e467d96e84db9f8e5de828d3143354bd8645a"
+    },
+    {
+      "path": "modules/TERRAIN-001/runtime/terrain_tools.gd",
+      "sha256": "f9ce663cd6107edd31c89fd3057b5b4f87de4958db075c1aef9675d866980732"
+    }
+  ]
+}

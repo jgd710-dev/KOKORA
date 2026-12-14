@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "release": {
+    "version": "1.2.2-beta",
+    "channel": "beta",
+    "installerUrl": "https://github.com/jgd710-dev/kokora-releases/releases/download/v1.2.2-beta/KOKORA_Setup.exe",
+    "installerBytes": 328251601,
+    "installerSha256": "d3bfd0377f04287838bec788b8c4190815301aa1b95de2bd325ca06162d03f13"
+  },
+  "runtimes": {
+    "electron": {
+      "version": "44.7.0",
+      "platform": "win32-x64",
+      "license": "MIT",
+      "targetDir": "vendor/locked/electron-44.7.0-win32-x64",
+      "upstreamUrl": "https://github.com/electron/electron/releases/tag/v44.7.0"
+    },
+    "godot": {
+      "version": "4.7.2",
+      "platform": "win64",
+      "license": "MIT",
+      "targetDir": "vendor/locked/godot",
+      "upstreamUrl": "https://godotengine.org/download/archive/4.7.2-stable/",
+      "files": {
+        "Godot_v4.7.2-stable_win64.exe": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+        "Godot_v4.7.2-stable_win64_console.exe": "c8f0a6bc45a19b33541501e57f6f7cd972ab18453743266339d495cbbe846643",
+        "LICENSE.txt": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+        "COPYRIGHT.txt": "d5aeff0741d5cb7a566befd8867667549c8bb46399a0e93091273b632bbefd96"
+      }
+    },
+    "opencode": {
+      "version": "1.18.32",
+      "platform": "win32-x64",
+      "license": "MIT",
+      "targetDir": "vendor/locked/opencode",
+      "upstreamUrl": "https://github.com/anomalyco/opencode/releases/tag/v1.18.32",
+      "files": {
+        "opencode.exe": "cf664aa1da32b788f9b2699b84a9bb9be30b7e025693b90f9b85829d5fe4e252"
+      }
+    },
+    "node": {
+      "version": "24.20.0",
+      "platform": "win-x64",
+      "license": "MIT",
+      "targetDir": "vendor/locked/node",
+      "files": {
+        "node.exe": "5c976096e04e5c2c1f091938926234cc9fbebfe9787ddd149351b3b0ecc707b5"
+      }
+    },
+    "python": {
+      "version": "3.12.10",
+      "platform": "win-amd64",
+      "license": "PSF-2.0",
+      "targetDir": "vendor/locked/python",
+      "files": {
+        "python.exe": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a"
+      }
+    },
+    "git": {
+      "version": "2.56.0.2",
+      "platform": "win-x64",
+      "license": "GPL-2.0-only",
+      "targetDir": "vendor/locked/git",
+      "files": {
+        "cmd/git.exe": "54bda91c773c6bba2b970424423cfcb80552d92dc6967d766f98931fe1251a54"
+      }
+    },
+    "canvasAgent": {
+      "version": "0.6.0",
+      "hostCommit": "dab19adc0847e32e39b7fc8ff90cb392561fb826",
+      "license": "MIT",
+      "files": {
+        "apps/web/canvas-agent/dist/index.js": "48cee7874f4efe5fdbe09b04254fe80663ef6e95dc0ffaf1f7bdcb43aa3a7123"
+      }
+    }
+  }
+}

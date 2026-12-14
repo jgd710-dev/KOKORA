@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "testRoot": "outputs_Test-Current",
+  "stage": "outputs_Test-Current/Build/stage/application",
+  "frontend": "outputs_Test-Current/Build/frontend",
+  "installer": "outputs_Test-Current/Build/Installer",
+  "electronDist": "vendor/locked/electron-44.7.0-win32-x64",
+  "builder": "integrations/desktop/node_modules/electron-builder/cli.js",
+  "versions": {
+    "electron": "44.7.0",
+    "electronBuilder": "26.15.3",
+    "node": "24.20.0",
+    "opencode": "1.18.32",
+    "canvasAgent": "0.6.0",
+    "godot": "4.7.2"
+  }
+}

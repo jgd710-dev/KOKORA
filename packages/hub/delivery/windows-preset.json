@@ -1,0 +1,9 @@
+{
+  "name": "Windows 游戏",
+  "platform": "Windows Desktop",
+  "architecture": "x86_64",
+  "engineVersion": "4.7.2.stable.official.ed1daf0bf",
+  "templatePath": "work/basic-package-r1/export-templates/windows_release_x86_64.exe",
+  "templateSha256": "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562",
+  "sourceEvidence": "Candidate.2 Windows Candidate preset; separate PCK, no signing or resource modification"
+}

@@ -1,0 +1,3 @@
+DialogueManager 4.2.0 by Nathan Hoad, MIT License (see LICENSE-DialogueManager.txt and plugin/dialogue_manager/LICENSE).
+Source: https://github.com/nathanhoad/godot_dialogue_manager tag v4.2.0 commit bbf9d2a5f6a9eaa276310eea8b1379a936239d2e.
+The plugin folder is included unmodified; KOKORA adds README-AI.md, runtime/dialogue_helper.gd and the importer logic that enables the plugin.

@@ -1,0 +1,13 @@
+// Bounded background work, using the existing package projection. No second asset collection.
+import {Worker} from 'node:worker_threads';import path from 'node:path';import crypto from 'node:crypto';
+export function createMaterialIndex({state,packages,WorkerClass=Worker}){
+ const queue=[],pending=new Map(),states=new Map();let running=false,warmSignature='',timer,warmIdentities=new Map();
+ async function drain(){if(running||!queue.length)return;running=true;const job=queue.shift();states.set(job.p.key,{state:'LOADING'});try{
+  const record=packages.record(job.p.packageId,job.p.version),cache=path.join(state,'material-metadata-v1',crypto.createHash('sha256').update(record.folder+'|'+job.p.key).digest('hex')+'.json');
+  const result=await new Promise((resolve,reject)=>{const w=new WorkerClass(new URL('./material-index-worker.mjs',import.meta.url),{workerData:{record,pack:job.p,cache}});let settled=false;const finish=(error,value)=>{if(settled)return;settled=true;clearTimeout(timeout);error?reject(error):resolve(value);};const timeout=setTimeout(()=>{void w.terminate();finish(Error('MATERIAL_INDEX_TIMEOUT'));},120000);timeout.unref?.();w.once('message',v=>{if(!v.ok)finish(Error(v.error));else finish(null,v);});w.once('error',e=>finish(e));w.once('exit',code=>{if(!settled)finish(Error('MATERIAL_INDEX_EXIT_'+code));});});
+  states.set(job.p.key,{state:'READY',count:result.count,cacheHit:result.cacheHit,elapsedMs:result.elapsedMs});job.resolve(result);
+ }catch(e){states.set(job.p.key,{state:'FAILED',error:e.message});job.reject(e);}finally{pending.delete(job.p.key);running=false;if(queue.length){setTimeout(drain,150); /* Pending callers keep this bounded queue drain alive. */}}}
+ function load(p,{background=false}={}){if(pending.has(p.key)){const i=queue.findIndex(j=>j.p.key===p.key);if(!background&&i>0)queue.unshift(queue.splice(i,1)[0]);return pending.get(p.key);}let resolve,reject;const promise=new Promise((a,b)=>{resolve=a;reject=b;});pending.set(p.key,promise);const j={p,resolve,reject};background?queue.push(j):queue.unshift(j);void drain();return promise;}
+ function warm(packs){const signature=JSON.stringify(packs.map(p=>[p.key,p.sourceIdentity]));if(signature===warmSignature)return;warmSignature=signature;clearTimeout(timer);timer=setTimeout(()=>{const next=new Map();for(const p of packs.filter(p=>p.assets>0)){next.set(p.key,p.sourceIdentity);if(warmIdentities.get(p.key)!==p.sourceIdentity)void load(p,{background:true}).catch(()=>{});}warmIdentities=next;},2000);timer.unref?.();}
+ return {load,warm,status:()=>({schema:'kokora-material-metadata/1',concurrency:1,packages:Object.fromEntries(states)})};
+}

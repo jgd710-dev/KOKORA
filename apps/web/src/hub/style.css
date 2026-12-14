@@ -1,0 +1,27 @@
+@import './design.css';
+@import './night.css';
+@import './workflows.css';
+@import './interaction-fixes.css';
+@import './characters.css';
+@import './ai-status.css';
+@import './conversation.css';
+@import './onboarding.css';
+@import './feedback.css';
+@import './purpose.css';
+@import './announcements.css';
+
+.hub-asset-references{display:flex;gap:4px;max-width:28%;overflow-x:auto;align-items:center}.hub-asset-chip{display:flex;align-items:center;gap:3px;border:1px solid var(--line);border-radius:9px;padding:2px 6px;font-size:10px;white-space:nowrap;color:var(--gold)}.hub-asset-chip button{color:inherit;min-width:18px}.hub-follow-up{margin:12px 0;border-top:1px solid var(--line);padding-top:10px}.hub-follow-up summary{color:var(--gold);cursor:pointer}.hub-follow-up button{display:block;white-space:normal;text-align:left}.guide-details{padding-top:14px;border-top:1px solid var(--line)}.guide-details p{white-space:pre-wrap}.guide-mode{display:flex;gap:10px;margin-bottom:12px}
+
+/* The old inspiration action-row selector also matched tutorial details. */
+.inspiration-card>.guide-details{display:block;text-align:left;min-width:0}
+.inspiration-card>.guide-details>p{margin:12px 0;font-size:13px;line-height:1.75;overflow-wrap:anywhere}
+
+/* Compact references above the unchanged native input and toolbar. */
+.hub-reference-slot:empty{display:none}
+.hub-reference-slot{min-width:0;width:100%;margin-bottom:6px}
+.hub .hub-asset-references{display:flex;flex-wrap:nowrap;gap:6px;max-width:100%;width:100%;overflow-x:auto;overflow-y:hidden;align-items:center;padding:2px 0 4px}
+.hub .hub-asset-chip{flex:0 0 auto;max-width:180px;height:25px;font-size:11px;padding:3px 7px}
+.hub-asset-chip>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.hub-asset-chip>button{flex-shrink:0}
+.hub .composer-project{display:block;flex:0 1 auto;min-width:0;max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.library-page .hub-modal-backdrop,.toolkits-page .hub-modal-backdrop{top:76px}

@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "0.2.0",
+  "packageType": "asset_pack",
+  "packageId": "kokora.modules.foundation",
+  "packageVersion": "0.2.0-stage4.2",
+  "displayName": "KOKORA 首批基础功能模块",
+  "releaseStatus": "CANDIDATE",
+  "requires": [],
+  "assets": [
+    {
+      "id": "COMBAT-001",
+      "assetKey": "COMBAT-001",
+      "displayName": "2D 战斗反馈",
+      "description": "显式参与者局部顿帧、轻重攻击预设、闪白和独立 Camera2D 震屏。",
+      "ref": "modules/COMBAT-001/combat_feedback.tscn",
+      "sha256": "37fcbcf0a0fd84ab30114f34c7a45ff50001e049a9fc7b313969aa4b1bbf7999",
+      "bytes": 162,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/COMBAT-001/module.json",
+      "dependsOn": [
+        "modules/COMBAT-001/combat_feedback.gd",
+        "modules/COMBAT-001/flash.gdshader",
+        "modules/COMBAT-001/heavy.tres",
+        "modules/COMBAT-001/hit_preset.gd",
+        "modules/COMBAT-001/light.tres",
+        "modules/COMBAT-001/NOTICE.txt"
+      ],
+      "tags": [
+        "COMBAT-001",
+        "mechanic",
+        "combat-feedback"
+      ]
+    },
+    {
+      "id": "INV-001",
+      "assetKey": "INV-001",
+      "displayName": "原生网格背包",
+      "description": "物品数据、拾取使用、数量、选中和原生拖拽，可独立替换 Theme。",
+      "ref": "modules/INV-001/inventory_view.tscn",
+      "sha256": "2316b9ddd15e387e7e1629971d1430c7d55047614cbaa1e5b2de91d3449edc00",
+      "bytes": 170,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/INV-001/module.json",
+      "dependsOn": [
+        "modules/INV-001/icons/crystal.svg",
+        "modules/INV-001/icons/herb.svg",
+        "modules/INV-001/icons/key.svg",
+        "modules/INV-001/icons/potion.svg",
+        "modules/INV-001/inventory_model.gd",
+        "modules/INV-001/inventory_slot.gd",
+        "modules/INV-001/inventory_view.gd",
+        "modules/INV-001/items/crystal.tres",
+        "modules/INV-001/items/herb.tres",
+        "modules/INV-001/items/key.tres",
+        "modules/INV-001/items/potion.tres",
+        "modules/INV-001/item_definition.gd",
+        "modules/INV-001/styles/jade.tres",
+        "modules/INV-001/styles/neutral.tres",
+        "modules/INV-001/NOTICE.txt"
+      ],
+      "tags": [
+        "INV-001",
+        "ui",
+        "inventory"
+      ]
+    },
+    {
+      "id": "HUD-001",
+      "assetKey": "HUD-001",
+      "displayName": "双布局状态 HUD",
+      "description": "条形与头像两套原生布局，共享生命、能量和分数数据接口。",
+      "ref": "modules/HUD-001/bars.tscn",
+      "sha256": "6e44715620a5073e3b9af748f3fdd1d24fa3b45b63b16baef08fd14fcd692834",
+      "bytes": 941,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/HUD-001/module.json",
+      "dependsOn": [
+        "modules/HUD-001/hud_model.gd",
+        "modules/HUD-001/hud_view.gd",
+        "modules/HUD-001/LICENSE-Godot.txt",
+        "modules/HUD-001/portrait.tscn",
+        "modules/HUD-001/theme.tres",
+        "modules/HUD-001/NOTICE.txt"
+      ],
+      "tags": [
+        "HUD-001",
+        "ui",
+        "hud"
+      ]
+    },
+    {
+      "id": "CTRL-001",
+      "assetKey": "CTRL-001",
+      "displayName": "横版角色控制器",
+      "description": "原生角色碰撞、加速制动、跳跃高度控制与土狼时间。",
+      "ref": "modules/CTRL-001/controller.tscn",
+      "sha256": "fa7a099cbec3b824a92161d2c8829d4124b4e2c44998eafbd965d108a3e5b748",
+      "bytes": 579,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/CTRL-001/module.json",
+      "dependsOn": [
+        "modules/CTRL-001/controller.gd",
+        "modules/CTRL-001/LICENSE-Ev01.txt",
+        "modules/CTRL-001/NOTICE.txt"
+      ],
+      "tags": [
+        "CTRL-001",
+        "mechanic",
+        "character-control"
+      ]
+    },
+    {
+      "id": "CTRL-002",
+      "assetKey": "CTRL-002",
+      "displayName": "俯视角角色控制器",
+      "description": "归一化八方向移动、原生碰撞和显式击退接口。",
+      "ref": "modules/CTRL-002/controller.tscn",
+      "sha256": "bac07733c9142aabb70c7a5da337ae6ddbb0269311bb44e6137788e8b0723434",
+      "bytes": 496,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/CTRL-002/module.json",
+      "dependsOn": [
+        "modules/CTRL-002/controller.gd",
+        "modules/CTRL-002/LICENSE-Godot.txt",
+        "modules/CTRL-002/NOTICE.txt"
+      ],
+      "tags": [
+        "CTRL-002",
+        "mechanic",
+        "character-control"
+      ]
+    },
+    {
+      "id": "INV-002",
+      "assetKey": "INV-002",
+      "displayName": "背包与装备布局",
+      "description": "复用 INV-001 核心，增加武器与护甲槽、装备限制及属性反馈。",
+      "ref": "modules/INV-002/equipment_view.tscn",
+      "sha256": "8716885705e0ebd54a67a95776db32b76eac0700ee183e33aa6dcfaee60c50cd",
+      "bytes": 302,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/INV-002/module.json",
+      "dependsOn": [
+        "modules/INV-002/equipment_item.gd",
+        "modules/INV-002/equipment_model.gd",
+        "modules/INV-002/equipment_view.gd",
+        "modules/INV-002/icons/armor.svg",
+        "modules/INV-002/icons/crystal.svg",
+        "modules/INV-002/icons/herb.svg",
+        "modules/INV-002/icons/key.svg",
+        "modules/INV-002/icons/potion.svg",
+        "modules/INV-002/icons/sword.svg",
+        "modules/INV-002/inventory_model.gd",
+        "modules/INV-002/inventory_slot.gd",
+        "modules/INV-002/inventory_view.gd",
+        "modules/INV-002/inventory_view.tscn",
+        "modules/INV-002/items/armor.tres",
+        "modules/INV-002/items/crystal.tres",
+        "modules/INV-002/items/herb.tres",
+        "modules/INV-002/items/key.tres",
+        "modules/INV-002/items/potion.tres",
+        "modules/INV-002/items/sword.tres",
+        "modules/INV-002/item_definition.gd",
+        "modules/INV-002/styles/jade.tres",
+        "modules/INV-002/styles/neutral.tres",
+        "modules/INV-002/NOTICE.txt"
+      ],
+      "tags": [
+        "INV-002",
+        "ui",
+        "inventory"
+      ]
+    },
+    {
+      "id": "VFX-001",
+      "assetKey": "VFX-001",
+      "displayName": "一次性特效播放",
+      "description": "播放原生粒子或非循环动画，限制并发，结束或取消后清理。",
+      "ref": "modules/VFX-001/emitter.tscn",
+      "sha256": "c4b6ca84bd2bccc001f80df8f052b6dc4858c855e968d5fda47c5d59aa6a93f2",
+      "bytes": 152,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/VFX-001/module.json",
+      "dependsOn": [
+        "modules/VFX-001/burst.tscn",
+        "modules/VFX-001/emitter.gd",
+        "modules/VFX-001/LICENSE-Godot.txt",
+        "modules/VFX-001/NOTICE.txt"
+      ],
+      "tags": [
+        "VFX-001",
+        "mechanic",
+        "vfx"
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "runtime",
+      "ref": "cover.png"
+    }
+  ],
+  "licenses": [
+    {
+      "id": "notices",
+      "ref": "LICENSE.md"
+    }
+  ],
+  "provenance": [
+    {
+      "id": "sources",
+      "ref": "PROVENANCE.json"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+/* Two read-only views over one native conversation; the Composer and approvals stay native. */
+.hub-conversation-tabs{order:-1;display:flex;gap:6px;padding:10px 16px;border-bottom:1px solid var(--line);flex-shrink:0}
+.hub-conversation-tabs button{padding:6px 15px;border-radius:6px;background:transparent;color:var(--muted)}
+.hub-conversation-tabs button[aria-pressed=true]{color:var(--gold);background:rgba(200,177,139,.09);box-shadow:inset 0 0 0 1px rgba(200,177,139,.18)}
+.hub-native[data-conversation-view=chat]>.thin-scrollbar,.hub-native[data-conversation-view=chat]>div:has(>.thin-scrollbar){display:none}
+.hub-conversation{flex:1;min-height:0;overflow:auto;padding:16px 18px;color:var(--text);scrollbar-width:thin;font-size:13px;line-height:1.8}
+.hub-conversation-turn{margin-bottom:24px}.hub-conversation p{white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0 14px}.hub-conversation small{font-size:10px;color:var(--muted)}
+.hub-conversation-user{border-left:2px solid var(--gold);padding-left:12px}.hub-conversation-reply{margin-top:12px}
+.hub-conversation-result{display:flex;flex-direction:column;gap:3px;padding:10px 12px;border:1px solid rgba(103,205,188,.18);border-radius:7px;background:rgba(103,205,188,.035);font-size:11px;color:var(--muted)}
+.hub-conversation-result strong{color:#67cdbc;font-weight:500}.hub-conversation-result[data-result=failed] strong{color:#d59088}.hub-conversation-result[data-result=partial] strong,.hub-conversation-result[data-result=cancelled] strong{color:var(--gold)}
+
+.hub-game-target{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 10px;border:1px solid #617b75;border-radius:8px;color:#dbece7;font-size:12px}.hub-game-target small{opacity:.75}.hub-game-target button{padding:3px 8px;border:1px solid #6c8b80;border-radius:5px;background:#142a2b;color:inherit}.hub-game-target details{max-width:100%;overflow-wrap:anywhere}.hub-game-target code{white-space:normal}
+
+/* R6b: the target bar is one line; details open below it. */
+.hub-game-target{flex-direction:column;align-items:stretch;gap:4px;padding:4px 10px}
+.hub-target-row{display:flex;align-items:center;gap:8px;min-width:0;flex-wrap:nowrap;white-space:nowrap}
+.hub-target-row>button{flex:none;padding:2px 8px}
+.hub-target-name{flex:0 1 auto;min-width:0;max-width:30%;overflow:hidden;text-overflow:ellipsis}
+.hub-target-src,.hub-target-note{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.hub-target-detail{display:flex;flex-direction:column;gap:2px;max-height:96px;overflow:auto}
+/* The composer is a single row while it is empty and unfocused in the picture-first layout. */
+.hub[data-composer-compact] .hub-composer-toolbar{display:none}
+
+/* R6c: the row never wraps; the name takes what is left (ellipsis), the short tag and the buttons never shrink. */
+.hub-target-row{overflow:hidden}
+.hub-target-row>.hub-target-name{flex:1 1 auto;max-width:none;min-width:3em}
+.hub-target-row>.hub-target-src{flex:none;max-width:7em;padding:1px 6px;border:1px solid #4f6a64;border-radius:4px;cursor:help;opacity:.85}
+.hub-target-row>.hub-target-src.is-locked{border-color:#8a6d45;color:#e6c38f}
+.hub-target-buttons{display:flex;flex:none;gap:6px;white-space:nowrap}
+.hub-target-buttons>button{flex:none;padding:2px 8px}
+.hub-target-why{margin:0;font-size:12px;line-height:1.5;white-space:normal}
+/* The row is exactly as wide as the target bar (it used to grow with a long name and push the buttons out of the execution box). */
+.hub-game-target{box-sizing:border-box;max-width:100%;min-width:0}
+.hub-target-row{box-sizing:border-box;width:100%;max-width:100%;min-width:0}

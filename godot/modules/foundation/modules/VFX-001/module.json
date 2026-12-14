@@ -1,0 +1,38 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "VFX-001",
+  "moduleVersion": "0.2.0-stage4.2",
+  "displayName": "一次性特效播放",
+  "category": "mechanic",
+  "subcategory": "vfx",
+  "description": "播放原生粒子或非循环动画，限制并发，结束或取消后清理。",
+  "godotVersion": "4.7.2",
+  "entry": "emitter.tscn",
+  "runtimeFiles": [
+    "burst.tscn",
+    "emitter.gd",
+    "emitter.tscn",
+    "LICENSE-Godot.txt",
+    "NOTICE.txt"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "methods": [
+      "play_effect",
+      "active_count",
+      "cancel_all"
+    ]
+  },
+  "layouts": [],
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png",
+    "video": "preview.mp4"
+  },
+  "validation": {
+    "technical": "STAGE4_RESOURCE_RUNTIME_TECHNICAL_PASS",
+    "userReview": "USER_REVIEW_PENDING",
+    "realAI": "NOT_TESTED"
+  }
+}

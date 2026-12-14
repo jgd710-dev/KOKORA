@@ -1,0 +1,10 @@
+// Exact, minimal upgrade of the existing patrol enemy's numeric defaults.
+// It occurs only inside the existing explicit Apply writer; all other source pins stay exact.
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
+const sha=v=>crypto.createHash('sha256').update(v).digest('hex');
+const legacy={'enemy.gd':'4487049a37a416d12f129368f1374267461331e991343401777c8de7a9643d04','room.gd':'64dbb0f746137a963d6396e118926d2d2c8209b6eca9526e2364bfca0e6c8d9d'};
+export function enemyParameterVersions(){return Object.fromEntries(Object.entries(legacy).map(([file,pin])=>{const original=fs.readFileSync(new URL('../runtime/'+file,import.meta.url));if(sha(original)!==pin)throw Error('Parameter upgrade source changed');let source=original.toString('utf8');if(file==='enemy.gd')source=source.replace('var hp=20','var hp=20\nvar contact_damage=10').replace('body.hurt(10)','body.hurt(contact_damage)');else source=source.replace('\t\tenemy.patrol_max=spec.patrol[1]','\t\tenemy.patrol_max=spec.patrol[1]\n\t\tenemy.hp=spec.get("health",20)\n\t\tenemy.contact_damage=spec.get("damage",10)\n\t\tenemy.speed=spec.get("speed",30.0)');return[file,{legacy:pin,source,sha256:sha(source)}];}));}
+export function runtimeComponentMatches(rel,pin,file){if(sha(fs.readFileSync(file))===pin)return true;const version=enemyParameterVersions()[rel];return !!version&&pin===version.legacy&&sha(fs.readFileSync(file))===version.sha256;}
+export function enemyParameterUpgrade(root){return Object.fromEntries(Object.entries(enemyParameterVersions()).map(([file,v])=>{const current=sha(fs.readFileSync(path.join(root,file)));if(![v.legacy,v.sha256].includes(current))throw Error('Enemy parameter component changed');return[file,{...v,expected:current}];}));}
+export const enemyParameterLimits={health:{default:20,min:1,max:1000000,integer:true},damage:{default:10,min:0,max:1000000,integer:true},speed:{default:30,min:0,max:2000}};
+export function validEnemyParameters(value){return Object.entries(enemyParameterLimits).every(([k,r])=>value[k]===undefined||Number.isFinite(value[k])&&value[k]>=r.min&&value[k]<=r.max&&(!r.integer||Number.isInteger(value[k])));}

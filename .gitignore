@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+providers.json
+credentials*
+auth.json
+runtime.local.json
+
+# Build artifacts & outputs (root-anchored so module/agent subdirs like canvas-agent/dist are preserved)
+outputs/
+outputs_*/
+/dist/
+/build/
+/release/
+
+# Locked binary runtimes (fetched separately via scripts/fetch-runtime.mjs)
+vendor/
+/runtime/
+*.exe
+*.dll
+*.node
+*.pak
+*.bin
+*.dat
+
+# Logs & local runtime state
+logs/
+*.log
+*.jsonl
+/work/
+/projects/
+*.sqlite
+*.db
+*.tmp
+*.bak
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

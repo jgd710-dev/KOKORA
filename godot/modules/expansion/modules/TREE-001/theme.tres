@@ -1,0 +1,32 @@
+[gd_resource type="Theme" load_steps=5 format=3]
+[sub_resource type="StyleBoxFlat" id="bg"]
+bg_color = Color(0.055, 0.08, 0.12, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+[sub_resource type="StyleBoxFlat" id="hp"]
+bg_color = Color(0.26, 0.8, 0.61, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_left = 5
+corner_radius_bottom_right = 5
+[sub_resource type="StyleBoxFlat" id="panel"]
+bg_color = Color(0.08, 0.12, 0.18, 0.96)
+content_margin_left = 20.0
+content_margin_top = 16.0
+content_margin_right = 20.0
+content_margin_bottom = 16.0
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_left = 12
+corner_radius_bottom_right = 12
+[sub_resource type="StyleBoxFlat" id="energy"]
+bg_color = Color(0.3, 0.61, 0.94, 1)
+[resource]
+default_font_size = 16
+PanelContainer/styles/panel = SubResource("panel")
+ProgressBar/styles/background = SubResource("bg")
+ProgressBar/styles/fill = SubResource("hp")
+Energy/base_type = &"ProgressBar"
+Energy/styles/fill = SubResource("energy")

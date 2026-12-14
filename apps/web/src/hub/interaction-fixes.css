@@ -1,0 +1,24 @@
+/* Bounds and hit areas only; the accepted palette, cards and reflections stay intact. */
+body[data-wb-reduce-motion] .hub *,body[data-wb-reduce-motion] .hub *::before,body[data-wb-reduce-motion] .hub *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.hub{position:relative;min-height:0}
+.hub-native{transform:none;filter:none;backdrop-filter:none;contain:none;perspective:none;overflow:visible}
+.hub-native>div:has([contenteditable]){bottom:max(16px,env(safe-area-inset-bottom));max-height:calc(100dvh - 100px);min-width:0}
+.hub-native [contenteditable]{max-height:min(128px,calc(100dvh - 270px))}
+.hub-composer-toolbar{flex-wrap:wrap;min-width:0}
+.hub-composer-toolbar>div:first-child{min-width:0;flex-wrap:wrap}
+.hub-composer-actions{margin-left:auto;flex-shrink:0}
+.hub button.glass-button.inspiration-launch{position:relative;inset:auto;order:-1;flex-shrink:0;padding:7px 10px;font-size:12px;z-index:auto;white-space:nowrap}
+.inspiration-backdrop{align-items:flex-end;padding:12px 24px}
+.inspiration-dialog{max-height:100%;margin:0}
+.hub:not(.hub-drawer-open) .hub-native>:not(:has([contenteditable])){opacity:0;visibility:hidden;pointer-events:none}
+.hub-drawer-open .hub-native>:not(:has([contenteditable])){opacity:1;visibility:visible}
+.hub-native>:not(:has([contenteditable])){transition:opacity .18s ease}
+@media(prefers-reduced-motion:reduce){.hub-native>:not(:has([contenteditable])){transition:none}}
+
+.composer-project{font-size:10px;color:var(--gold);max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.previous-games{margin:16px 0;font-size:12px;color:var(--muted)}.previous-games[open]{display:flex;flex-direction:column}.project-origin{flex-wrap:wrap}
+
+/* Only the native send control. Native eligibility, spinner and Stop stay native. */
+.hub .hub-native .hub-composer-actions button.ant-btn-primary{background:#17695d!important;color:#fff!important;border-color:#327e70!important;opacity:1;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 2px 8px rgba(0,0,0,.2);transition:background .18s ease,box-shadow .18s ease,border-color .18s ease}
+.hub .hub-native .hub-composer-actions button.ant-btn-primary:not(:disabled):hover{background:#207769!important;color:#fff!important;border-color:#509989!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 0 12px rgba(49,159,149,.22)}
+.hub .hub-native .hub-composer-actions button.ant-btn-primary:disabled{background:#1b3033!important;color:#93aba8!important;border-color:#344d4d!important;opacity:1;box-shadow:none}
+@media(prefers-reduced-motion:reduce){.hub .hub-native .hub-composer-actions button.ant-btn-primary{transition:none}}

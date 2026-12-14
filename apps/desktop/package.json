@@ -1,0 +1,85 @@
+{
+  "name": "kokora-desktop",
+  "version": "1.2.2",
+  "description": "KOKORA Windows desktop shell for the existing Hub",
+  "author": "KOKORA",
+  "main": "main.cjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test desktop.test.mjs",
+    "verify:build-inputs": "node build-inputs.test.mjs"
+  },
+  "devDependencies": {
+    "electron": "44.7.0",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.kokora.hub",
+    "productName": "KOKORA",
+    "directories": {
+      "output": "../../outputs/Installer",
+      "buildResources": "assets"
+    },
+    "files": [
+      "main.cjs",
+      "bundled-godot.cjs",
+      "plugin-sdk.cjs",
+      "lifecycle.cjs",
+      "preload.cjs",
+      "settings.html",
+      "settings-renderer.cjs",
+      "shell.css",
+      "policy.cjs",
+      "assets/kokora.ico",
+      "assets/kokora.png",
+      "package.json",
+      "hub-preload.cjs",
+      "planner-window.cjs",
+      "planner-preload.cjs",
+      "desktop-features.cjs",
+      "update-core.cjs",
+      "update-handoff.cjs",
+      "update-policy.json",
+      "build-info.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../../outputs/stage/application",
+        "to": "application"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/kokora.ico",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "KOKORA",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": false,
+      "installerIcon": "assets/kokora.ico",
+      "uninstallerIcon": "assets/kokora.ico",
+      "artifactName": "KOKORA-${version}-Windows-x64.exe"
+    },
+    "electronVersion": "44.7.0",
+    "electronDist": "../../vendor/locked/electron-44.7.0-win32-x64"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jgd710-dev/KOKORA.git"
+  }
+}

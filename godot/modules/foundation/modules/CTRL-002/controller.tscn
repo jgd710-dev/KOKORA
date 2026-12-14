@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="controller.gd" id="1"]
+[sub_resource type="CircleShape2D" id="shape"]
+radius = 17.0
+[node name="TopDownController" type="CharacterBody2D"]
+motion_mode = 1
+script = ExtResource("1")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("shape")
+[node name="Body" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, -21, 19, -7, 13, 18, -13, 18, -19, -7)
+color = Color(0.42, 0.71, 0.98, 1)

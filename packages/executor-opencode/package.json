@@ -1,0 +1,11 @@
+{
+  "name": "@kokora/executor-opencode",
+  "version": "1.2.2-beta",
+  "description": "OpenCode native HTTP/SSE client, streaming text projection, and Infinite Canvas facade for KOKORA",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jgd710-dev/KOKORA.git"
+  }
+}

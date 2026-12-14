@@ -1,0 +1,5 @@
+.hub-topbar .hub-feedback-launch{flex:none;width:auto;height:31px;padding:0 10px;white-space:nowrap;font-size:12px}
+.hub-feedback-dialog{max-width:320px;box-sizing:border-box;overflow:visible;max-height:none;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;padding:24px}
+.hub-feedback-dialog p{margin:0}.hub-feedback-qr{box-sizing:border-box;width:200px;height:200px;object-fit:contain;background:#fff;border-radius:6px;padding:6px}
+.hub-feedback-actions{display:flex;gap:10px}.hub-feedback-dialog small{min-height:16px}
+body .hub-feedback-backdrop{inset:0;top:0;bottom:0;z-index:200}.hub-feedback-backdrop{--obsidian:#0b1018;--navy:#111a27;--slate:#1b2733;--gold:#c8b18b;--antique:#a88b63;--highlight:#e0d0b5;--teal:#71d7cc;--emerald:#319f95;--text:#dee2ee;--muted:#a2aebc;--line:rgba(168,139,99,.22);color:var(--text);font:14px/1.65 'Manrope','Microsoft YaHei',sans-serif}

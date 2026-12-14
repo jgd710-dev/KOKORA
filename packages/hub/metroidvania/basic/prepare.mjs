@@ -1,0 +1,17 @@
+import fs from 'node:fs';import path from 'node:path';import {execFile} from 'node:child_process';import {promisify} from 'node:util';import {verifyConfig,hash} from '../../godot/config.mjs';import {atomicJson} from '../../../settings/ownership.mjs';import {readProject,engine} from '../adapter/service.mjs';import {validate} from '../adapter/contract.mjs';import {packageKey} from './content.mjs';import {basicStarterId,reviewedBasic} from './identity.mjs';
+const exec=promisify(execFile);
+export function basicMetroidvaniaPreparation({state}){return async r=>{
+ if(r.packageKey!==packageKey)return null;
+ const target=fs.realpathSync(r.rootPath);if(target!==r.rootPath||basicStarterId({rootPath:target})!==packageKey)throw Error('银河恶魔城创建目标不符');
+ const file=path.join(target,'.kokora/project-preparation.json');if(fs.existsSync(file)){const old=JSON.parse(fs.readFileSync(file));if(old.projectId===r.projectId&&old.status==='PREPARED')return old;throw Error('初始化状态待核实；保留副本，不自动重写');}
+ const c=verifyConfig();if((await exec(c.consoleExecutable,['--version'],{windowsHide:true})).stdout.trim()!==c.expectedVersion)throw Error('Godot版本不符');
+ const review=reviewedBasic();for(const[f,h]of Object.entries(r.initialization==='blank'?r.blankInitialResources:review.initialResources))if(hash(path.join(target,f))!==h)throw Error('新项目初始内容已变化');
+ fs.mkdirSync(path.dirname(file),{recursive:true});atomicJson(file,{projectId:r.projectId,status:'PREPARING'});
+ const content=JSON.parse(fs.readFileSync(path.join(target,'content.json')));content.creator.project_id=r.projectId;validate(content);atomicJson(path.join(target,'content.json'),content);
+ const marker=JSON.parse(fs.readFileSync(path.join(target,'metroidvania-adapter.json')));marker.project_id=r.projectId;marker.root_path=target;atomicJson(path.join(target,'metroidvania-adapter.json'),marker);
+ let cfg=fs.readFileSync(path.join(target,'project.godot'),'utf8');cfg=cfg.replace(/config\/custom_user_dir_name="[^"]*"/,'config/custom_user_dir_name="KOKORA_Metroidvania_'+r.projectId+'"');fs.writeFileSync(path.join(target,'project.godot'),cfg);
+ atomicJson(path.join(target,'.kokora/input-profile.json'),{version:1,project_id:r.projectId,root_path:target,family:'METROIDVANIA',required_actions:['move_left','move_right','jump','attack_primary','slide','pause'],installed:true});
+ const output=path.join(state,'project-preparation',r.operationId);fs.mkdirSync(output,{recursive:true});const imported=await exec(c.consoleExecutable,['--headless','--editor','--import','--quit','--path',target],{windowsHide:true,timeout:60000,maxBuffer:2*1024*1024});fs.writeFileSync(path.join(output,'import.log'),imported.stdout+'\n'+imported.stderr);if(/SCRIPT ERROR|Parse Error|Failed loading resource/.test(imported.stdout+imported.stderr))throw Error('导入未确认；保留副本');
+ if(r.initialization==='blank'){await engine({projectId:r.projectId,rootPath:target},{mode:'initialize_blank'});const indexed=await exec(c.consoleExecutable,['--headless','--editor','--import','--quit','--path',target],{windowsHide:true,timeout:60000,maxBuffer:2*1024*1024});fs.writeFileSync(path.join(output,'room-index.log'),indexed.stdout+'\n'+indexed.stderr);if(/SCRIPT ERROR|Parse Error|Failed loading resource/.test(indexed.stdout+indexed.stderr))throw Error('房间资源索引未确认；保留副本');}
+ const n=await readProject({projectId:r.projectId,rootPath:target});const result={projectId:r.projectId,status:'PREPARED',packageKey,observations:n.observations.length,fingerprint:n.fingerprint,modelCalls:0};atomicJson(file,result);return result;
+};}

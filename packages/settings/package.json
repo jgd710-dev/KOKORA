@@ -1,0 +1,11 @@
+{
+  "name": "@kokora/settings",
+  "version": "1.2.2-beta",
+  "description": "Local provider catalog validation, workspace ownership checks, and BYOK settings service for KOKORA",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jgd710-dev/KOKORA.git"
+  }
+}

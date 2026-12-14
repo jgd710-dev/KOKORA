@@ -1,0 +1,20 @@
+{
+  "repository": "seloc0des/godot-stats-skills-lite",
+  "commit": "e42d5d5233b5e7c40d3b57498d195dd98968884e",
+  "license": "MIT",
+  "sources": [
+    {
+      "path": "addons/stats_skills_lite/stat_definition_lite.gd",
+      "sha256": "8561c5ac0dd08d0a88089e742e4c878c38f2335f66f402a0ee6f69227ba3a48e"
+    },
+    {
+      "path": "addons/stats_skills_lite/stats_component_lite.gd",
+      "sha256": "a822890b3853dcce6df9f1704599f42f200aa73ca3942eb72d40e7a504f205f7"
+    }
+  ],
+  "changes": [
+    "Only runtime files; no editor plugin or art",
+    "Namespaced global script types to avoid collisions",
+    "Local thin view/host resources; no Autoload or InputMap changes"
+  ]
+}

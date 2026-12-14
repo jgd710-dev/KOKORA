@@ -1,0 +1,38 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "TERRAIN-001",
+  "moduleVersion": "0.1.0-candidate.1",
+  "displayName": "地形自动铺砖",
+  "category": "mechanic",
+  "subcategory": "terrain",
+  "description": "用 Godot 自带的地形功能：从一张图集建 TileSet（含地形集），再把一个矩形或一条平台自动铺成边缘连接正确的地面。不装插件，不改工程设置。",
+  "godotVersion": "4.7.2",
+  "entry": "runtime/terrain_tools.gd",
+  "runtimeFiles": [
+    "runtime/terrain_tools.gd"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "methods": [
+      "make_tileset",
+      "paint_rect",
+      "paint_strip",
+      "erase_rect",
+      "connection_mask",
+      "print_grid"
+    ]
+  },
+  "layouts": [],
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png"
+  },
+  "validation": {
+    "userReview": "USER_REVIEW_PENDING",
+    "technical": [
+      "PASS"
+    ],
+    "note": "Headless Godot 4.7.2 verification: tools/testing/terrain-module-verify.mjs"
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="liquid" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#ff8a97"/><stop offset="0.55" stop-color="#e0485b"/><stop offset="1" stop-color="#9c2038"/></radialGradient>
+    <linearGradient id="cork" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9a566"/><stop offset="1" stop-color="#a8683a"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6f4ff"/><stop offset="1" stop-color="#b6d3ea"/></linearGradient>
+  </defs>
+  <ellipse cx="32" cy="58.5" rx="17" ry="3.5" fill="#000" opacity="0.25"/>
+  <rect x="26" y="12" width="12" height="16" rx="2" fill="url(#glass)" stroke="#2b1d12" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="32" cy="42" r="17" fill="url(#glass)" stroke="#2b1d12" stroke-width="3"/>
+  <path d="M17.5 44 Q32 38 46.5 44 Q45 56 32 57 Q19 56 17.5 44 Z" fill="url(#liquid)" stroke="#6f1228" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M27 17 L27 27 L37 27 L37 17" fill="none" stroke="#e0485b" stroke-width="0"/>
+  <ellipse cx="25" cy="39" rx="3" ry="5.5" fill="#fff" opacity="0.55" transform="rotate(20 25 39)"/>
+  <circle cx="38" cy="50" r="2" fill="#ffd0d6" opacity="0.75"/>
+  <circle cx="33" cy="53" r="1.2" fill="#ffd0d6" opacity="0.75"/>
+  <rect x="25" y="5" width="14" height="9" rx="2.5" fill="url(#cork)" stroke="#2b1d12" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M28 8.5 L36 8.5" fill="none" stroke="#f0cf9f" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+</svg>

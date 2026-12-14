@@ -1,0 +1,6 @@
+{
+  "manifestUrl": "https://kokorahub.com/updates/stable.json",
+  "manualUrl": "https://kokorahub.com/zh/download/",
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAWZkDhdirrQi8nwgNjhY05rdsJe3TcYp+m0AYzlRlYC8=\n-----END PUBLIC KEY-----\n",
+  "releaseApi": "https://api.github.com/repos/jgd710-dev/kokora-releases/releases"
+}

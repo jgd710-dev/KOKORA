@@ -1,0 +1,74 @@
+import {usePageState} from './page-state.jsx';
+import {genres,tasks,plannerModules,parameterDefinitions,selectedParameters,recommendedGenre,recommendedModules,generatePlannerPrompt,mechanismChoice,orderedMechanisms,moduleLabel,plannerAnalysis} from '../../../../packages/hub/game-planner.mjs';
+import './planner.css';
+import {GuideList} from './creation-guides.jsx';
+import React,{useEffect,useState,useRef} from 'react';import {GlassButton,useDialogFocus} from './glass.jsx';import {Icon,SearchIcon} from './components.jsx';import {guideCategories,filterPrompts} from '../../../../packages/hub/inspiration-model.mjs';
+const LegacyGuides=GuideList;
+const blankDraft=gameType=>({genre:recommendedGenre(gameType),task:'new-level',newLevelName:'',sceneRef:'',connection:'',mechanism:'',mechanismPreset:'',mapOperation:'extend',mapRedoScope:'',mapRedoConfirmed:false,mechanismAction:'add',moduleIds:[],parameters:{},description:'',depth:'quick',output:'',generatedOutput:'',generationKey:'',generatedContext:''});
+const formKey=d=>JSON.stringify([d.genre,d.task,d.newLevelName,d.sceneRef,d.connection,d.mechanism,d.mechanismAction,d.moduleIds,d.parameters,d.description,d.depth,d.mechanismPreset,d.mapOperation,d.mapRedoScope,d.mapRedoConfirmed,d.intentSelections]);
+export function Inspiration({items=[],gameType,project,projectReady=false,cache={},loadScenes,contextRevision=0,generateAI,onFill,onClose}){
+ const [draft,setDraft]=usePageState(cache,'draft',()=>blankDraft(gameType)),[sceneData,setSceneData]=useState(()=>cache.sceneData||{state:'IDLE',scenes:[]}),[reload,setReload]=useState(0),[status,setStatus]=useState(''),[error,setError]=useState(''),[confirmRegenerate,setConfirmRegenerate]=useState(false),[confirmConflicts,setConfirmConflicts]=useState(false);
+ const [aiBusy,setAIBusy]=useState(false),[generationMode,setGenerationMode]=useState('local'),aiRequest=useRef(null),latest=useRef(draft);
+ latest.current=draft;
+ useEffect(()=>()=>{aiRequest.current?.abort();aiRequest.current=null;},[project?.projectId,project?.rootPath]);
+ useDialogFocus(true,onClose);
+ const field=(name,value)=>{setDraft(old=>({...old,[name]:value,...(['genre','task'].includes(name)?{intentSelections:{...old.intentSelections,[name]:true}}:{}),...(['sceneRef','mapOperation','mapRedoScope'].includes(name)?{mapRedoConfirmed:false}:{})}));setConfirmRegenerate(false);setConfirmConflicts(false);setError('');};
+ useEffect(()=>{let live=true;
+  if(!projectReady||!project?.projectId){setSceneData({state:'UNAVAILABLE',scenes:[]});return;}
+  if(!reload&&cache.sceneData?.state==='READY'&&cache.sceneRevision===contextRevision&&cache.sceneScope===project.projectId+'|'+project.rootPath){setSceneData(cache.sceneData);return;}
+  setSceneData(old=>({...old,state:'LOADING'}));
+  // One existing world projection for this project; no scans on form edits/generation.
+  Promise.resolve().then(()=>loadScenes()).then(value=>{if(!live)return;if(value.projectId!==project.projectId)throw Error('HUB_PROJECT_IDENTITY_MISMATCH');const next={state:'READY',scenes:value.scenes||[]};cache.sceneData=next;cache.sceneRevision=contextRevision;cache.sceneScope=project.projectId+'|'+project.rootPath;setSceneData(next);}).catch(e=>{if(live)setSceneData({state:'FAILED',scenes:[],error:e.code||e.message});});
+  return()=>{live=false;};
+ },[project?.projectId,project?.rootPath,projectReady,contextRevision,reload]);
+ const generate=async()=>{if(aiRequest.current)return;if(plannerAnalysis(draft).warnings.length&&!confirmConflicts){setConfirmConflicts(true);setStatus('发现需求冲突。请先查看下方提示；确认后保留全部要求生成待核实方案。');return;}if(draft.output&&draft.output!==draft.generatedOutput&&!confirmRegenerate){setConfirmRegenerate(true);setStatus('结果已手动修改。确认后才会替换；也可先复制保存。');return;}
+  const snapshot={...draft,sceneVerified:sceneData.state==='READY'&&sceneData.scenes.some(s=>s.ref===draft.sceneRef)},key=formKey(draft),scope=project?.projectId+'|'+project?.rootPath;
+  let controller;
+  try{
+   const local=generatePlannerPrompt(snapshot,{project,ready:projectReady});
+   let output=local;
+   if(generationMode==='ai'){
+    if(!generateAI)throw Error('当前尚未连接 AI 生成服务；仍可使用本地快速生成。');
+    controller=new AbortController();aiRequest.current=controller;setAIBusy(true);setError('');setStatus('正在使用当前已配置模型生成文本；不会执行工程任务，可取消。');
+    const result=await generateAI(snapshot,controller.signal);
+    if(controller.signal.aborted)return;
+    if(result.projectId!==project.projectId)throw Error('工程身份已变化，请重新打开策划师。');
+    if(formKey(latest.current)!==key||latest.current.output!==snapshot.output){setStatus('生成期间草稿已修改，本次返回未覆盖草稿。请保留编辑后按需重新生成。');return;}
+    output=result.text;
+   }
+   setDraft(old=>({...old,output,generatedOutput:output,generationKey:key,generatedContext:scope}));setError('');setStatus(generationMode==='ai'?'AI专业方案已生成，仅供预览编辑；尚未发送到聊天或执行。':'开发方案已生成。请预览、修改后应用到AI对话。');setConfirmRegenerate(false);setConfirmConflicts(false);
+  }catch(e){if(controller?.signal.aborted)return;const messages={RUNTIME_OFFLINE:'模型运行时尚未就绪，请通过现有AI连接流程检查；仍可使用本地快速生成。',AUTH_NOT_CONFIGURED:'尚未配置AI凭据，可先使用本地快速生成。',PLANNER_TIMEOUT:'AI生成超时，未自动重发；可使用本地生成。',PLANNER_ISOLATION_FAILED:'文本隔离检查未通过，未发送策划模型请求。',PLANNER_BUSY:'当前工程已有策划请求，请等待或取消。'};setError(messages[e.code||e.message]||'AI/本地生成未完成：'+e.message+'。原草稿保留，可切换本地快速生成。');}
+  finally{if(controller&&aiRequest.current===controller){aiRequest.current=null;setAIBusy(false);}}
+
+ };
+ const contextMatches=projectReady&&draft.generatedContext===project?.projectId+'|'+project?.rootPath;
+ const selected=new Set(draft.moduleIds),parameters=selectedParameters(draft.moduleIds),recommendationIds=recommendedModules(draft),recommended=new Set(recommendationIds),analysis=plannerAnalysis(draft),choice=mechanismChoice(draft),targetNeeded=['modify-level','repair'].includes(draft.task),targetOptional=['mechanic','expand','custom'].includes(draft.task);
+ const moduleOption=m=><label key={m.id}><input type="checkbox" data-module-id={m.id} checked={selected.has(m.id)} onChange={()=>field('moduleIds',selected.has(m.id)?draft.moduleIds.filter(id=>id!==m.id):[...draft.moduleIds,m.id])}/><span>{moduleLabel(m,draft)}</span>{recommended.has(m.id)&&<small>推荐</small>}</label>;
+ return <div className="hub-modal-backdrop inspiration-backdrop" onClick={onClose}><section className="hub-dialog inspiration-dialog ai-planner" role="dialog" aria-modal="true" aria-label="AI游戏策划师" onClick={e=>e.stopPropagation()}>
+  <GlassButton className="dialog-close" aria-label="关闭AI游戏策划师" onClick={onClose}>×</GlassButton>
+  <h2>AI游戏策划师</h2><p className="planner-subtitle">从游戏构想到专业Godot开发方案</p>
+  <p className="planner-context">当前工程：{project?.name||'尚未选择'} · 本地生成不耗API额度；AI专业生成使用当前模型并产生服务商费用。两者均仅生成文本，不自动执行。</p>
+  {!projectReady&&<p role="alert">请关闭策划师，通过现有「我的工程」选择或创建有效的Godot游戏工程后再生成方案。当前草稿会保留。</p>}
+  <div className="planner-form-grid">
+   <label>游戏类型<select aria-label="游戏类型" value={draft.genre} onChange={e=>field('genre',e.target.value)}>{genres.map(g=><option key={g.id} value={g.id}>{g.label}</option>)}</select></label>
+   <label>开发任务类型<select aria-label="开发任务类型" value={draft.task} onChange={e=>field('task',e.target.value)}>{tasks.map(t=><option key={t.id} value={t.id}>{t.label}</option>)}</select></label>
+  </div>
+  {draft.task==='new-level'&&<div className="planner-form-grid"><label>新关卡名称<input value={draft.newLevelName} onChange={e=>field('newLevelName',e.target.value)} placeholder="可留空，由AI根据需求拟名并检查冲突"/></label><label>与现有关卡的连接要求（可留空）<input value={draft.connection} onChange={e=>field('connection',e.target.value)} placeholder="留空时不改原主场景与连接"/></label><p className="planner-help">创建新场景和必要脚本，默认不覆盖已有场景，优先复用现有素材和玩法。</p></div>}
+  <div className="planner-form-grid">{draft.task==='mechanic'&&<label>机制操作<select aria-label="机制操作" value={draft.mechanismAction} onChange={e=>field('mechanismAction',e.target.value)}><option value="add">新增原创或现有类型机制</option><option value="modify">修改现有机制</option></select></label>}<label>要新增或修改的玩法（选填）<select aria-label="要新增或修改的玩法" value={choice} onChange={e=>field('mechanismPreset',e.target.value)}><option value="">可留空，按模块或创作要求确定</option>{orderedMechanisms(draft.genre).map(m=><option key={m.id} value={m.id}>{m.label}</option>)}</select></label>{choice==='custom'&&<label>自定义玩法<input aria-label="自定义玩法" value={draft.mechanism} onChange={e=>field('mechanism',e.target.value)} placeholder="例如时间倒流、天气影响战斗、角色变身；不限于预设"/></label>}</div>
+  {(targetNeeded||targetOptional)&&<div className="planner-target"><label>选择当前工程已有场景{sceneData.state==='LOADING'&&'（正在读取）'}<select aria-label="选择目标关卡" value={sceneData.scenes.some(s=>s.ref===draft.sceneRef)?draft.sceneRef:''} onChange={e=>field('sceneRef',e.target.value)}><option value="">请选择，或在下方手动填写</option>{sceneData.scenes.map(s=><option value={s.ref} key={s.id}>{s.name} · {s.ref}</option>)}</select></label><label>目标Godot场景路径{targetOptional?'（可选）':''}<input value={draft.sceneRef} onChange={e=>field('sceneRef',e.target.value)} placeholder="res://实际目录/实际场景.tscn"/></label><p className="planner-help">{sceneData.state==='FAILED'?'场景索引暂未读取成功，可手动填写真实路径；AI执行前必须核实。':'仅列出当前工程已有世界浏览场景。手动路径会明确标为待核实，不猜测替代路径。'}</p><GlassButton className="text-button" disabled={!projectReady||sceneData.state==='LOADING'} onClick={()=>setReload(n=>n+1)}>重新读取场景</GlassButton></div>}
+  <label className="planner-description">我的具体创作要求<span className="planner-help">不用懂编程，用自己的话描述想实现的游戏效果即可。</span><textarea aria-label="我的具体创作要求" rows={5} value={draft.description} onChange={e=>field('description',e.target.value)} placeholder="例如：创建一座雨夜军事基地，穿过废弃仓库迎战4波丧尸，最后挑战巨型Boss。保留枪械，加入短距离冲刺技能；前期留出探索时间，后期战斗更紧张。也可以描述预设之外的原创玩法。"/></label>
+  <div className="planner-module-heading"><h3>当前推荐玩法</h3><span>随类型、任务与描述更新；推荐不等于已选择。</span></div>
+  <fieldset className="planner-modules planner-recommendations"><legend>本地智能推荐</legend><div>{recommendationIds.map(id=>moduleOption(plannerModules.find(m=>m.id===id)))}</div>{!recommendationIds.length&&<p className="planner-help">描述想修改的目标，即可获得相关建议；也可自由选择全部模块。</p>}<div className="planner-actions"><GlassButton className="secondary-button" disabled={!recommendationIds.length} onClick={()=>field('moduleIds',[...new Set([...draft.moduleIds,...recommendationIds])])}>应用推荐组合</GlassButton><span className="planner-help">仅追加未选项，保留现有选择、参数和草稿。</span></div></fieldset>
+  <p className="planner-help" aria-live="polite">已选{draft.moduleIds.length}项{draft.moduleIds.length?'：'+plannerModules.filter(m=>selected.has(m.id)).map(m=>moduleLabel(m,draft)).join('、'):'；可只填写创作要求，不必勾选模块。'}</p>
+  <details className="planner-all-modules"><summary>查看全部26个专业模块</summary>{[...new Set(plannerModules.map(m=>m.group))].map(group=><fieldset className="planner-modules" key={group}><legend>{group}</legend><div>{plannerModules.filter(m=>m.group===group).map(moduleOption)}</div></fieldset>)}</details>
+  {draft.task==='modify-level'&&selected.has('map')&&<section className="planner-target"><label>地图操作<select aria-label="地图操作" value={draft.mapOperation||'extend'} onChange={e=>field('mapOperation',e.target.value)}><option value="extend">扩建现有地图（默认）</option><option value="adjust">调整现有地图布局</option><option value="redo">重做选定关卡的地图</option></select></label>{draft.mapOperation==='redo'&&<><p className="planner-error">重做可能影响原场景。仅限指定关卡和确认范围；执行前必须保留可恢复原版本。未确认时只生成待确认方案。</p><label>具体重做范围<input aria-label="具体重做范围" value={draft.mapRedoScope||''} onChange={e=>field('mapRedoScope',e.target.value)} placeholder="例如只重做第二房间地形，保留Boss和剧情；可留空待执行前确认"/></label><label className="planner-risk-confirm"><input type="checkbox" checked={!!draft.mapRedoConfirmed} disabled={!draft.mapRedoScope?.trim()} onChange={e=>field('mapRedoConfirmed',e.target.checked)}/>我理解重做风险，仅确认上述具体范围</label></>}</section>}
+  {parameters.length>0&&<section className="planner-parameters"><h3>具体参数</h3><p>留空时由AI检查工程后设计；不设置任意的内容数量上限。</p><div className="planner-form-grid">{parameters.map(id=><label key={id}>{parameterDefinitions[id][0]}<input inputMode={parameterDefinitions[id][1]==='text'?'text':'decimal'} value={draft.parameters[id]||''} onChange={e=>field('parameters',{...draft.parameters,[id]:e.target.value})} placeholder={parameterDefinitions[id][1]==='text'?'自由填写':'正数，可留空'}/></label>)}</div></section>}
+  <fieldset className="planner-depth"><legend>生成深度</legend><label><input type="radio" name="planner-depth" checked={draft.depth==='quick'} onChange={()=>field('depth','quick')}/>快速模式 · 简单关卡或单项改造</label><label><input type="radio" name="planner-depth" checked={draft.depth==='professional'} onChange={()=>field('depth','professional')}/>专业模式 · 多系统联动与复杂任务</label></fieldset>
+  {analysis.warnings.length>0&&<section className="planner-error" role="alert"><strong>生成前需要核对</strong><ul>{analysis.warnings.map(w=><li key={w.id}>{w.message}</li>)}</ul><p>可以修改输入，或确认保留冲突生成待核实方案；执行AI须先请你确定，不能擅自取舍。</p></section>}
+  <fieldset className="planner-depth"><legend>生成方式</legend><label><input type="radio" name="planner-generation" checked={generationMode==='local'} disabled={aiBusy} onChange={()=>setGenerationMode('local')}/>本地快速生成 · 不调用API</label><label><input type="radio" name="planner-generation" checked={generationMode==='ai'} disabled={aiBusy} onChange={()=>setGenerationMode('ai')}/>AI专业生成 · 使用当前模型（产生API费用）</label></fieldset>
+  <div className="planner-actions"><GlassButton className="primary-button" disabled={!projectReady||aiBusy} onClick={generate}>{aiBusy?'AI正在生成…':confirmConflicts&&!confirmRegenerate?'确认保留冲突并生成（执行前核实）':confirmRegenerate?'确认重新生成（替换当前结果）':draft.output?'重新生成专业开发方案':'生成专业开发方案'}</GlassButton>{aiBusy&&<GlassButton className="text-button" onClick={()=>{aiRequest.current?.abort();aiRequest.current=null;setAIBusy(false);setStatus('已取消等待并通知服务停止；未自动重发，原稿保留。');}}>取消AI生成</GlassButton>}{confirmRegenerate&&<GlassButton className="text-button" onClick={()=>setConfirmRegenerate(false)}>保留当前结果</GlassButton>}</div>
+  {error&&<p className="planner-error" role="alert">{error}</p>}<p role="status" className="workflow-status">{status}</p>
+  {draft.output&&<section className="planner-output"><h3>专业开发Prompt · 可编辑</h3>{!contextMatches&&<p role="alert">当前工程或位置已变化，请保留需要的文字并重新生成，核对新工程上下文后再应用。</p>}{draft.generationKey!==formKey(draft)&&<p>配置已变更，当前结果保留；需要时重新生成。</p>}<label>完整开发方案<textarea aria-label="完整开发方案" rows={15} value={draft.output} onChange={e=>field('output',e.target.value)}/></label><div className="planner-actions"><GlassButton className="secondary-button" onClick={async()=>{try{await navigator.clipboard.writeText(draft.output);setStatus('已复制完整方案，尚未发送或执行。');}catch{setStatus('复制暂不可用，请在结果区手动选择复制。');}}}>复制</GlassButton><GlassButton className="primary-button" disabled={!contextMatches} onClick={()=>onFill({id:'local-game-planner',title:'AI游戏策划师',body:draft.output})}>应用到AI对话</GlassButton></div><p className="planner-help">应用时追加到当前输入，保留已有文字；由你自行确认发送。AI完成任务后仍需实际试玩验收。</p></section>}
+  <details className="planner-old-guides"><summary>原有创作指南与教程（搜索、简单/专业模板、复制与填入）</summary><LegacyGuides items={items} gameType={gameType} onFill={onFill}/></details>
+ </section></div>;
+}

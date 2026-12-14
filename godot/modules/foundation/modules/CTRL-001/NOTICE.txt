@@ -1,0 +1,2 @@
+Adapted from Ev01/PlatformerController2D (MIT). Copyright (c) 2021 Ev01. See LICENSE-Ev01.txt.
+No upstream art or fonts bundled. KOKORA compatibility changes are documented in SOURCE.json.

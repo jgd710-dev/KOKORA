@@ -1,0 +1,23 @@
+{
+  "name": "kokora",
+  "version": "1.2.2-beta",
+  "description": "KOKORA — Open-source AI-native 2D game creation workbench built on Godot 4, Electron, Infinite Canvas, and OpenCode.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jgd710-dev/KOKORA.git"
+  },
+  "homepage": "https://kokorahub.com/en/",
+  "bugs": {
+    "url": "https://github.com/jgd710-dev/KOKORA/issues"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "runtime:check": "node scripts/fetch-runtime.mjs --check",
+    "start:desktop": "electron apps/desktop/main.cjs"
+  }
+}

@@ -1,0 +1,3 @@
+GodotStateCharts 0.22.5 by Jan Thomä and contributors, MIT License (see LICENSE-GodotStateCharts.txt and plugin/godot_state_charts/LICENSE).
+Source: https://github.com/derkork/godot-statecharts tag v0.22.5 commit 76d226a3efac66a72aea825382b320c94808f409.
+The plugin folder is included unmodified; KOKORA adds README-AI.md, runtime/example_patrol_enemy.gd and the importer logic that enables the plugin.

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "approval": "user-approved-P1-A3-Q-exact-pair",
+  "series": [
+    {
+      "id": "kokora.series.amber-glade",
+      "name": "Q版横版平台",
+      "members": [
+        {
+          "packageId": "kokora.toolkit.amber-glade.stage6",
+          "version": "1.2.1-candidate.1",
+          "manifestSha256": "60e4996b5fabe8dd31be781a51da591d6203e0158a43d4824fe6e1415cb40d93",
+          "integritySha256": "fa26f7d21a0b6470576637b8df28551f15e1cf2b76225681d1fd363313dcd493",
+          "zipSha256": "b57610edee91007232182618cf8d44705d9e49102cd6918b838c31f950841991",
+          "packageType": "toolkit"
+        },
+        {
+          "packageId": "kokora.assets.amber-glade.stage6",
+          "version": "1.2.0-candidate.6",
+          "manifestSha256": "717453d6a254ec5ab840cce09f9e31fe6f64bf7548e56fbb6be7e6d0cc2cfa4d",
+          "integritySha256": "60ec7adbe9f576f970d3e50e8faeb3faff5e9a3ab8c08ae8c1dec7d137bae2d0",
+          "zipSha256": "16e828add436c7f8ae7c5826f40d19213911f45280b2d2d11aed34a620e54d5f",
+          "packageType": "asset_pack"
+        }
+      ]
+    }
+  ]
+}

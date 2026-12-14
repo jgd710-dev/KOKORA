@@ -1,0 +1,6 @@
+.purpose-add{display:grid;gap:4px;justify-items:start}
+body .hub-purpose-backdrop{inset:0;top:0;bottom:0;z-index:200}.hub-purpose-backdrop{--obsidian:#0b1018;--navy:#111a27;--slate:#1b2733;--gold:#c8b18b;--antique:#a88b63;--highlight:#e0d0b5;--teal:#71d7cc;--emerald:#319f95;--text:#dee2ee;--muted:#a2aebc;--line:rgba(168,139,99,.22);color:var(--text);font:14px/1.65 'Manrope','Microsoft YaHei',sans-serif}
+.hub-purpose-dialog{max-width:480px;box-sizing:border-box;overflow:visible;max-height:none;display:flex;flex-direction:column;gap:10px;padding:24px}
+.hub-purpose-dialog h2{margin:0;font-size:18px}.hub-purpose-dialog p{margin:0}
+.hub-purpose-dialog textarea{width:100%;box-sizing:border-box;resize:vertical;min-height:84px;padding:8px 10px;border-radius:6px;border:1px solid var(--line);background:var(--navy);color:var(--text);font:inherit}
+.hub-purpose-actions{display:flex;gap:10px;justify-content:flex-end}.purpose-error{color:#f0a8a0}

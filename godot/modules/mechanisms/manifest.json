@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "0.2.0",
+  "packageType": "asset_pack",
+  "packageId": "kokora.modules.mechanisms",
+  "packageVersion": "0.1.0-stage6.2",
+  "displayName": "KOKORA 机制扩展模块",
+  "releaseStatus": "CANDIDATE",
+  "requires": [],
+  "assets": [
+    {
+      "id": "DLG-001",
+      "assetKey": "DLG-001",
+      "displayName": "对话系统（Dialogue Manager）",
+      "description": "分支对话、选项、条件和变量；对话写在 .dialogue 文本里。第三方 MIT 插件 Dialogue Manager 4.2.0 原样放在 res://addons/，由导入程序确定性启用，可完整移除。该模块的编辑器插件可能在导入或打开编辑器时联网检查更新，不影响游戏运行。",
+      "ref": "modules/DLG-001/runtime/dialogue_helper.gd",
+      "sha256": "ccc516f57c8575ac49ee0a76050319f5c8ec613d661570cd97110d409e98c235",
+      "bytes": 1861,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/DLG-001/module.json",
+      "dependsOn": [],
+      "tags": [
+        "DLG-001",
+        "ui",
+        "dialogue"
+      ]
+    },
+    {
+      "id": "STATE-001",
+      "assetKey": "STATE-001",
+      "displayName": "状态图（Godot State Charts）",
+      "description": "用节点描述“现在是什么状态、什么事件让它换状态”，例如巡逻、追击、攻击的敌人。第三方 MIT 插件 Godot State Charts 0.22.5 原样放在 res://addons/，由导入程序确定性启用，可完整移除。",
+      "ref": "modules/STATE-001/runtime/example_patrol_enemy.gd",
+      "sha256": "4b79dd1644851135739a5bbc59353f052d0520286829776a5d3131dc69bd8d1e",
+      "bytes": 3954,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/STATE-001/module.json",
+      "dependsOn": [],
+      "tags": [
+        "STATE-001",
+        "mechanic",
+        "state-machine"
+      ]
+    },
+    {
+      "id": "LIT-001",
+      "assetKey": "LIT-001",
+      "displayName": "2D 光照（Lit）",
+      "description": "2D 灯光引擎 Lit：没有灯数上限、软阴影、后期效果。只支持 Forward+ 渲染器。第三方 MIT 插件 Lit 1.1.7 原样放在 res://addons/，由导入程序确定性启用，可完整移除。",
+      "ref": "modules/LIT-001/runtime/lit_recipes.gd",
+      "sha256": "e9ccfe62ca9811d6f3431fc755442eeb9a0891564597cf460f89132522b45f90",
+      "bytes": 3560,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/LIT-001/module.json",
+      "dependsOn": [],
+      "tags": [
+        "LIT-001",
+        "mechanic",
+        "lighting"
+      ]
+    },
+    {
+      "id": "PCAM-001",
+      "assetKey": "PCAM-001",
+      "displayName": "镜头控制（Phantom Camera）",
+      "description": "给 2D 游戏加“聪明的镜头”：跟随玩家、切换房间镜头、屏幕抖动、平滑过渡。第三方 MIT 插件 Phantom Camera 0.11.0.4 原样放在 res://addons/，由导入程序确定性启用，可完整移除。",
+      "ref": "modules/PCAM-001/runtime/pcam_recipes.gd",
+      "sha256": "c5af65348e30e86ff75f11fdd35ba746ba7d155eece322ae1b91cb5a45c0ffd3",
+      "bytes": 3672,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/PCAM-001/module.json",
+      "dependsOn": [],
+      "tags": [
+        "PCAM-001",
+        "mechanic",
+        "camera"
+      ]
+    },
+    {
+      "id": "TERRAIN-001",
+      "assetKey": "TERRAIN-001",
+      "displayName": "地形自动铺砖",
+      "description": "用 Godot 自带的地形功能：从一张图集建 TileSet（含地形集），再把一个矩形或一条平台自动铺成边缘连接正确的地面。不装插件，不改工程设置。",
+      "ref": "modules/TERRAIN-001/runtime/terrain_tools.gd",
+      "sha256": "f9ce663cd6107edd31c89fd3057b5b4f87de4958db075c1aef9675d866980732",
+      "bytes": 6802,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/TERRAIN-001/module.json",
+      "dependsOn": [],
+      "tags": [
+        "TERRAIN-001",
+        "mechanic",
+        "terrain"
+      ]
+    },
+    {
+      "id": "ART-001",
+      "assetKey": "ART-001",
+      "displayName": "备用美术（SVG 与程序化纹理）",
+      "description": "素材库找不到合适素材时的备用美术：7 个统一风格的 SVG 模板（水井、水塘、药水瓶、木箱、告示牌、武器图标、树）、带轮廓渐变的块、程序化地面/天空/光晕。不装插件，生成的节点都带 Generated_ 前缀。",
+      "ref": "modules/ART-001/runtime/art_tools.gd",
+      "sha256": "d63a2fed9d61f74f5a834678d54fcdb51877f5e6bfd2fcae596194c37a65b126",
+      "bytes": 11156,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/ART-001/module.json",
+      "dependsOn": [
+        "modules/ART-001/runtime/svg/well.svg",
+        "modules/ART-001/runtime/svg/pond.svg",
+        "modules/ART-001/runtime/svg/potion.svg",
+        "modules/ART-001/runtime/svg/crate.svg",
+        "modules/ART-001/runtime/svg/sign.svg",
+        "modules/ART-001/runtime/svg/sword.svg",
+        "modules/ART-001/runtime/svg/tree.svg"
+      ],
+      "tags": [
+        "ART-001",
+        "mechanic",
+        "art"
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "runtime",
+      "ref": "cover.png"
+    }
+  ],
+  "licenses": [
+    {
+      "id": "notices",
+      "ref": "LICENSE.md"
+    }
+  ],
+  "provenance": [
+    {
+      "id": "sources",
+      "ref": "PROVENANCE.json"
+    }
+  ]
+}

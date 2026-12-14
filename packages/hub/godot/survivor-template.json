@@ -1,0 +1,15 @@
+{
+  "id": "survivor-starter-v0.1",
+  "sceneRef": "res://scenes/main.tscn",
+  "balanceRef": "res://config/game_balance.json",
+  "pins": {
+    "scenes/main.tscn": [
+      "b946397c6ee047a10352417919fd4dbbc8c8f501d49f0a91e23d8d8dd44f0039",
+      "6282a6df9c7d481b1679017a1acb67b5d1d7a19576bacfb08e2cf8b70a604640"
+    ],
+    "scripts/game.gd": "59d66cd8b1b66cb78bd11b54778dc0d629ed3c7a5c8cddf24205a9e1ac547931",
+    "scripts/player.gd": "044e4d1a461362ca2fae70a74f6d93c30e08dfad24d521369b945fe650a73a2b",
+    "scripts/spawner.gd": "b128bbe5740fd7e693baaa673866195864db5817e979d3b4ff8ca7a26f78f8ec",
+    "scripts/definition_store.gd": "df7f1c002b872c1a1fc3b3b5b390faa009226011e14b2b16dd6feebac546d5e9"
+  }
+}

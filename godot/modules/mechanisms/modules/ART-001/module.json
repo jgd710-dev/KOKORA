@@ -1,0 +1,49 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "ART-001",
+  "moduleVersion": "0.1.0-candidate.1",
+  "displayName": "备用美术（SVG 与程序化纹理）",
+  "category": "mechanic",
+  "subcategory": "art",
+  "description": "素材库找不到合适素材时的备用美术：7 个统一风格的 SVG 模板（水井、水塘、药水瓶、木箱、告示牌、武器图标、树）、带轮廓渐变的块、程序化地面/天空/光晕。不装插件，生成的节点都带 Generated_ 前缀。",
+  "godotVersion": "4.7.2",
+  "entry": "runtime/art_tools.gd",
+  "runtimeFiles": [
+    "runtime/art_tools.gd",
+    "runtime/svg/well.svg",
+    "runtime/svg/pond.svg",
+    "runtime/svg/potion.svg",
+    "runtime/svg/crate.svg",
+    "runtime/svg/sign.svg",
+    "runtime/svg/sword.svg",
+    "runtime/svg/tree.svg"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "methods": [
+      "sprite_from_svg",
+      "sprite_from_svg_file",
+      "block_svg",
+      "block_sprite",
+      "ground",
+      "sky",
+      "glow",
+      "add_collider",
+      "generated_nodes",
+      "svg_problem"
+    ]
+  },
+  "layouts": [],
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png"
+  },
+  "validation": {
+    "userReview": "USER_REVIEW_PENDING",
+    "technical": [
+      "PASS"
+    ],
+    "note": "Godot 4.7.2 verification: tools/testing/art-module-verify.mjs"
+  }
+}

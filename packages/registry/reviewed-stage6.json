@@ -1,0 +1,164 @@
+{
+  "kokora.toolkit.moonmist-demo.stage6@1.2.0-candidate.5": {
+    "zipHash": "187e1fe7e5542dd06e58f375035323ae2940d91771128ecc5ab839389a976f2b",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.zombie-shooter@1.2.0-candidate.5": {
+    "zipHash": "42b9aea30c56d98c2a7a6e0f34b4729f5657bf32f6d758a7951648bf55fb1099",
+    "engine": "4.7.2",
+    "starter": "runtime",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.brass-cloister.stage6@1.2.0-candidate.5": {
+    "zipHash": "e80b19b48363df8280f0ffcdc5a003ab25d05be2cc303332472a67b04e343473",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.xianxia-rpg.stage6@1.2.0-candidate.5": {
+    "zipHash": "b87c100e4d286aa5ecc656541354e9d1ac811dfca35356b8ee7bb7b14e062280",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.tang-q-arpg.stage6@1.2.0-candidate.5": {
+    "zipHash": "712aaeb15ab89ef1b8a653653b2eaca80bb9a63e08814281e7ffade371fc9c63",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.jp-adventure-arpg.stage6@1.2.0-candidate.5": {
+    "zipHash": "3e93f9959283c29ce2f9d586aa989817a329a1d026a41fd7235ddb4b18aaeaf1",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.veiled-crypt.stage6@1.2.0-candidate.5": {
+    "zipHash": "fc8c6f150e6ba769e0622ba0d11446002b08e7dd440514d4e4c9ad370e6a999f",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.amber-glade.stage6@1.2.0-candidate.5": {
+    "zipHash": "134e771d6d66ded77bba2ccbcb7d10bfca15b8318b57d0e46d22f656b33dc83a",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.hero-dragon.stage6@1.2.0-candidate.5": {
+    "zipHash": "a1e42bb2412ba09d312b53c47a72ffa6537e16c142ed4a64253686155be6dcce",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.jade-garden.stage6@1.2.0-candidate.5": {
+    "zipHash": "f56e63cbd9fd050b0d94c0f46678d7c0755c396baba4db2f0057fd98b72f48d4",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.mythic-pixel.survivor@1.2.0-candidate.5": {
+    "zipHash": "793c81880e71a7522b7471a5c56fe7b585251b6853ca71c67c58e292a7cb44b3",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json"
+  },
+  "kokora.toolkit.veiled-crypt.stage6@1.2.0-candidate.6": {
+    "zipHash": "285848bd9f7b17b281a6e41cefcab390cd7b7d0c3a4905ea656fa28b62c2fb84",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json + supplement-native-validation.json + metadata-only-runtime-equivalence.json"
+  },
+  "kokora.toolkit.amber-glade.stage6@1.2.0-candidate.6": {
+    "zipHash": "1de8b7e5f0197e285592c5d83ea0e450c77a5e99976711b5465aaad4b2c69833",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json + supplement-native-validation.json + metadata-only-runtime-equivalence.json"
+  },
+  "kokora.toolkit.hero-dragon.stage6@1.2.0-candidate.6": {
+    "zipHash": "c71ce54f98422238a77f25d1f18c938a46d5ddbd2a053343917bf35012f0f28e",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json + supplement-native-validation.json + metadata-only-runtime-equivalence.json"
+  },
+  "kokora.toolkit.jade-garden.stage6@1.2.0-candidate.6": {
+    "zipHash": "9180d5aa56213521a6980fc3848195286f967758335a420c6800b1b3eabb1c14",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "Stage6-P0-Audit-R1/final-godot-cli-results.json + supplement-native-validation.json + metadata-only-runtime-equivalence.json"
+  },
+  "kokora.toolkit.zombie-shooter@1.2.0-candidate.6": {
+    "zipHash": "8d3cff6946cd9923225610c109c5c18ff6e6e2adc6b9d9249473dda1ec489142",
+    "engine": "4.7.2",
+    "starter": "runtime",
+    "evidence": "Stage6-P0-Audit-R1/02-extra-actions-native.json; gameplay code identical to tested candidate.5"
+  },
+  "kokora.toolkit.amber-glade.stage6@1.2.1-candidate.1": {
+    "zipHash": "b57610edee91007232182618cf8d44705d9e49102cd6918b838c31f950841991",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "V1.0.14-Beta/Evidence/toolkit-8.json; inherited kokora.toolkit.amber-glade.stage6@1.2.0-candidate.6 runtime; metadata/Skill-only byte equivalence; creation results recorded separately"
+  },
+  "kokora.toolkit.moonmist-demo.stage6@1.2.1-candidate.1": {
+    "zipHash": "bdc3407b14beb731bf2176fb38261eaff945880a8038a10b76a8bbdce37e6368",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "V1.0.14-Beta/Evidence/toolkit-1.json; inherited kokora.toolkit.moonmist-demo.stage6@1.2.0-candidate.5 runtime; metadata/Skill-only byte equivalence; creation results recorded separately"
+  },
+  "kokora.toolkit.brass-cloister.stage6@1.2.1-candidate.1": {
+    "zipHash": "e2421704f62e72037bd468ec26e67de2793b24c59ee97bccb8e71dcd4c6ad12f",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "V1.0.14-Beta/Evidence/toolkit-3.json; inherited kokora.toolkit.brass-cloister.stage6@1.2.0-candidate.5 runtime; metadata/Skill-only byte equivalence; creation results recorded separately"
+  },
+  "kokora.toolkit.xianxia-rpg.stage6@1.2.1-candidate.1": {
+    "zipHash": "316b6854f9e7106753c6f9dedf2f9d74d174e2aeb484382fab72d95387cbd99c",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "V1.0.14-Beta/Evidence/toolkit-4.json; inherited kokora.toolkit.xianxia-rpg.stage6@1.2.0-candidate.5 runtime; metadata/Skill-only byte equivalence; creation results recorded separately"
+  },
+  "kokora.toolkit.tang-q-arpg.stage6@1.2.1-candidate.1": {
+    "zipHash": "e76c0ac6ac57f66f652393d37ce3fe45efb339d48566e5e0dd07fba029e342f8",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "V1.0.14-Beta/Evidence/toolkit-5.json; inherited kokora.toolkit.tang-q-arpg.stage6@1.2.0-candidate.5 runtime; metadata/Skill-only byte equivalence; creation results recorded separately"
+  },
+  "kokora.toolkit.jp-adventure-arpg.stage6@1.2.1-candidate.1": {
+    "zipHash": "ac82e13ae1bcc28b0860880e1d3809e59b3722cd05ecc453c5813368406cb188",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "V1.0.14-Beta/Evidence/toolkit-6.json; inherited kokora.toolkit.jp-adventure-arpg.stage6@1.2.0-candidate.5 runtime; metadata/Skill-only byte equivalence; creation results recorded separately"
+  },
+  "kokora.toolkit.veiled-crypt.stage6@1.2.1-candidate.1": {
+    "zipHash": "d31255198396074901f656698fe01cb14fddd232b0da241ec386159c06a95bf0",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "V1.0.14-Beta/Evidence/toolkit-7.json; inherited kokora.toolkit.veiled-crypt.stage6@1.2.0-candidate.6 runtime; metadata/Skill-only byte equivalence; creation results recorded separately"
+  },
+  "kokora.toolkit.hero-dragon.stage6@1.2.1-candidate.1": {
+    "zipHash": "d4a5904a1c4fc679118ee119630c769410bcd916bcac66fa400881a34e48f343",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "V1.0.14-Beta/Evidence/toolkit-9.json; inherited kokora.toolkit.hero-dragon.stage6@1.2.0-candidate.6 runtime; metadata/Skill-only byte equivalence; creation results recorded separately"
+  },
+  "kokora.toolkit.jade-garden.stage6@1.2.1-candidate.1": {
+    "zipHash": "d8204e3794ebb4be6bf4e74dd30b02d188633a21b1f4e279c08f2edd99663c05",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "V1.0.14-Beta/Evidence/toolkit-10.json; inherited kokora.toolkit.jade-garden.stage6@1.2.0-candidate.6 runtime; metadata/Skill-only byte equivalence; creation results recorded separately"
+  },
+  "kokora.toolkit.amber-glade.core@1.3.0-starter.candidate.2": {
+    "zipHash": "0a6d182a444697d6ec46eef1ed848eb8fc33b9050645472ff603803fa54ae905",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "docs/P3-1-REPORT.md#精品起始场景收尾"
+  },
+  "kokora.toolkit.amber-glade.core@1.3.0-starter.candidate.6": {
+    "zipHash": "d851dc70c5343b16626a758102e713ea7625c6a9cf58f2c4f5426e9565bbfd29",
+    "engine": "4.7.2",
+    "starter": "starter",
+    "evidence": "outputs_Test-Current/Evidence/toolkit-repair-t3/REPORT.md#第一项交付总览（Claude，2026-11-01）"
+  }
+}

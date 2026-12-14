@@ -1,0 +1,11 @@
+{
+  "name": "@kokora/hub",
+  "version": "1.2.2-beta",
+  "description": "KOKORA local Hub HTTP service, project isolation, asset indexing, and Godot integration modules",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jgd710-dev/KOKORA.git"
+  }
+}

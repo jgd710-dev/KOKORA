@@ -1,0 +1,10 @@
+{
+  "name": "@kokora/diagnostics",
+  "version": "1.2.2-beta",
+  "description": "Bounded diagnostic trace logging with strict field allow-lists and redaction for KOKORA",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jgd710-dev/KOKORA.git"
+  }
+}

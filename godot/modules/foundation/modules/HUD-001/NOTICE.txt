@@ -1,0 +1,1 @@
+KOKORA local module resources. Uses the Godot Engine native APIs. No external art, fonts, sounds, or executable dependencies. Retain any included LICENSE files in redistributions.

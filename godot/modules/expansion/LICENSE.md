@@ -1,0 +1,1 @@
+MIT licenses and copyright notices are retained per module in LICENSE-Upstream.txt. No third-party example art/fonts/assets included. Local KOKORA adapters are an authorized local candidate; no public release.

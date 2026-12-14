@@ -1,0 +1,76 @@
+/* Planner window only: scoped to .planner-window, reusing the existing Hub colour tokens (design.css). */
+.hub.planner-window{display:flex;flex-direction:column;height:100dvh;padding:12px 14px;gap:8px;overflow:hidden;font-size:13px}
+.planner-window h1{font-size:16px;color:var(--highlight);margin:0}
+.planner-window h2{font-size:14px;color:var(--highlight);margin:6px 0}
+.planner-window h2 small{margin-left:8px;color:var(--muted);font-weight:400}
+.planner-window small{color:var(--muted)}
+.pw-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex:0 0 auto}
+.pw-window-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end;font-size:12px;color:var(--muted)}
+.pw-window-controls label{display:flex;align-items:center;gap:5px}
+.pw-window-controls input[type=range]{width:84px}
+.pw-tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);flex:0 0 auto}
+.pw-tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);padding:6px 12px;cursor:pointer;font:inherit}
+.pw-tabs button[aria-selected=true]{color:var(--teal);border-bottom-color:var(--teal)}
+.pw-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-left:6px}
+.pw-chat,.pw-plan{display:flex;flex-direction:column;gap:8px;min-height:0;flex:1 1 auto}
+.pw-plan{overflow:auto}
+.pw-list{flex:1 1 auto;min-height:120px;overflow:auto;display:flex;flex-direction:column;gap:8px;padding-right:4px}
+.pw-message{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:rgba(17,26,39,.7)}
+.pw-message.pw-user{background:rgba(49,159,149,.12);border-color:rgba(113,215,204,.3)}
+.pw-message header{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.pw-message p{margin:4px 0;white-space:pre-wrap;word-break:break-word}
+.pw-context{font-size:11px;color:var(--muted);margin-top:4px}
+.pw-context summary{cursor:pointer}
+.pw-context ul{margin:4px 0 0;padding-left:16px}
+.pw-tone-warn{color:#e5b567}.pw-tone-muted{color:var(--muted)}.pw-tone-ok{color:var(--text)}
+.pw-help,.pw-note{font-size:12px;color:var(--muted)}
+.pw-error{color:#ee8f86;font-size:12px}.pw-notice{color:var(--teal);font-size:12px;margin:0}
+.pw-waiting{color:var(--teal);font-size:12px}
+.pw-input textarea,.pw-quick textarea{width:100%;resize:vertical;min-height:64px;background:var(--obsidian);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:inherit;line-height:1.6}
+.pw-input textarea:focus-visible,.pw-quick textarea:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.pw-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.pw-quick{border:1px solid var(--line);border-radius:8px;padding:6px 10px;flex:0 0 auto;max-height:46dvh;overflow:auto}
+.pw-quick summary{cursor:pointer;color:var(--teal)}
+.pw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
+.pw-quick label,.pw-block{display:flex;flex-direction:column;gap:4px;font-size:12px;min-width:0}
+.pw-quick select,.pw-quick input[type=text],.pw-quick input:not([type]){width:100%}
+.pw-modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 10px}
+.pw-modules label{flex-direction:row;align-items:center;gap:6px}
+.pw-recommended{color:var(--teal)}
+.pw-quick fieldset{border:1px solid var(--line);border-radius:6px;margin:8px 0;padding:6px 10px}
+.pw-plan-text{white-space:pre-wrap;word-break:break-word;background:rgba(11,16,24,.7);border:1px solid var(--line);border-radius:6px;padding:8px 10px;max-height:30dvh;overflow:auto;font:inherit}
+.pw-draft-steps,.pw-steps{padding-left:18px;display:flex;flex-direction:column;gap:8px}
+.pw-draft-steps p{margin:2px 0;white-space:pre-wrap}
+.pw-step{border:1px solid var(--line);border-radius:8px;padding:8px 10px;list-style-position:inside}
+.pw-step header{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pw-accept{margin:4px 0;color:var(--muted)}
+.pw-badge{font-size:11px;border:1px solid var(--line);border-radius:10px;padding:0 8px;color:var(--muted)}
+.pw-badge[data-status=filled],.pw-badge[data-status=sent]{color:var(--blue);border-color:rgba(114,158,202,.5)}
+.pw-badge[data-status=finished_success],.pw-badge[data-status=accepted]{color:var(--teal);border-color:rgba(113,215,204,.5)}
+.pw-badge[data-status=finished_failure]{color:#ee8f86;border-color:rgba(238,143,134,.5)}
+.pw-badge.pw-running{color:#e5b567;border-color:rgba(229,181,103,.5)}
+.pw-link{background:none;border:0;color:var(--teal);padding:0;cursor:pointer;font:inherit;font-size:12px;display:block;margin:2px 0}
+.pw-instruction{white-space:pre-wrap;word-break:break-word;background:rgba(11,16,24,.7);border-radius:6px;padding:6px 8px;font:inherit;font-size:12px}
+.pw-conflict,.pw-confirm,.pw-picker{border:1px solid rgba(229,181,103,.5);border-radius:8px;padding:8px 10px;margin:8px 0;background:rgba(229,181,103,.08)}
+.pw-picker ul{list-style:none;padding:0;margin:6px 0;display:flex;flex-direction:column;gap:4px}
+.pw-picker li button{width:100%;text-align:left;background:rgba(17,26,39,.8);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:5px 8px;cursor:pointer;font:inherit;font-size:12px}
+.pw-summary{font-size:12px;color:var(--muted)}
+.pw-thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.pw-thumbs figure{position:relative;margin:0;width:76px;border:1px solid var(--line);border-radius:6px;background:var(--obsidian);overflow:hidden}
+.pw-thumbs img{display:block;width:76px;height:56px;object-fit:cover}
+.pw-thumbs figcaption{font-size:10px;color:var(--muted);padding:1px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pw-thumbs button{position:absolute;top:1px;right:1px;width:18px;height:18px;line-height:16px;padding:0;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.pw-dragging::after{content:"松开鼠标，把图片加到消息里（PNG / JPG / WebP，最多 4 张）";position:fixed;inset:6px;display:flex;align-items:center;justify-content:center;border:2px dashed var(--teal);border-radius:10px;background:rgba(11,16,24,.82);color:var(--teal);font-size:14px;pointer-events:none;z-index:9}
+/* Buttons: the shared glass button has no frame outside the Hub dialogs, so give it one here (primary = teal, secondary = plain). */
+.planner-window button.glass-button{border:1px solid var(--line);border-radius:6px;padding:3px 12px;background:rgba(17,26,39,.9);color:var(--text);cursor:pointer;font:inherit}
+.planner-window button.glass-button:not(.secondary-button):not(.text-button){border-color:rgba(113,215,204,.55);color:var(--teal);background:rgba(49,159,149,.2)}
+.planner-window button.glass-button:disabled{opacity:.45;cursor:not-allowed}
+.planner-window button.glass-button.text-button{border-color:transparent;background:none;color:var(--muted)}
+.planner-window .pw-draft-steps{list-style:decimal}
+.planner-window .pw-steps{list-style:none;padding-left:0}
+.planner-window button.pw-link{color:var(--teal);background:none;border:0;padding:0;cursor:pointer}
+/* R6c: the message being sent / failed, shown in the conversation until the reply arrives. */
+.pw-outbox.is-sending{opacity:.85}.pw-outbox.is-failed{border-color:#a0574d}
+.pw-outbox-state{margin-left:8px;font-size:11px;opacity:.8}.pw-outbox.is-failed .pw-outbox-state{color:#f0b0a6;opacity:1}
+.pw-outbox-actions{display:flex;gap:6px;margin-top:6px}
+.pw-waiting{display:flex;align-items:center;gap:8px}.pw-waiting .secondary-button{margin-left:auto;padding:2px 10px}

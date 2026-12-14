@@ -1,0 +1,34 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "SAVE-001",
+  "moduleVersion": "0.1.0-stage5.2",
+  "displayName": "本地分槽存档",
+  "category": "mechanic",
+  "subcategory": "save",
+  "description": "真实 JSON 槽位读写、元数据枚举及版本字段，独立用户数据目录。",
+  "godotVersion": "4.7.2",
+  "entry": "module.tscn",
+  "runtimeFiles": [
+    "LICENSE-Upstream.txt",
+    "module.gd",
+    "module.tscn",
+    "SaveManager.gd",
+    "SaveUtils.gd",
+    "theme.tres"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "description": "运行核心SaveManager.gd作为Node.new()并add_child即可，无需Autoload。save_slot(slot_id,state,summary)/load_slot/list_slots/has_save。module.tscn提供计数存取示例。user://kokora_modules/save001隔离本模块数据。仅保存JSON兼容类型，向量用SaveUtils转换。先写同目录tmp并flush，再由Windows原生rename替换现有文件，不预先删除旧文件。Godot4.7.2进程中断前替换故障注入验证旧存档可读；这不是断电或介质故障保证。无效包装/未来版本拒绝加载。state与meta不是跨文件事务。持久节点ID是场景路径，改名/移动后不自动迁移。"
+  },
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png",
+    "video": "preview.mp4"
+  },
+  "validation": {
+    "technical": "STAGE5_SAVE_FAULT_TECHNICAL_PASS",
+    "userReview": "USER_REVIEW_PENDING",
+    "realAI": "NOT_TESTED"
+  }
+}

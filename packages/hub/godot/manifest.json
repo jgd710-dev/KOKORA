@@ -1,0 +1,10 @@
+{
+  "id": "godot-2d",
+  "version": "0.1.0",
+  "entry": "existing-project",
+  "engineVersion": "4.7.2.stable.official.ed1daf0bf",
+  "mcp": "Sods2/godot-mcp@0.1.0",
+  "writeRoute": "guarded live property + native save + independent saved-file read",
+  "sceneSupport": "simple tscn scenes; inherited/complex resources read-only",
+  "fileRecovery": "DEFERRED"
+}

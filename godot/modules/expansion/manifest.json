@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "0.2.0",
+  "packageType": "asset_pack",
+  "packageId": "kokora.modules.expansion",
+  "packageVersion": "0.1.0-stage5.2",
+  "displayName": "KOKORA 轻量功能扩充",
+  "releaseStatus": "CANDIDATE",
+  "requires": [],
+  "assets": [
+    {
+      "id": "MAP-001",
+      "assetKey": "MAP-001",
+      "displayName": "节点地图与关卡选择",
+      "description": "Worldmap Builder 节点连接、逐步解锁、原生点击及状态保存。",
+      "ref": "modules/MAP-001/module.tscn",
+      "sha256": "539be527fc86a3d45f33bfd5704eb9998bfebab0c4a576eb1fc9631a078d8675",
+      "bytes": 291,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/MAP-001/module.json",
+      "dependsOn": [
+        "modules/MAP-001/LICENSE-Upstream.txt",
+        "modules/MAP-001/line.svg",
+        "modules/MAP-001/module.gd",
+        "modules/MAP-001/node.svg",
+        "modules/MAP-001/theme.tres",
+        "modules/MAP-001/wordmap_style.gd",
+        "modules/MAP-001/worldmap_graph.gd",
+        "modules/MAP-001/worldmap_node_data.gd",
+        "modules/MAP-001/worldmap_path.gd",
+        "modules/MAP-001/worldmap_view.gd",
+        "modules/MAP-001/worldmap_view_item.gd"
+      ],
+      "tags": [
+        "MAP-001",
+        "ui",
+        "map-ui"
+      ]
+    },
+    {
+      "id": "TREE-001",
+      "assetKey": "TREE-001",
+      "displayName": "节点式技能树",
+      "description": "连接关系与解锁状态真实有效，宿主接入技能效果和消耗。",
+      "ref": "modules/TREE-001/module.tscn",
+      "sha256": "539be527fc86a3d45f33bfd5704eb9998bfebab0c4a576eb1fc9631a078d8675",
+      "bytes": 291,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/TREE-001/module.json",
+      "dependsOn": [
+        "modules/TREE-001/LICENSE-Upstream.txt",
+        "modules/TREE-001/line.svg",
+        "modules/TREE-001/module.gd",
+        "modules/TREE-001/node.svg",
+        "modules/TREE-001/theme.tres",
+        "modules/TREE-001/wordmap_style.gd",
+        "modules/TREE-001/worldmap_graph.gd",
+        "modules/TREE-001/worldmap_node_data.gd",
+        "modules/TREE-001/worldmap_path.gd",
+        "modules/TREE-001/worldmap_view.gd",
+        "modules/TREE-001/worldmap_view_item.gd"
+      ],
+      "tags": [
+        "TREE-001",
+        "ui",
+        "skill-tree"
+      ]
+    },
+    {
+      "id": "STAT-001",
+      "assetKey": "STAT-001",
+      "displayName": "角色属性面板",
+      "description": "真实基础属性、加法与百分比修正，原生属性面板同步更新。",
+      "ref": "modules/STAT-001/module.tscn",
+      "sha256": "5d6225b963cb040832ca5fab8e18c7b81581ece606992c750b2bd7bec8dbdc42",
+      "bytes": 298,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/STAT-001/module.json",
+      "dependsOn": [
+        "modules/STAT-001/LICENSE-Upstream.txt",
+        "modules/STAT-001/module.gd",
+        "modules/STAT-001/stats_component_lite.gd",
+        "modules/STAT-001/stat_definition_lite.gd",
+        "modules/STAT-001/theme.tres"
+      ],
+      "tags": [
+        "STAT-001",
+        "ui",
+        "character-stats"
+      ]
+    },
+    {
+      "id": "QUESTUI-001",
+      "assetKey": "QUESTUI-001",
+      "displayName": "任务日志界面",
+      "description": "接受、完成与恢复任务状态，显示真实任务名称和描述。",
+      "ref": "modules/QUESTUI-001/module.tscn",
+      "sha256": "5d6225b963cb040832ca5fab8e18c7b81581ece606992c750b2bd7bec8dbdc42",
+      "bytes": 298,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/QUESTUI-001/module.json",
+      "dependsOn": [
+        "modules/QUESTUI-001/LICENSE-Upstream.txt",
+        "modules/QUESTUI-001/module.gd",
+        "modules/QUESTUI-001/quest_entry.gd",
+        "modules/QUESTUI-001/quest_manager.gd",
+        "modules/QUESTUI-001/theme.tres"
+      ],
+      "tags": [
+        "QUESTUI-001",
+        "ui",
+        "quest-ui"
+      ]
+    },
+    {
+      "id": "QUEST-001",
+      "assetKey": "QUEST-001",
+      "displayName": "任务状态与进度",
+      "description": "成熟 QuestManager 任务状态、条件、子任务与进度查询。",
+      "ref": "modules/QUEST-001/module.tscn",
+      "sha256": "5d6225b963cb040832ca5fab8e18c7b81581ece606992c750b2bd7bec8dbdc42",
+      "bytes": 298,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/QUEST-001/module.json",
+      "dependsOn": [
+        "modules/QUEST-001/LICENSE-Upstream.txt",
+        "modules/QUEST-001/module.gd",
+        "modules/QUEST-001/quest_entry.gd",
+        "modules/QUEST-001/quest_manager.gd",
+        "modules/QUEST-001/theme.tres"
+      ],
+      "tags": [
+        "QUEST-001",
+        "mechanic",
+        "quest-logic"
+      ]
+    },
+    {
+      "id": "SAVE-001",
+      "assetKey": "SAVE-001",
+      "displayName": "本地分槽存档",
+      "description": "真实 JSON 槽位读写、元数据枚举及版本字段，独立用户数据目录。",
+      "ref": "modules/SAVE-001/module.tscn",
+      "sha256": "5d6225b963cb040832ca5fab8e18c7b81581ece606992c750b2bd7bec8dbdc42",
+      "bytes": 298,
+      "semanticType": "GAME_MODULE",
+      "placeable": false,
+      "moduleDescriptorRef": "modules/SAVE-001/module.json",
+      "dependsOn": [
+        "modules/SAVE-001/LICENSE-Upstream.txt",
+        "modules/SAVE-001/module.gd",
+        "modules/SAVE-001/SaveManager.gd",
+        "modules/SAVE-001/SaveUtils.gd",
+        "modules/SAVE-001/theme.tres"
+      ],
+      "tags": [
+        "SAVE-001",
+        "mechanic",
+        "save"
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "actual-runtime",
+      "ref": "cover.png"
+    }
+  ],
+  "licenses": [
+    {
+      "id": "notices",
+      "ref": "LICENSE.md"
+    }
+  ],
+  "provenance": [
+    {
+      "id": "source-pins",
+      "ref": "PROVENANCE.json"
+    }
+  ]
+}

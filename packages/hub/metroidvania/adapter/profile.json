@@ -1,0 +1,20 @@
+{
+  "profile_id": "kokora.metroidvania.classic.basic",
+  "version": "0.1.0-adapter.1",
+  "family": "METROIDVANIA",
+  "edition": "BASIC",
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "metsys": {"version": "1.6", "commit": "7ab05f6aa38a8ee5d5b99b3cd0b37c43762f0155", "patch": false},
+  "mapping_mode": "GODOT_2D_LOCAL",
+  "room_count_agnostic": true,
+  "supported_capabilities": ["run", "jump", "melee_attack", "double_jump", "slide", "room_transition", "ability_gate", "checkpoint", "one_time_reward", "persistent_world_state", "map_projection", "save_load"],
+  "excluded_capabilities": ["wall_climb", "wall_slide", "wall_jump", "grapple", "dash", "swimming", "flying", "magic", "quest", "equipment", "complex_inventory", "fast_travel", "boss_system"],
+  "supported_modules": ["PLATFORM", "ENEMY", "CHECKPOINT", "ABILITY_PICKUP", "ABILITY_GATE", "ONE_TIME_REWARD", "ENTRANCE"],
+  "supported_operations": ["add_module", "remove_module", "move_module", "set_module_properties", "add_connection", "update_connection", "remove_connection"],
+  "abilities": ["DOUBLE_JUMP", "SLIDE"],
+  "spatial": {"standing_size": [28, 64], "slide_height": 28, "gravity": 1400, "jump_velocity": 480, "enemy_support_margin": 16},
+  "apply_mode": "OFFLINE_NO_GODOT_PROCESSES",
+  "state_owners": {"creator": "content.json", "draft": "existing KOKORA Draft/Pending/Apply seam", "progress": "Runtime WorldState", "exploration": "MetSys SaveData", "save": "Runtime Save coordinator"},
+  "forbidden_mutations": ["player_save", "acquired_abilities", "player_hp", "runtime_checkpoint", "discovered_cells", "enemy_hp", "attack_state", "slide_state", "script", "arbitrary_file"],
+  "public_redistribution": "HOLD"
+}

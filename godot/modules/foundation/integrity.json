@@ -1,0 +1,489 @@
+{
+  "files": [
+    {
+      "path": "cover.png",
+      "sha256": "1b1df7e0a24f15ba7fd1d3c7e47e74ab5c5f93b116d71bc14632b544af6f738e",
+      "bytes": 51219
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "0162d64a9e7e65edf18091d7eaaf1be3b965b7c8db3a28374d46eb33a0be9fe5",
+      "bytes": 149
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "08c22097a36e954beecf86002d513721f7eff903516a0c5e0f21b76bb8e68914",
+      "bytes": 7330
+    },
+    {
+      "path": "modules/COMBAT-001/combat_feedback.gd",
+      "sha256": "0c6561ee25a5d9a10185d96682f74a764f98e33561c1055d0934f9099bf2c5cb",
+      "bytes": 4250
+    },
+    {
+      "path": "modules/COMBAT-001/combat_feedback.tscn",
+      "sha256": "37fcbcf0a0fd84ab30114f34c7a45ff50001e049a9fc7b313969aa4b1bbf7999",
+      "bytes": 162
+    },
+    {
+      "path": "modules/COMBAT-001/flash.gdshader",
+      "sha256": "d2649d5d58fb70daa409b668abbb15ddc141998ed480400dc9caddec66cc269c",
+      "bytes": 214
+    },
+    {
+      "path": "modules/COMBAT-001/heavy.tres",
+      "sha256": "d259046fbf27337bee79c609b5e9bf2d49c4d8b3f096a2fc8b63da166b906c1f",
+      "bytes": 273
+    },
+    {
+      "path": "modules/COMBAT-001/hit_preset.gd",
+      "sha256": "5c50608664d79def2dedcbf76f2c1324bfaa169276b6e313ada0de8155150c6f",
+      "bytes": 341
+    },
+    {
+      "path": "modules/COMBAT-001/light.tres",
+      "sha256": "beada458cece2561d90f600eaf3dd00f52b414b58f99c6318e7568a73ea4f635",
+      "bytes": 288
+    },
+    {
+      "path": "modules/COMBAT-001/module.json",
+      "sha256": "936ea828f65c7c9e4171dc996221c9c02d55a1228dc83c57e98cd8853c485664",
+      "bytes": 981
+    },
+    {
+      "path": "modules/COMBAT-001/NOTICE.txt",
+      "sha256": "f28cf762d1a35930d8f810ebb384cca009e738fdc8549d6865a9f20e68d49d43",
+      "bytes": 180
+    },
+    {
+      "path": "modules/COMBAT-001/preview.mp4",
+      "sha256": "ef99e7d4b434c32b73298ca82cede8dfade462d3637b254054154c412e68b6de",
+      "bytes": 90884
+    },
+    {
+      "path": "modules/COMBAT-001/preview.png",
+      "sha256": "f557fbcdadee077e24e14d47eb8aaa72a563fa36cab2a2c85c3deba2e8c9fef5",
+      "bytes": 25617
+    },
+    {
+      "path": "modules/COMBAT-001/README-AI.md",
+      "sha256": "045c55fdf79547aa676c39aedf1fc724a600a89e3426ebd700f5f9e380216a2c",
+      "bytes": 4357
+    },
+    {
+      "path": "modules/CTRL-001/controller.gd",
+      "sha256": "17269dff1999a648ed344ec28b7a300347253be7450ebc1be8dc3beb26d9a5a1",
+      "bytes": 11142
+    },
+    {
+      "path": "modules/CTRL-001/controller.tscn",
+      "sha256": "fa7a099cbec3b824a92161d2c8829d4124b4e2c44998eafbd965d108a3e5b748",
+      "bytes": 579
+    },
+    {
+      "path": "modules/CTRL-001/LICENSE-Ev01.txt",
+      "sha256": "6aa5b54c202f66ad6fa4afd3bd3150c73257e251b3644f4c2a22cd81e24009e4",
+      "bytes": 1061
+    },
+    {
+      "path": "modules/CTRL-001/module.json",
+      "sha256": "6c91c85409b5783ea9c72337774d9d2cbdb38acd56f1705dc32b68363c7f4d90",
+      "bytes": 874
+    },
+    {
+      "path": "modules/CTRL-001/NOTICE.txt",
+      "sha256": "1369449e66ec50d1d2b03fc62a7101b9df5d2444d7af2b54a0fb4a545a3861f7",
+      "bytes": 189
+    },
+    {
+      "path": "modules/CTRL-001/preview.mp4",
+      "sha256": "fa62f97f3cd9688879e8e682a87b0e37398335174856f1258f179446092795d2",
+      "bytes": 21071
+    },
+    {
+      "path": "modules/CTRL-001/preview.png",
+      "sha256": "079e03e12cc0076f4c218a6dbb906ebcdc54328bcd4a9a301c60a5863747cf97",
+      "bytes": 33518
+    },
+    {
+      "path": "modules/CTRL-001/README-AI.md",
+      "sha256": "4da0944f110c7ede6f47be0e1ba6b9435e1be3f59b00505cd192b8033a985c3a",
+      "bytes": 1484
+    },
+    {
+      "path": "modules/CTRL-001/SOURCE.json",
+      "sha256": "17bcea145d4a7caf7338240b89f591451bb704d7d208fad3c2f8766d91e086e5",
+      "bytes": 543
+    },
+    {
+      "path": "modules/CTRL-002/controller.gd",
+      "sha256": "238f3c19cdcd7c5ab43469528e06ccf7b8cc6ebb24ed9ffa6bb8ca37c285ff7c",
+      "bytes": 1234
+    },
+    {
+      "path": "modules/CTRL-002/controller.tscn",
+      "sha256": "bac07733c9142aabb70c7a5da337ae6ddbb0269311bb44e6137788e8b0723434",
+      "bytes": 496
+    },
+    {
+      "path": "modules/CTRL-002/LICENSE-Godot.txt",
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "bytes": 1149
+    },
+    {
+      "path": "modules/CTRL-002/module.json",
+      "sha256": "7dd2319d57f3d796a103703653073af9611947b8e884693131800e52df081326",
+      "bytes": 872
+    },
+    {
+      "path": "modules/CTRL-002/NOTICE.txt",
+      "sha256": "f28cf762d1a35930d8f810ebb384cca009e738fdc8549d6865a9f20e68d49d43",
+      "bytes": 180
+    },
+    {
+      "path": "modules/CTRL-002/preview.mp4",
+      "sha256": "8d717bf259e6c36a6c339ad7e38f9270054c9d5be56089090e8de79ae27fadf8",
+      "bytes": 25528
+    },
+    {
+      "path": "modules/CTRL-002/preview.png",
+      "sha256": "4f99485410f4eed108e51da45b7b5a6afebbae9de63a807b666c4dbcd32d326e",
+      "bytes": 37591
+    },
+    {
+      "path": "modules/CTRL-002/README-AI.md",
+      "sha256": "4c9888b95d945b7126e2bbbe210174a901dd324e41101427432191f98ab69302",
+      "bytes": 1332
+    },
+    {
+      "path": "modules/HUD-001/bars.tscn",
+      "sha256": "6e44715620a5073e3b9af748f3fdd1d24fa3b45b63b16baef08fd14fcd692834",
+      "bytes": 941
+    },
+    {
+      "path": "modules/HUD-001/hud_model.gd",
+      "sha256": "709c1cb5809db157388bfb05d579db437ec3aa548694f6d0f2f1ec62ed668926",
+      "bytes": 538
+    },
+    {
+      "path": "modules/HUD-001/hud_view.gd",
+      "sha256": "d2baa61b5dd4307be1b22f5fb76cbeda749a30a03ed22b32b823b2c3d0afcda8",
+      "bytes": 1043
+    },
+    {
+      "path": "modules/HUD-001/LICENSE-Godot.txt",
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "bytes": 1149
+    },
+    {
+      "path": "modules/HUD-001/module.json",
+      "sha256": "c6241eda214d32ca36ed606965056516e258e6a60fa6251f005361b09c6d3cc9",
+      "bytes": 1114
+    },
+    {
+      "path": "modules/HUD-001/NOTICE.txt",
+      "sha256": "f28cf762d1a35930d8f810ebb384cca009e738fdc8549d6865a9f20e68d49d43",
+      "bytes": 180
+    },
+    {
+      "path": "modules/HUD-001/portrait.tscn",
+      "sha256": "68647245b3985f8c034637dbfe8c8bd3c22eae9cbb391d9e4021b77639495e8f",
+      "bytes": 1200
+    },
+    {
+      "path": "modules/HUD-001/preview.png",
+      "sha256": "1b1df7e0a24f15ba7fd1d3c7e47e74ab5c5f93b116d71bc14632b544af6f738e",
+      "bytes": 51219
+    },
+    {
+      "path": "modules/HUD-001/README-AI.md",
+      "sha256": "53ab6df09bc48a2a7fd7777029b5ad0021b0f758850ddbf09bf454cefa8eef3f",
+      "bytes": 1347
+    },
+    {
+      "path": "modules/HUD-001/theme.tres",
+      "sha256": "4826042bd843d8a2141c46ffab4321e2034c41aa5a7ff634a1a217a9e6cab8ee",
+      "bytes": 1132
+    },
+    {
+      "path": "modules/INV-001/icons/crystal.svg",
+      "sha256": "554fe3e77d99e218838e40aec46b0c60d1208962d1d2a5981e50171f9a8c436d",
+      "bytes": 197
+    },
+    {
+      "path": "modules/INV-001/icons/herb.svg",
+      "sha256": "c3284d125c001975f9ca0be07b0e9e723acfcfc87146cd6a55fd47978a3290e5",
+      "bytes": 240
+    },
+    {
+      "path": "modules/INV-001/icons/key.svg",
+      "sha256": "042cf82d9ecd05a8d51b00962b4e6a236d0228503df640eb0b25adfbb2a1d551",
+      "bytes": 244
+    },
+    {
+      "path": "modules/INV-001/icons/potion.svg",
+      "sha256": "ae2e6195e71b842535d9ccf77d14bd9d07e75fba097c048bb13b2db92d805fa4",
+      "bytes": 243
+    },
+    {
+      "path": "modules/INV-001/inventory_model.gd",
+      "sha256": "06d18f42b6f621593f8d6b133481b86c9e4a218e588ecfdf96f7b6b14efbe460",
+      "bytes": 3429
+    },
+    {
+      "path": "modules/INV-001/inventory_slot.gd",
+      "sha256": "2c1cc2d32ba86a5a2c3f16c313cd7d983bc019632bfb5df04ae3a2d9529068e5",
+      "bytes": 2722
+    },
+    {
+      "path": "modules/INV-001/inventory_view.gd",
+      "sha256": "1368c0a1fbcbdd6580a8d2dd5194e8b14c3d7abd4a09a51aee25e02061ededc4",
+      "bytes": 2235
+    },
+    {
+      "path": "modules/INV-001/inventory_view.tscn",
+      "sha256": "2316b9ddd15e387e7e1629971d1430c7d55047614cbaa1e5b2de91d3449edc00",
+      "bytes": 170
+    },
+    {
+      "path": "modules/INV-001/items/crystal.tres",
+      "sha256": "887093a4a692ce1467986732910daa284d250ff9366404befd350115d2a04a0c",
+      "bytes": 390
+    },
+    {
+      "path": "modules/INV-001/items/herb.tres",
+      "sha256": "9135f8e26826df66ac052b3d6e40c413748b21ce7e94eaeecf9e482b5a0932bd",
+      "bytes": 368
+    },
+    {
+      "path": "modules/INV-001/items/key.tres",
+      "sha256": "df2e0748cbcbf4538e54c2fdd0bba191c7b2f52a448c54f60fa49ec5da02bf2e",
+      "bytes": 365
+    },
+    {
+      "path": "modules/INV-001/items/potion.tres",
+      "sha256": "d0f91c787cf92f55ef1a39fc1b09b2ae3c7945f3d54c7ea0c7cba865b3dae8bb",
+      "bytes": 375
+    },
+    {
+      "path": "modules/INV-001/item_definition.gd",
+      "sha256": "d4ae299be6adc1134e124d45eecd1b4b9a2aa6433fa049eeaeb9273348b8036b",
+      "bytes": 246
+    },
+    {
+      "path": "modules/INV-001/module.json",
+      "sha256": "19e7f065c2e6855c6cb26333705fa96bc322d6699b4c2af9c10fa619477a8181",
+      "bytes": 1402
+    },
+    {
+      "path": "modules/INV-001/NOTICE.txt",
+      "sha256": "f28cf762d1a35930d8f810ebb384cca009e738fdc8549d6865a9f20e68d49d43",
+      "bytes": 180
+    },
+    {
+      "path": "modules/INV-001/preview.png",
+      "sha256": "05bf85976821c7746ad59bdf48f8bb7695e02f01fadbee9d52432a9fa3ed87c8",
+      "bytes": 21351
+    },
+    {
+      "path": "modules/INV-001/README-AI.md",
+      "sha256": "c70667f2411601a2ba0ca3b4d0810940179e008459d6f61d477ddfbd55a5612b",
+      "bytes": 4161
+    },
+    {
+      "path": "modules/INV-001/styles/jade.tres",
+      "sha256": "055acbfc2c4e063ea077c36491ff697f6cf2488664ee454b73fbb27464c66410",
+      "bytes": 2379
+    },
+    {
+      "path": "modules/INV-001/styles/neutral.tres",
+      "sha256": "e062213d1fa58809b82255262b38ec0071e27a1b521133f7e314329f5936992e",
+      "bytes": 2380
+    },
+    {
+      "path": "modules/INV-002/equipment_item.gd",
+      "sha256": "8570529b030a0c5eb4b70b2d4fb0ca2537d19dd11ae6da0c254be39912ba5211",
+      "bytes": 168
+    },
+    {
+      "path": "modules/INV-002/equipment_model.gd",
+      "sha256": "f7cba70fb45f2f98074db1d63eb1d9872d9692964ed58e29a1f7951391446eba",
+      "bytes": 2516
+    },
+    {
+      "path": "modules/INV-002/equipment_view.gd",
+      "sha256": "f312f2363856ec12abf2aba3586cb112ee8ad0858e7aa807bcaec078d9bc39e4",
+      "bytes": 2037
+    },
+    {
+      "path": "modules/INV-002/equipment_view.tscn",
+      "sha256": "8716885705e0ebd54a67a95776db32b76eac0700ee183e33aa6dcfaee60c50cd",
+      "bytes": 302
+    },
+    {
+      "path": "modules/INV-002/icons/armor.svg",
+      "sha256": "834c43eeef03adc0abbef815721c3fcb5e2803e8f6008cd7e41f6773d2cbe0ed",
+      "bytes": 199
+    },
+    {
+      "path": "modules/INV-002/icons/crystal.svg",
+      "sha256": "554fe3e77d99e218838e40aec46b0c60d1208962d1d2a5981e50171f9a8c436d",
+      "bytes": 197
+    },
+    {
+      "path": "modules/INV-002/icons/herb.svg",
+      "sha256": "c3284d125c001975f9ca0be07b0e9e723acfcfc87146cd6a55fd47978a3290e5",
+      "bytes": 240
+    },
+    {
+      "path": "modules/INV-002/icons/key.svg",
+      "sha256": "042cf82d9ecd05a8d51b00962b4e6a236d0228503df640eb0b25adfbb2a1d551",
+      "bytes": 244
+    },
+    {
+      "path": "modules/INV-002/icons/potion.svg",
+      "sha256": "ae2e6195e71b842535d9ccf77d14bd9d07e75fba097c048bb13b2db92d805fa4",
+      "bytes": 243
+    },
+    {
+      "path": "modules/INV-002/icons/sword.svg",
+      "sha256": "43919d336d9f55a32ecf849677f80a84b204903e1857c225678c9659569e2f05",
+      "bytes": 198
+    },
+    {
+      "path": "modules/INV-002/inventory_model.gd",
+      "sha256": "06d18f42b6f621593f8d6b133481b86c9e4a218e588ecfdf96f7b6b14efbe460",
+      "bytes": 3429
+    },
+    {
+      "path": "modules/INV-002/inventory_slot.gd",
+      "sha256": "2c1cc2d32ba86a5a2c3f16c313cd7d983bc019632bfb5df04ae3a2d9529068e5",
+      "bytes": 2722
+    },
+    {
+      "path": "modules/INV-002/inventory_view.gd",
+      "sha256": "1368c0a1fbcbdd6580a8d2dd5194e8b14c3d7abd4a09a51aee25e02061ededc4",
+      "bytes": 2235
+    },
+    {
+      "path": "modules/INV-002/inventory_view.tscn",
+      "sha256": "2316b9ddd15e387e7e1629971d1430c7d55047614cbaa1e5b2de91d3449edc00",
+      "bytes": 170
+    },
+    {
+      "path": "modules/INV-002/items/armor.tres",
+      "sha256": "45b2eff9024a3b273e429ba045b6e8eb5d2aa8d7fa6ae749439a0328fb931369",
+      "bytes": 451
+    },
+    {
+      "path": "modules/INV-002/items/crystal.tres",
+      "sha256": "887093a4a692ce1467986732910daa284d250ff9366404befd350115d2a04a0c",
+      "bytes": 390
+    },
+    {
+      "path": "modules/INV-002/items/herb.tres",
+      "sha256": "9135f8e26826df66ac052b3d6e40c413748b21ce7e94eaeecf9e482b5a0932bd",
+      "bytes": 368
+    },
+    {
+      "path": "modules/INV-002/items/key.tres",
+      "sha256": "df2e0748cbcbf4538e54c2fdd0bba191c7b2f52a448c54f60fa49ec5da02bf2e",
+      "bytes": 365
+    },
+    {
+      "path": "modules/INV-002/items/potion.tres",
+      "sha256": "d0f91c787cf92f55ef1a39fc1b09b2ae3c7945f3d54c7ea0c7cba865b3dae8bb",
+      "bytes": 375
+    },
+    {
+      "path": "modules/INV-002/items/sword.tres",
+      "sha256": "5181d4bb7ee9d96f74f9c5dcdba739b1e53348ab7e6cf5814fda9c76978670c3",
+      "bytes": 452
+    },
+    {
+      "path": "modules/INV-002/item_definition.gd",
+      "sha256": "d4ae299be6adc1134e124d45eecd1b4b9a2aa6433fa049eeaeb9273348b8036b",
+      "bytes": 246
+    },
+    {
+      "path": "modules/INV-002/module.json",
+      "sha256": "eff74ffec3f4a034bf209f3f6fee35d6f595b4346b232a5cc3ca9e63da058be4",
+      "bytes": 1588
+    },
+    {
+      "path": "modules/INV-002/NOTICE.txt",
+      "sha256": "f28cf762d1a35930d8f810ebb384cca009e738fdc8549d6865a9f20e68d49d43",
+      "bytes": 180
+    },
+    {
+      "path": "modules/INV-002/preview.png",
+      "sha256": "643c67850161b7bfa1d3b84820ebb70340905577efe1c5b191428042fe5a39f7",
+      "bytes": 125108
+    },
+    {
+      "path": "modules/INV-002/README-AI.md",
+      "sha256": "76e54508fc3cf30dbb0b09929ecca1ee9f94413dc2c45a778be6f6573fbd1881",
+      "bytes": 1653
+    },
+    {
+      "path": "modules/INV-002/styles/jade.tres",
+      "sha256": "055acbfc2c4e063ea077c36491ff697f6cf2488664ee454b73fbb27464c66410",
+      "bytes": 2379
+    },
+    {
+      "path": "modules/INV-002/styles/neutral.tres",
+      "sha256": "e062213d1fa58809b82255262b38ec0071e27a1b521133f7e314329f5936992e",
+      "bytes": 2380
+    },
+    {
+      "path": "modules/VFX-001/burst.tscn",
+      "sha256": "72d31e23f29fce47be29e0ebaa8ccd75551d9fd9d9900e728d3c7708515fbad8",
+      "bytes": 687
+    },
+    {
+      "path": "modules/VFX-001/emitter.gd",
+      "sha256": "9d9fbf44a7bdfceedddc2a66a7812e076f8b384c9ca94d6f284de410cf2b8383",
+      "bytes": 2200
+    },
+    {
+      "path": "modules/VFX-001/emitter.tscn",
+      "sha256": "c4b6ca84bd2bccc001f80df8f052b6dc4858c855e968d5fda47c5d59aa6a93f2",
+      "bytes": 152
+    },
+    {
+      "path": "modules/VFX-001/LICENSE-Godot.txt",
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "bytes": 1149
+    },
+    {
+      "path": "modules/VFX-001/module.json",
+      "sha256": "cbd45a552e43cfaefecf0b1a6c0dc2bc1f56ec24fe6690c02bfe81fdfadcf2fd",
+      "bytes": 893
+    },
+    {
+      "path": "modules/VFX-001/NOTICE.txt",
+      "sha256": "f28cf762d1a35930d8f810ebb384cca009e738fdc8549d6865a9f20e68d49d43",
+      "bytes": 180
+    },
+    {
+      "path": "modules/VFX-001/preview.mp4",
+      "sha256": "d50a450ada9b63cf939a4c0742287c236d2c3d548193a44f5a1986b2237cdb25",
+      "bytes": 41338
+    },
+    {
+      "path": "modules/VFX-001/preview.png",
+      "sha256": "92910c06bad561958ad4a46a5556815b13d043fdcd1b3c7969c5f3142716c194",
+      "bytes": 31227
+    },
+    {
+      "path": "modules/VFX-001/README-AI.md",
+      "sha256": "4f4546dc35d9b49b74c14a8021b2fb623bc17c488e68347ce7e1b235e1f97609",
+      "bytes": 1475
+    },
+    {
+      "path": "PROVENANCE.json",
+      "sha256": "633f8d1b98ed9ec8589ce220880a199638a77b221d4de2b370b66981cc853b3b",
+      "bytes": 13608
+    }
+  ]
+}

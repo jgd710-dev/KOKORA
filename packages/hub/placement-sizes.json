@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "unit": "Godot world pixels (the size the game draws the picture at)",
+  "how": "Recommended initial size of a picture when it is placed for the first time (OPEN-ISSUES 85). Matched by the end of the asset reference. The picture keeps its aspect ratio and is fitted inside this box (never stretched). Derived read-only from the Q-version platformer game scripts; every entry names its basis. A package may state its own `recommendedWorldSize` [w,h] on an asset entry, which wins over this table.",
+  "source": "Q-version platformer (Amber Glade) project copy: _Consumer/platformer/main.gd, _Consumer/platformer_core/level.gd",
+  "entries": [
+    {"path": "Environment/interactive/spring_rest.png", "size": [110, 80], "basis": "_Consumer/platformer/main.gd:141 mechanism_sprite sizes.bounce = Vector2(110,80)"},
+    {"path": "Environment/interactive/spring_extended.png", "size": [110, 80], "basis": "same sprite as spring_rest (state picture of the 'bounce' mechanism): main.gd:141"},
+    {"path": "Environment/interactive/spikes_raised.png", "size": [112, 65], "basis": "_Consumer/platformer/main.gd:141 mechanism_sprite sizes.spike = Vector2(112,65)"},
+    {"path": "Environment/interactive/spikes_retracted.png", "size": [112, 65], "basis": "state picture of the 'spike' mechanism: main.gd:141"},
+    {"path": "Environment/interactive/checkpoint_on.png", "size": [130, 150], "basis": "_Consumer/platformer/main.gd:141 mechanism_sprite sizes.checkpoint = Vector2(130,150)"},
+    {"path": "Environment/interactive/checkpoint_off.png", "size": [130, 150], "basis": "state picture of the 'checkpoint' mechanism: main.gd:141"},
+    {"path": "Environment/interactive/exit_open.png", "size": [150, 180], "basis": "_Consumer/platformer/main.gd:141 mechanism_sprite sizes.goal = Vector2(150,180)"},
+    {"path": "Environment/interactive/exit_closed.png", "size": [150, 180], "basis": "state picture of the 'goal' mechanism: main.gd:141"},
+    {"path": "Environment/interactive/moving_active.png", "size": [192, 55], "basis": "_Consumer/platformer/main.gd:141 sizes.moving = Vector2(width,55); widest official width 192 at main.gd:109"},
+    {"path": "Environment/interactive/moving_idle.png", "size": [112, 45], "basis": "main.gd:141 sizes.falling = Vector2(width,45); official width 112 at main.gd:110"},
+    {"path": "Environment/interactive/breakable_intact.png", "size": [64, 64], "basis": "_Consumer/platformer/main.gd:150 make_block visual(..., Vector2(64,64))"},
+    {"path": "Environment/interactive/breakable_broken.png", "size": [64, 64], "basis": "state picture of the breakable block: main.gd:150"},
+    {"path": "Environment/interactive/seed_idle.png", "size": [30, 44], "basis": "_Consumer/platformer/main.gd:162 visual(a, seed_idle.png, ..., Vector2(30,44))"},
+    {"path": "Environment/interactive/seed_sparkle.png", "size": [30, 44], "basis": "state picture of the seed: main.gd:162"}
+  ],
+  "no_entry": {
+    "chest_closed.png / chest_open.png": "the game never draws the chest (no visual() call found), so there is no in-game size: they follow the general rule"
+  }
+}

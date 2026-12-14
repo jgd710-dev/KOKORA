@@ -1,0 +1,14 @@
+.hub-topbar .announce-bell{position:relative;flex:none}
+.announce-badge{position:absolute;top:-4px;right:-4px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#d9534f;color:#fff;font:700 11px/16px 'Manrope','Microsoft YaHei',sans-serif;text-align:center;pointer-events:none}
+.announce-backdrop{--obsidian:#0b1018;--navy:#111a27;--slate:#1b2733;--gold:#c8b18b;--antique:#a88b63;--highlight:#e0d0b5;--teal:#71d7cc;--emerald:#319f95;--text:#dee2ee;--muted:#a2aebc;--line:rgba(168,139,99,.22);position:fixed;inset:0;z-index:210;color:var(--text);font:14px/1.65 'Manrope','Microsoft YaHei',sans-serif}
+.announce-popup-backdrop{display:flex;align-items:center;justify-content:center;background:rgba(9,14,22,.6);backdrop-filter:blur(6px)}
+.announce-panel{position:fixed;top:72px;right:16px;width:min(420px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;box-sizing:border-box;padding:16px 18px;border-radius:10px;border:1px solid rgba(200,177,139,.4);background:linear-gradient(145deg,#1b2733,#0b1018);box-shadow:0 24px 48px -12px rgba(0,0,0,.8)}
+.announce-panel header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.announce-panel h2{margin:0;font-size:16px}
+.announce-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.announce-item{padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:rgba(17,26,39,.7)}.announce-item[data-fresh]{border-color:rgba(113,215,204,.5)}
+.announce-item h3{margin:2px 0;font-size:14px}.announce-item p,.announce-popup p{margin:2px 0 6px;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--text)}
+.announce-meta{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)}.announce-type{padding:0 8px;border-radius:10px;background:rgba(200,177,139,.18);color:var(--gold)}
+.announce-new{font-style:normal;padding:0 6px;border-radius:8px;background:#d9534f;color:#fff;font-size:11px}
+.announce-note{margin:4px 0 8px;padding:6px 10px;border-radius:6px;background:rgba(168,139,99,.14);color:var(--muted);font-size:13px}.announce-empty{margin:12px 0;color:var(--muted)}
+.announce-popup{width:min(420px,calc(100vw - 32px));box-sizing:border-box;padding:22px;border-radius:12px;border:1px solid rgba(200,177,139,.4);background:linear-gradient(145deg,#1b2733,#0b1018);box-shadow:0 24px 48px -12px rgba(0,0,0,.8)}
+.announce-popup h2{margin:6px 0;font-size:18px}.announce-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}

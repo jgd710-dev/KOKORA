@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAP-001",
+    "repository": "don-tnowe/godot-worldmap-builder",
+    "commit": "af808af85b55ea2c9d79aff91b6960bf10b0c607",
+    "license": "MIT",
+    "sources": [
+      {
+        "path": "addons/worldmap_builder/nodes/worldmap_graph.gd",
+        "sha256": "ecf6ab8995860dbac44d4009c9c2edc8ee74eb2ed93d6695e917a4f439e07de4"
+      },
+      {
+        "path": "addons/worldmap_builder/nodes/worldmap_path.gd",
+        "sha256": "eaa0cb55bb9671f40302f08c7f4f79758db2b0e9bb4dbb3fd1b07955cf0b3eeb"
+      },
+      {
+        "path": "addons/worldmap_builder/nodes/worldmap_view.gd",
+        "sha256": "af46ad61ceeb9db77ab5e53026624ac462e8257a638f59ad12ad69e16a98cd1f"
+      },
+      {
+        "path": "addons/worldmap_builder/nodes/worldmap_view_item.gd",
+        "sha256": "aa647aecb7fbbf398ae49479ae86c708058e0f6204a18e9e98a192ae9f1a55a5"
+      },
+      {
+        "path": "addons/worldmap_builder/resource_types/wordmap_style.gd",
+        "sha256": "292860031a4b7a3b7a4c32ccdf88e2988fbe3b0ac2c1549f9ec990d27565d62e"
+      },
+      {
+        "path": "addons/worldmap_builder/resource_types/worldmap_node_data.gd",
+        "sha256": "a7f64bc79d11153336fabbc4b419fe85fc48bb66d20c9ecf0af37b2637ff8a88"
+      }
+    ],
+    "changes": [
+      "Only runtime files; no editor plugin or art",
+      "Namespaced global script types to avoid collisions",
+      "Local thin view/host resources; no Autoload or InputMap changes"
+    ]
+  },
+  {
+    "id": "TREE-001",
+    "repository": "don-tnowe/godot-worldmap-builder",
+    "commit": "af808af85b55ea2c9d79aff91b6960bf10b0c607",
+    "license": "MIT",
+    "sources": [
+      {
+        "path": "addons/worldmap_builder/nodes/worldmap_graph.gd",
+        "sha256": "ecf6ab8995860dbac44d4009c9c2edc8ee74eb2ed93d6695e917a4f439e07de4"
+      },
+      {
+        "path": "addons/worldmap_builder/nodes/worldmap_path.gd",
+        "sha256": "eaa0cb55bb9671f40302f08c7f4f79758db2b0e9bb4dbb3fd1b07955cf0b3eeb"
+      },
+      {
+        "path": "addons/worldmap_builder/nodes/worldmap_view.gd",
+        "sha256": "af46ad61ceeb9db77ab5e53026624ac462e8257a638f59ad12ad69e16a98cd1f"
+      },
+      {
+        "path": "addons/worldmap_builder/nodes/worldmap_view_item.gd",
+        "sha256": "aa647aecb7fbbf398ae49479ae86c708058e0f6204a18e9e98a192ae9f1a55a5"
+      },
+      {
+        "path": "addons/worldmap_builder/resource_types/wordmap_style.gd",
+        "sha256": "292860031a4b7a3b7a4c32ccdf88e2988fbe3b0ac2c1549f9ec990d27565d62e"
+      },
+      {
+        "path": "addons/worldmap_builder/resource_types/worldmap_node_data.gd",
+        "sha256": "a7f64bc79d11153336fabbc4b419fe85fc48bb66d20c9ecf0af37b2637ff8a88"
+      }
+    ],
+    "changes": [
+      "Only runtime files; no editor plugin or art",
+      "Namespaced global script types to avoid collisions",
+      "Local thin view/host resources; no Autoload or InputMap changes"
+    ]
+  },
+  {
+    "id": "STAT-001",
+    "repository": "seloc0des/godot-stats-skills-lite",
+    "commit": "e42d5d5233b5e7c40d3b57498d195dd98968884e",
+    "license": "MIT",
+    "sources": [
+      {
+        "path": "addons/stats_skills_lite/stat_definition_lite.gd",
+        "sha256": "8561c5ac0dd08d0a88089e742e4c878c38f2335f66f402a0ee6f69227ba3a48e"
+      },
+      {
+        "path": "addons/stats_skills_lite/stats_component_lite.gd",
+        "sha256": "a822890b3853dcce6df9f1704599f42f200aa73ca3942eb72d40e7a504f205f7"
+      }
+    ],
+    "changes": [
+      "Only runtime files; no editor plugin or art",
+      "Namespaced global script types to avoid collisions",
+      "Local thin view/host resources; no Autoload or InputMap changes"
+    ]
+  },
+  {
+    "id": "QUESTUI-001",
+    "repository": "rubonnek/quest-manager",
+    "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d",
+    "license": "MIT",
+    "sources": [
+      {
+        "path": "addons/rubonnek.quest_manager/runtime/quest_manager.gd",
+        "sha256": "efc535d04d61489ff8638c2bdb4dfae43efde2e4108ad300662bbe4705273d16"
+      },
+      {
+        "path": "addons/rubonnek.quest_manager/runtime/quest_entry.gd",
+        "sha256": "323e720d25a1337e4e4ef3b8c4c37551dcdb9e894b109159466142fbfdfd4605"
+      }
+    ],
+    "changes": [
+      "Only runtime files; no editor plugin or art",
+      "Namespaced global script types to avoid collisions",
+      "Local thin view/host resources; no Autoload or InputMap changes"
+    ]
+  },
+  {
+    "id": "QUEST-001",
+    "repository": "rubonnek/quest-manager",
+    "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d",
+    "license": "MIT",
+    "sources": [
+      {
+        "path": "addons/rubonnek.quest_manager/runtime/quest_manager.gd",
+        "sha256": "efc535d04d61489ff8638c2bdb4dfae43efde2e4108ad300662bbe4705273d16"
+      },
+      {
+        "path": "addons/rubonnek.quest_manager/runtime/quest_entry.gd",
+        "sha256": "323e720d25a1337e4e4ef3b8c4c37551dcdb9e894b109159466142fbfdfd4605"
+      }
+    ],
+    "changes": [
+      "Only runtime files; no editor plugin or art",
+      "Namespaced global script types to avoid collisions",
+      "Local thin view/host resources; no Autoload or InputMap changes"
+    ]
+  },
+  {
+    "id": "SAVE-001",
+    "repository": "CodingQuests/godot-save-system",
+    "commit": "bbc37a07e73291b715e004e5ff0946f08a5ea59d",
+    "license": "MIT",
+    "sources": [
+      {
+        "path": "save_system/SaveManager.gd",
+        "sha256": "a6827091a2530ea4e0b1b0cd84995c3c4debcfa1c8f024138b434514815c7d7d"
+      },
+      {
+        "path": "save_system/SaveUtils.gd",
+        "sha256": "78e594232364dcc6917e5dab43028997ce856f97905ebcd6450066a26bfa53eb"
+      }
+    ],
+    "changes": [
+      "Only runtime files; no editor plugin or art",
+      "Namespaced global script types to avoid collisions",
+      "Local thin view/host resources; no Autoload or InputMap changes"
+    ]
+  }
+]

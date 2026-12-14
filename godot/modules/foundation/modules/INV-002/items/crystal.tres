@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+[ext_resource type="Script" path="../item_definition.gd" id="1"]
+[ext_resource type="Texture2D" path="../icons/crystal.svg" id="2"]
+[resource]
+script = ExtResource("1")
+item_id = "crystal"
+display_name = "Crystal shard"
+description = "Crafting material. Cannot be used directly."
+icon = ExtResource("2")
+max_stack = 20
+consumable = false

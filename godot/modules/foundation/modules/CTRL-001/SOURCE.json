@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/Ev01/PlatformerController2D",
+  "commit": "178b1df40dd9ec40841893807d5ea3da819931d0",
+  "source": "platformer_controller/platformer_controller.gd",
+  "upstreamSha256": "59821bfec0620bc03aa0f37297d521ac4fda42c3954d10bc3c05389146b38708",
+  "adaptations": [
+    "Remove global class_name to prevent collisions",
+    "Use existing ui_left/ui_right/ui_accept defaults, no InputMap mutation"
+  ],
+  "assets": "No upstream assets copied; neutral Godot geometry only",
+  "license": "LICENSE-Ev01.txt"
+}

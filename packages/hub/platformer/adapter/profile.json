@@ -1,0 +1,126 @@
+{
+  "profile_id": "kokora.platformer.basic.gtc",
+  "family": "PLATFORMER",
+  "edition": "BASIC",
+  "version": "0.1.1-adapter.1",
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "coordinate_system": {
+    "id": "platformer-level-01-local",
+    "mapping_mode": "GODOT_2D_LOCAL",
+    "units": "px",
+    "origin": "scene_top_left",
+    "x": "right",
+    "y": "down",
+    "mapping": "KOKORA Level position (x,y) = Godot Vector2(x,y); R6 design/Canvas viewport positions are rejected"
+  },
+  "camera_mode": "2D_SIDE_SCROLL_STATIC_TWO_LAYER_BACKGROUND",
+  "scene_identity": "platformer:level-01:gtc:vertical-slice",
+  "scene_ref": "res://scenes/level-01.tscn",
+  "required_actions": ["move_left", "move_right", "jump", "pause"],
+  "input_contract": {
+    "version": "kokora-input-actions@0.1.0",
+    "defaults": "integrations/input/contract.mjs",
+    "runtime_owner": "Godot InputMap",
+    "installation": "EXPLICIT_PREPARED_PROJECT_ONLY",
+    "deadzone": 0.25
+  },
+  "resource_ref": "res://config/platformer-level.tres",
+  "supported_modules": [
+    "PLAYER_SPAWN",
+    "GROUND",
+    "FLOATING_PLATFORM",
+    "SPIKE_HAZARD",
+    "MOVING_PLATFORM",
+    "FALLING_PLATFORM",
+    "BOUNCE_PAD",
+    "ENEMY_PATROL",
+    "CHECKPOINT",
+    "GOAL",
+    "DECORATION",
+    "BACKGROUND_FAR",
+    "BACKGROUND_MID"
+  ],
+  "supported_capabilities": [
+    "SPAWN",
+    "SOLID",
+    "HAZARD_DEATH",
+    "FIXED_MOVING_CARRIER",
+    "DELAYED_DROP_RESET",
+    "BOUNCE",
+    "PATROL_CONTACT_DEATH",
+    "CHECKPOINT_RESPAWN",
+    "LEVEL_COMPLETE",
+    "VISUAL_ONLY"
+  ],
+  "supported_operations": [
+    "ADD_MODULE",
+    "REMOVE_MODULE",
+    "MOVE_MODULE",
+    "SET_POSITION",
+    "SET_SCALE",
+    "SET_FLIP_X",
+    "SET_PLATFORM_ENDPOINTS",
+    "SET_PLATFORM_SPEED",
+    "SET_FALL_DELAY",
+    "SET_BOUNCE_VELOCITY",
+    "SET_ENEMY_PATROL_RANGE",
+    "SET_CHECKPOINT_POSITION",
+    "SET_GOAL_POSITION"
+  ],
+  "forbidden_operations": [
+    "WRITE_ARBITRARY_FILE",
+    "PATCH_SCRIPT",
+    "PLAYER_PHYSICS_EDIT",
+    "CHANGE_MODULE_TYPE",
+    "SCREEN_TO_GAME_POSITION",
+    "AI_EXECUTE"
+  ],
+  "scene_constraints": {
+    "bounds": [
+      3600,
+      720
+    ],
+    "max_instances": 48,
+    "singletons": [
+      "PLAYER_SPAWN",
+      "MOVING_PLATFORM",
+      "FALLING_PLATFORM",
+      "BOUNCE_PAD",
+      "ENEMY_PATROL",
+      "CHECKPOINT",
+      "GOAL",
+      "BACKGROUND_FAR",
+      "BACKGROUND_MID"
+    ],
+    "exactly_one": [
+      "PLAYER_SPAWN",
+      "GOAL"
+    ],
+    "checkpoint_max": 1
+  },
+  "placement_rules": {
+    "anchor": "Per-module explicit placement anchor; no alpha-inferred collisions",
+    "solid_markers": "Spawn/Checkpoint/Goal body bounds may touch a standing surface but must not penetrate solids",
+    "spike_bounce": "Bottom anchor must have deterministic solid support; no inferred ability from pixels",
+    "checkpoint_goal": "Nearby supported landing surface; reachability beyond local landing support is NOT_PROVEN",
+    "enemy": "Patrol interval must be continuously covered by solid ground",
+    "background": "SCREEN_SPACE; transform is read-only, not GODOT_2D_LOCAL"
+  },
+  "readback_contract": {
+    "observations": [
+      "EXISTS",
+      "POSITION",
+      "MODULE_TYPE",
+      "CAPABILITY",
+      "KEY_PROPERTIES"
+    ],
+    "results": [
+      "APPLIED",
+      "NOT_APPLIED",
+      "UNKNOWN"
+    ],
+    "source": "Fresh native Godot ResourceLoader + constructed Node facts; no writer-cache success claim"
+  },
+  "apply_mode": "OFFLINE_NO_GODOT_PROCESSES",
+  "license_status": "INTERNAL_QA_ONLY_NOT_RELEASE_CLOSED"
+}

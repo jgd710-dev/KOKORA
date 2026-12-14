@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="module.gd" id="script"]
+[ext_resource type="Theme" path="theme.tres" id="theme"]
+[node name="Module" type="PanelContainer"]
+custom_minimum_size = Vector2(540, 340)
+theme = ExtResource("theme")
+script = ExtResource("script")

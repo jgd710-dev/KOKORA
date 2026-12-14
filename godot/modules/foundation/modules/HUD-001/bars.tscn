@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="hud_view.gd" id="view"]
+[ext_resource type="Theme" path="theme.tres" id="theme"]
+[node name="HUD" type="PanelContainer"]
+custom_minimum_size = Vector2(500, 142)
+theme = ExtResource("theme")
+script = ExtResource("view")
+health_path = NodePath("Content/Health")
+energy_path = NodePath("Content/Energy")
+score_path = NodePath("Content/Score")
+[node name="Content" type="VBoxContainer" parent="."]
+theme_override_constants/separation = 9
+[node name="Title" type="Label" parent="Content"]
+text = "PLAYER STATUS"
+[node name="Health" type="ProgressBar" parent="Content"]
+custom_minimum_size = Vector2(0, 26)
+value = 100.0
+[node name="Energy" type="ProgressBar" parent="Content"]
+custom_minimum_size = Vector2(0, 14)
+theme_type_variation = &"Energy"
+value = 60.0
+show_percentage = false
+[node name="Score" type="Label" parent="Content"]
+text = "SCORE  0000"

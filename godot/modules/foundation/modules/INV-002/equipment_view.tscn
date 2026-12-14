@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="equipment_view.gd" id="1"]
+[ext_resource type="Theme" path="styles/neutral.tres" id="2"]
+[node name="EquipmentInventory" type="PanelContainer"]
+custom_minimum_size = Vector2(520, 420)
+theme = ExtResource("2")
+script = ExtResource("1")

@@ -1,0 +1,11 @@
+{
+  "name": "@kokora/web",
+  "version": "1.2.2-beta",
+  "description": "KOKORA Infinite Canvas workbench frontend and Canvas Agent bridge",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jgd710-dev/KOKORA.git"
+  }
+}

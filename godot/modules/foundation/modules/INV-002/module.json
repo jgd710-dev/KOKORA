@@ -1,0 +1,67 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "INV-002",
+  "moduleVersion": "0.2.0-stage4.2",
+  "displayName": "背包与装备布局",
+  "category": "ui",
+  "subcategory": "inventory",
+  "description": "复用 INV-001 核心，增加武器与护甲槽、装备限制及属性反馈。",
+  "godotVersion": "4.7.2",
+  "entry": "equipment_view.tscn",
+  "runtimeFiles": [
+    "equipment_item.gd",
+    "equipment_model.gd",
+    "equipment_view.gd",
+    "equipment_view.tscn",
+    "icons/armor.svg",
+    "icons/crystal.svg",
+    "icons/herb.svg",
+    "icons/key.svg",
+    "icons/potion.svg",
+    "icons/sword.svg",
+    "inventory_model.gd",
+    "inventory_slot.gd",
+    "inventory_view.gd",
+    "inventory_view.tscn",
+    "items/armor.tres",
+    "items/crystal.tres",
+    "items/herb.tres",
+    "items/key.tres",
+    "items/potion.tres",
+    "items/sword.tres",
+    "item_definition.gd",
+    "styles/jade.tres",
+    "styles/neutral.tres",
+    "NOTICE.txt"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "methods": [
+      "bind",
+      "register_item",
+      "add_item",
+      "move_item",
+      "equipment_stats",
+      "export_state",
+      "restore_state"
+    ]
+  },
+  "layouts": [],
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png",
+    "uiKind": "equipment",
+    "icons": [
+      "icons/potion.svg",
+      "icons/sword.svg",
+      "icons/armor.svg",
+      "icons/crystal.svg"
+    ]
+  },
+  "validation": {
+    "technical": "STAGE4_RESOURCE_RUNTIME_TECHNICAL_PASS",
+    "userReview": "USER_REVIEW_PENDING",
+    "realAI": "NOT_TESTED"
+  }
+}

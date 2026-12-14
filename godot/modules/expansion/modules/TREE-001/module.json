@@ -1,0 +1,40 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "TREE-001",
+  "moduleVersion": "0.1.0-stage5.2",
+  "displayName": "节点式技能树",
+  "category": "ui",
+  "subcategory": "skill-tree",
+  "description": "连接关系与解锁状态真实有效，宿主接入技能效果和消耗。",
+  "godotVersion": "4.7.2",
+  "entry": "module.tscn",
+  "runtimeFiles": [
+    "LICENSE-Upstream.txt",
+    "line.svg",
+    "module.gd",
+    "module.tscn",
+    "node.svg",
+    "theme.tres",
+    "wordmap_style.gd",
+    "worldmap_graph.gd",
+    "worldmap_node_data.gd",
+    "worldmap_path.gd",
+    "worldmap_view.gd",
+    "worldmap_view_item.gd"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "description": "root.node_activated(id)交给游戏实际技能授予；使用can_activate/set_node_state，get_state/load_state。此模块负责依赖图与解锁显示，不预设货币、属性或技能执行。"
+  },
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png",
+    "uiKind": "nodes"
+  },
+  "validation": {
+    "technical": "STAGE4_RESOURCE_RUNTIME_TECHNICAL_PASS",
+    "userReview": "USER_REVIEW_PENDING",
+    "realAI": "NOT_TESTED"
+  }
+}

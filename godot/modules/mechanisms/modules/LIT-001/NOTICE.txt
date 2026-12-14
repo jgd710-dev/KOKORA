@@ -1,0 +1,3 @@
+Lit 1.1.7 by Shawn Deprey (Fading Lantern Games), MIT License (see LICENSE-Lit.txt and plugin/lit/LICENSE).
+Source: https://fadinglantern.com/docs/lit (archive lit-1.1.7.zip from the owner library) tag 1.1.7 commit archive sha256 b087d4cc8d54bdff9f9d6e36d5976589372d4bf9261fde932d148496cfcf3401.
+The plugin folder is included unmodified; KOKORA adds README-AI.md, runtime/lit_recipes.gd and the importer logic that enables the plugin.

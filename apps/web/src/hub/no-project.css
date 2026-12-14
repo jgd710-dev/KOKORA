@@ -1,0 +1,10 @@
+/* No-project state of the AI panel (display only). The composer is matched by the native composer's own rules through contenteditable="false"; these rules only add what the native one brings by itself. */
+/* design.css hides the first child of .hub-native (the native panel's internal tab bar); here the first child is the empty-state text, so show it again. */
+.hub .hub-native.hub-native-empty>.hub-empty-thread{display:flex}
+.hub-native-empty .hub-empty-thread{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:24px;text-align:center;color:var(--muted,#a2aebc)}
+.hub-native-empty .hub-empty-thread strong{color:var(--highlight,#e0d0b5);font-size:15px;font-weight:600}
+.hub-native-empty .hub-empty-thread p{margin:0;max-width:280px;font-size:13px;line-height:1.7}
+.hub-native-empty>.hub-empty-composer{display:flex!important;align-items:center;gap:10px;padding:12px 14px;min-height:64px;box-sizing:border-box}
+.hub-native-empty .hub-empty-composer textarea{flex:1;min-width:0;height:40px;resize:none;border:0;outline:0;background:transparent;color:var(--muted,#a2aebc);font:inherit;font-size:14px;line-height:20px;padding:10px 4px;cursor:not-allowed;overflow:hidden}
+.hub-native-empty .hub-empty-composer textarea::placeholder{color:#8794a3;opacity:1}
+.hub-native-empty .hub-empty-composer button{flex:none;height:34px;padding:0 14px;border:1px solid var(--line,#394351);border-radius:8px;background:rgba(27,39,51,.6);color:#78858f;cursor:not-allowed}

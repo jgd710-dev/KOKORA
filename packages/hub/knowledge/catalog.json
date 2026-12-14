@@ -1,0 +1,54 @@
+{
+  "catalogId": "kokora.general-skills",
+  "catalogVersion": "1.0.0",
+  "entries": [
+    {
+      "id": "scene-layout-camera-ui",
+      "version": "1.0.3",
+      "ref": "scene-layout-camera-ui.md",
+      "title": "场景构图、比例、道路建筑与视口UI",
+      "when": "新建或重做2D区域、俯视地图、角色建筑比例、相机、HUD或Control布局；小改动通常不需要。",
+      "sha256": "3f4475cc3cf3ecbec57d84a4599a5e537e9b9d051afa347a0d8842e2f29518e0"
+    },
+    {
+      "id": "platformer-level-visual",
+      "version": "1.0.2",
+      "ref": "platformer-level-visual.md",
+      "title": "横版关卡、可达性与视觉引导",
+      "when": "横版或银河恶魔城区域、跳跃路线、平台节奏和层次；不套用于俯视移动。",
+      "sha256": "a393d247ba78e54ae4c25eff529e7aad8fd6508e9206bc18ffbecb7a3d173269"
+    },
+    {
+      "id": "godot-project-quality",
+      "version": "1.0.4",
+      "ref": "godot-project-quality.md",
+      "title": "Godot工程、模块组合、资源与真实验收",
+      "when": "新场景与资源接线、跨模块信号、生命周期、运行排错和质量检查；不重复模块API。",
+      "sha256": "8c176f4987bd478d64b083635094a4865bed6eb89f4dfc00a6617fd8704c93fb"
+    },
+    {
+      "id": "combat-feedback-vfx",
+      "version": "1.0.0",
+      "ref": "combat-feedback-vfx.md",
+      "title": "战斗手感、技能时序与VFX清理",
+      "when": "设计或调整攻击、命中、受击、技能反馈、动画事件与特效；真实模块接口另读README-AI。",
+      "sha256": "5fa670eaa406470aedc76a824b7017f3d0358f0281feab7201ed99a0606cb0dc"
+    },
+    {
+      "id": "animation-action-craft",
+      "version": "1.0.2",
+      "ref": "animation-action-craft.md",
+      "title": "2D动作目的、节奏、关键姿势与传力",
+      "when": "动作意图、轻重感、角色承重、timing/spacing及衣发跟随；无需为普通UI修改读取。",
+      "sha256": "39edab6f9b3b8056494e10f7c0610333547082d68c7131f42e3ae4e13ced495f"
+    },
+    {
+      "id": "animation-review",
+      "version": "1.0.1",
+      "ref": "animation-review.md",
+      "title": "2D动画审片与证据边界",
+      "when": "审查动画节奏、脚滑、循环及状态衔接；没有真实画面不声称视觉通过。",
+      "sha256": "681662a1336873478d28aed26447f0e700d2020812ab3a64a599a519f2bbe97c"
+    }
+  ]
+}

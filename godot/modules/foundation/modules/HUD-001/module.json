@@ -1,0 +1,52 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "HUD-001",
+  "moduleVersion": "0.2.0-stage4.2",
+  "displayName": "双布局状态 HUD",
+  "category": "ui",
+  "subcategory": "hud",
+  "description": "条形与头像两套原生布局，共享生命、能量和分数数据接口。",
+  "godotVersion": "4.7.2",
+  "entry": "bars.tscn",
+  "runtimeFiles": [
+    "bars.tscn",
+    "hud_model.gd",
+    "hud_view.gd",
+    "LICENSE-Godot.txt",
+    "portrait.tscn",
+    "theme.tres",
+    "NOTICE.txt"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "methods": [
+      "bind",
+      "set_health",
+      "set_energy",
+      "set_score"
+    ]
+  },
+  "layouts": [
+    {
+      "id": "bars",
+      "name": "条形布局",
+      "entry": "bars.tscn"
+    },
+    {
+      "id": "portrait",
+      "name": "头像布局",
+      "entry": "portrait.tscn"
+    }
+  ],
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png",
+    "uiKind": "hud"
+  },
+  "validation": {
+    "technical": "STAGE4_RESOURCE_RUNTIME_TECHNICAL_PASS",
+    "userReview": "USER_REVIEW_PENDING",
+    "realAI": "NOT_TESTED"
+  }
+}

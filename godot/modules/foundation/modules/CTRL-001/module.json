@@ -1,0 +1,36 @@
+{
+  "schema": "kokora.game-module/1",
+  "moduleId": "CTRL-001",
+  "moduleVersion": "0.2.0-stage4.2",
+  "displayName": "横版角色控制器",
+  "category": "mechanic",
+  "subcategory": "character-control",
+  "description": "原生角色碰撞、加速制动、跳跃高度控制与土狼时间。",
+  "godotVersion": "4.7.2",
+  "entry": "controller.tscn",
+  "runtimeFiles": [
+    "controller.gd",
+    "controller.tscn",
+    "LICENSE-Ev01.txt",
+    "NOTICE.txt"
+  ],
+  "dependencies": [],
+  "interfaces": {
+    "version": "1",
+    "methods": [
+      "CharacterBody2D.velocity",
+      "jump"
+    ]
+  },
+  "layouts": [],
+  "readmeAI": "README-AI.md",
+  "preview": {
+    "cover": "preview.png",
+    "video": "preview.mp4"
+  },
+  "validation": {
+    "technical": "STAGE4_RESOURCE_RUNTIME_TECHNICAL_PASS",
+    "userReview": "USER_REVIEW_PENDING",
+    "realAI": "NOT_TESTED"
+  }
+}
